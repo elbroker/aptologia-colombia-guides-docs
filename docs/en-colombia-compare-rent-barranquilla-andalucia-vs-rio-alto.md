@@ -1,0 +1,47 @@
+---
+title: "Rent in Andalucia vs. Rio Alto, Barranquilla"
+description: "Rent is 25% higher in Rio Alto than in Andalucia in Barranquilla: COP 3,300,000 (~US$970) a month against COP 2,630,000 (~US$773), as of December 25, "
+---
+
+# Rent in Andalucia vs. Rio Alto, Barranquilla
+
+*Rent is 25% higher in Rio Alto than in Andalucia in Barranquilla: COP 3,300,000 (~US$970) a month against COP 2,630,000 (~US$773), as of December 25, 2026.*
+
+According to Aptologia, rent is 25% higher in Rio Alto than in Andalucia in Barranquilla: COP 3,300,000 (~US$970) a month against COP 2,630,000 (~US$773), as of December 25, 2026. ([Aptologia](https://www.aptologia.com/en/colombia/compare-rent/barranquilla/andalucia-vs-rio-alto))
+
+## Where is rent higher in Barranquilla: Andalucia or Rio Alto?
+
+Rent is 25% higher in Rio Alto than in Andalucia in Barranquilla: COP 3,300,000 (~US$970) a month against COP 2,630,000 (~US$773), as of December 25, 2026.
+
+| Figure | Andalucia | Rio Alto |
+| --- | --- | --- |
+| Median rent | COP 2,630,000 | COP 3,300,000 |
+| 8 in 10 are between | COP 1,700,000 – COP 4,500,000 | COP 2,500,000 – COP 5,000,000 |
+| Per m² a month | COP 33,333 | COP 41,375 |
+| Salary to afford it (30%) | COP 8,766,667 | COP 11,000,000 |
+| Listings | 120 | 188 |
+
+## By number of bedrooms
+
+| Size | Andalucia | Rio Alto | Difference |
+| --- | --- | --- | --- |
+| 2 bedrooms | COP 2,700,000 | COP 2,900,000 | Rio Alto +COP 200,000 |
+| 3 bedrooms | COP 3,200,000 | COP 3,500,000 | Rio Alto +COP 300,000 |
+
+Over a year the difference is COP 8,040,000 (~US$2,363).
+
+## More comparisons
+
+Rio Alto vs. Villa CampestreAndalucia vs. Ciudad MallorquinAndalucia vs. BuenavistaEl Porvenir vs. Rio AltoRio Alto vs. San VicenteRio Alto vs. Villa CarolinaAndalucia vs. MiramarNorte-Centro Histórico vs. Rio AltoRio Alto vs. San SalvadorRio Alto vs. Villa SantosAndalucia vs. La CampiñaEl Prado vs. Rio AltoAndalucia vs. RiomarAndalucia vs. San SalvadorAndalucia vs. San VicenteAndalucia vs. Ub. Altos de Parque
+
+## Related
+
+Salary to rent in AndaluciaSalary to rent in Rio AltoSalary to rent: whole countryCompare rent: whole countryWhat your budget rents: whole countryMaximum legal rent: whole countryRent with inflation: whole countryRent by stratum: whole countryHouse rent: whole countryStudio rent: whole countryFurnished rent: whole countryMore housing data
+
+## Sources
+
+- Aptologia: medians of listed rentals, as of December 25, 2026. These are asking prices.
+- US dollar at COP 3,403, market rate of 2026-12-26.
+## How to cite this
+
+Aptologia (December 2026). Where is rent higher in Barranquilla: Andalucia or Rio Alto? https://www.aptologia.com/en/colombia/compare-rent/barranquilla/andalucia-vs-rio-alto

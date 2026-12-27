@@ -1,0 +1,47 @@
+---
+title: "Arriendo en Centro vs. San Antonio, Rionegro"
+description: "Arrendar es 4 % más caro en San Antonio que en Centro en Rionegro: $2.600.000 al mes frente a $2.500.000, al 25 de diciembre de 2026."
+---
+
+# Arriendo en Centro vs. San Antonio, Rionegro
+
+*Arrendar es 4 % más caro en San Antonio que en Centro en Rionegro: $2.600.000 al mes frente a $2.500.000, al 25 de diciembre de 2026.*
+
+Según Aptología, arrendar es 4 % más caro en San Antonio que en Centro en Rionegro: $2.600.000 al mes frente a $2.500.000, al 25 de diciembre de 2026. ([Arriendo en Centro vs. San Antonio, Rionegro](https://www.aptologia.com/comparar-arriendo/rionegro/centro-vs-san-antonio))
+
+## ¿Dónde es más caro arrendar en Rionegro: Centro o San Antonio?
+
+Arrendar es 4 % más caro en San Antonio que en Centro en Rionegro: $2.600.000 al mes frente a $2.500.000, al 25 de diciembre de 2026.
+
+| Dato | Centro | San Antonio |
+| --- | --- | --- |
+| Arriendo mediano | $2.500.000 | $2.600.000 |
+| 8 de cada 10 están entre | $1.650.000 – $3.700.000 | $2.200.000 – $3.750.000 |
+| Por m² al mes | $38.462 | $38.806 |
+| Sueldo para pagarlo (30 %) | $8.333.333 | $8.666.667 |
+| Avisos | 256 | 504 |
+
+## Por número de habitaciones
+
+| Tamaño | Centro | San Antonio | Diferencia |
+| --- | --- | --- | --- |
+| 1 habitación | $2.500.000 | $2.400.000 | Centro +$100.000 |
+| 2 habitaciones | $2.450.000 | $2.600.000 | San Antonio +$150.000 |
+| 3 habitaciones | $2.600.000 | $3.000.000 | San Antonio +$400.000 |
+
+La diferencia en un año es de $1.200.000.
+
+## Otras comparaciones
+
+Fontibon vs. San AntonioCentro vs. CimarronaCentro vs. El FaroCentro vs. Rionegro, AntioquiaBarro Blanco vs. CentroSan Antonio vs. Santa AnaCentro vs. Los ColegiosCimarronas vs. San AntonioEl Faro vs. San AntonioSan Antonio vs. San NicolasSan Antonio vs. TranviaRionegro, Antioquia vs. San AntonioCentro vs. San NicolasCentro vs. Santa AnaCentro vs. TranviaCimarrona vs. Cimarronas
+
+## Relacionado
+
+Sueldo para arrendar en CentroSueldo para arrendar en San AntonioSueldo para arrendar: todo el paísComparar arriendos: todo el paísQué arriendas con tu plata: todo el paísArriendo máximo legal: todo el paísCuánto debe ir mi arriendo: todo el paísArriendo por estrato: todo el paísArriendo de casas: todo el paísArriendo de apartaestudios: todo el paísArriendo de amoblados: todo el paísMás datos de vivienda
+
+## De dónde sale
+
+- Aptologia: medianas de los arriendos publicados, al 25 de diciembre de 2026. Son precios pedidos.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Dónde es más caro arrendar en Rionegro: Centro o San Antonio? https://www.aptologia.com/comparar-arriendo/rionegro/centro-vs-san-antonio
