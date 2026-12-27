@@ -1,0 +1,64 @@
+---
+title: "Apartamento en Altamira, Barranquilla: 257 salarios mínimos"
+description: "Un apartamento típico en Altamira, Barranquilla cuesta $450.000.000: 257 salarios mínimos de 2026, o 21,4 años de sueldo completo sin gastar en nada m"
+---
+
+# Apartamento en Altamira, Barranquilla: 257 salarios mínimos
+
+*Un apartamento típico en Altamira, Barranquilla cuesta $450.000.000: 257 salarios mínimos de 2026, o 21,4 años de sueldo completo sin gastar en nada más.*
+
+Según Aptología, un apartamento típico en Altamira, Barranquilla cuesta $450.000.000: 257 salarios mínimos de 2026, o 21,4 años de sueldo completo sin gastar en nada más. (https://www.aptologia.com/salarios-minimos-para-comprar/barranquilla/altamira)
+
+## ¿Cuántos salarios mínimos cuesta un apartamento en Altamira, Barranquilla?
+
+Un apartamento típico en Altamira, Barranquilla cuesta $450.000.000: 257 salarios mínimos de 2026, o 21,4 años de sueldo completo sin gastar en nada más.
+
+| Si en la casa ganan | Años de sueldo completo | Años ahorrando el 30 % | Años para la cuota inicial |
+| --- | --- | --- | --- |
+| 1 salario mínimo | 21,4 | 71,4 | 32,1 |
+| 2 salarios mínimos | 10,7 | 35,7 | 16,1 |
+| 3 salarios mínimos | 7,1 | 23,8 | 10,7 |
+| 4 salarios mínimos | 5,4 | 17,8 | 8,0 |
+| 6 salarios mínimos | 3,6 | 11,9 | 5,4 |
+| 10 salarios mínimos | 2,1 | 7,1 | 3,2 |
+
+La última columna supone una cuota inicial del 30 % del precio ahorrando el 20 % del sueldo. No cuenta aumentos de sueldo ni de precios.
+
+## ¿Y arrendar?
+
+El arriendo típico es $2.650.000 al mes, 1,5 salarios mínimos.
+
+## Según el tamaño
+
+| Tamaño | Mediana de venta | Salarios mínimos | Años de sueldo completo |
+| --- | --- | --- | --- |
+| 1 habitación | $335.000.000 | 191 | 15,9 |
+| 2 habitaciones | $370.000.000 | 211 | 17,6 |
+| 3 habitaciones | $550.000.000 | 314 | 26,2 |
+
+## Barrios de Barranquilla con precio parecido
+
+| Lugar | Mediana de venta | Salarios mínimos | Años de sueldo completo |
+| --- | --- | --- | --- |
+| El Tabor | $410.000.000 | 234 | 19,5 |
+| Bellavista | $420.000.000 | 240 | 20,0 |
+| San Vicente | $430.000.000 | 246 | 20,5 |
+| Andalucia | $430.000.000 | 246 | 20,5 |
+| Cevillar | $430.000.000 | 246 | 20,5 |
+| Santa Monica | $430.000.000 | 246 | 20,5 |
+| El Limoncito | $445.000.000 | 254 | 21,2 |
+| La Campiña | $450.000.000 | 257 | 21,4 |
+| El Poblado | $450.000.000 | 257 | 21,4 |
+| Villa Campestre | $460.000.000 | 263 | 21,9 |
+| Villa Santos | $470.000.000 | 268 | 22,4 |
+| San Salvador | $500.000.000 | 286 | 23,8 |
+
+Informe de preciosVisa de inversionistaGastos notarialesCuánto queda al venderVer la tabla completaMás datos de viviendaIn English
+
+## De dónde sale
+
+- Salario mínimo de 2026: $1.750.905 al mes, sin auxilio de transporte.
+- Aptologia: medianas de los apartamentos publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuántos salarios mínimos cuesta un apartamento en Altamira, Barranquilla? https://www.aptologia.com/salarios-minimos-para-comprar/barranquilla/altamira

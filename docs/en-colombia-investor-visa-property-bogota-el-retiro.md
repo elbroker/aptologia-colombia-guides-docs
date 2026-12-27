@@ -1,0 +1,62 @@
+---
+title: "El Retiro, Bogotá: investor visa property minimum"
+description: "On price, yes: the 2026 minimum is COP 612,816,750 (~US$180,093) and a typical apartment in El Retiro, Bogotá is listed at COP 1,900,000,000 (~US$558,"
+---
+
+# El Retiro, Bogotá: investor visa property minimum
+
+*On price, yes: the 2026 minimum is COP 612,816,750 (~US$180,093) and a typical apartment in El Retiro, Bogotá is listed at COP 1,900,000,000 (~US$558,368). About 65 m² reaches the minimum.*
+
+According to Aptologia, on price, yes: the 2026 minimum is COP 612,816,750 (~US$180,093) and a typical apartment in El Retiro, Bogotá is listed at COP 1,900,000,000 (~US$558,368). ([El Retiro, Bogotá: investor visa property minimum](https://www.aptologia.com/en/colombia/investor-visa-property/bogota/el-retiro))
+
+## Does an apartment in El Retiro, Bogotá qualify for Colombia's investor visa?
+
+On price, yes: the 2026 minimum is COP 612,816,750 (~US$180,093) and a typical apartment in El Retiro, Bogotá is listed at COP 1,900,000,000 (~US$558,368). About 65 m² reaches the minimum.
+
+What counts is the value shown in the purchase documents, measured against the minimum wage in the year you apply. Meeting the amount does not guarantee the visa: the Ministry decides.
+
+| Item | Value |
+| --- | --- |
+| 2026 visa minimum | COP 612,816,750 (~US$180,093) |
+| Typical apartment · El Retiro, Bogotá | COP 1,900,000,000 (~US$558,368) |
+| Above the minimum by | COP 1,287,183,250 (~US$378,275) |
+| Price per m² | COP 9,428,571 (~US$2,771) |
+| Area needed | 65 m² |
+
+## By size
+
+| Size | Median asking price | Meets the minimum? |
+| --- | --- | --- |
+| 1 bedroom | COP 1,394,732,580 | Yes |
+| 2 bedrooms | COP 1,250,000,000 | Yes |
+| 3 bedrooms | COP 1,945,000,000 | Yes |
+| 4+ bedrooms | COP 2,800,000,000 | Yes |
+
+## Bogotá neighborhoods with similar prices
+
+| Place | Median asking price | Meets the minimum? | m² needed |
+| --- | --- | --- | --- |
+| Los Rosales Norte | COP 1,674,790,530 | Yes | 69 m² |
+| Los Rosales | COP 1,800,000,000 | Yes | 68 m² |
+| Chicó Alto | COP 1,800,000,000 | Yes | 72 m² |
+| Los Rosales Chico | COP 1,860,000,000 | Yes | 70 m² |
+| El Refugio | COP 1,900,000,000 | Yes | 70 m² |
+| Rosales | COP 1,900,000,000 | Yes | 66 m² |
+| Sierras del Moral | COP 1,900,000,000 | Yes | 71 m² |
+| Bellavista | COP 1,950,000,000 | Yes | 67 m² |
+| Rosales Bajo | COP 1,950,000,000 | Yes | 67 m² |
+| Chico Cabrera | COP 1,980,000,000 | Yes | 57 m² |
+| Bosque Medina Usaquen | COP 1,980,000,000 | Yes | 76 m² |
+| Bosque Medina | COP 2,100,000,000 | Yes | 77 m² |
+
+Housing reportIn minimum wagesClosing costsSelling costsSee the full tableMore housing dataEn español
+
+## Sources
+
+- Colombian Ministry of Foreign Affairs, M Investor visa: property in the applicant's name worth at least 350 monthly minimum wages (Resolution 5477 of 2022).
+- 2026 minimum wage: COP 1,750,905 a month, without the transport allowance.
+- US dollar at COP 3,403, market rate of 2026-12-26.
+- Aptologia: medians of listed apartments, as of December 25, 2026. These are asking prices, not closing prices.
+## How to cite this
+
+Aptologia (December 2026). Does an apartment in El Retiro, Bogotá qualify for Colombia's investor visa? https://www.aptologia.com/en/colombia/investor-visa-property/bogota/el-retiro
