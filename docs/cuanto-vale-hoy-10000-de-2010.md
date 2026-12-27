@@ -1,0 +1,56 @@
+---
+title: "$10.000 de 2010 hoy son $22.043"
+description: "$10.000 de diciembre de 2010 equivalen a $22.043 de noviembre de 2026. Los precios subieron 120,4 % desde entonces."
+---
+
+# $10.000 de 2010 hoy son $22.043
+
+*$10.000 de diciembre de 2010 equivalen a $22.043 de noviembre de 2026. Los precios subieron 120,4 % desde entonces.*
+
+Según Aptología, $10.000 de diciembre de 2010 equivalen a $22.043 de noviembre de 2026. (https://www.aptologia.com/cuanto-vale-hoy/10000-de-2010)
+
+## ¿Cuánto valen hoy $10.000 de 2010?
+
+$10.000 de diciembre de 2010 equivalen a $22.043 de noviembre de 2026. Los precios subieron 120,4 % desde entonces.
+
+En 2010 esa plata eran 0,02 salarios mínimos; hoy $22.043 son 0,01. Para conservar el valor, la plata tenía que rentar en promedio 5,09 % al año.
+
+## Año por año
+
+| Diciembre de | Plata equivalente | Inflación del año |
+| --- | --- | --- |
+| 2010 | $10.000 | – |
+| 2011 | $10.373 | 3,73 % |
+| 2012 | $10.626 | 2,44 % |
+| 2013 | $10.832 | 1,94 % |
+| 2014 | $11.228 | 3,66 % |
+| 2015 | $11.988 | 6,77 % |
+| 2016 | $12.677 | 5,75 % |
+| 2017 | $13.195 | 4,09 % |
+| 2018 | $13.615 | 3,18 % |
+| 2019 | $14.132 | 3,80 % |
+| 2020 | $14.361 | 1,61 % |
+| 2021 | $15.168 | 5,62 % |
+| 2022 | $17.159 | 13,12 % |
+| 2023 | $18.750 | 9,28 % |
+| 2024 | $19.725 | 5,20 % |
+| 2025 | $20.731 | 5,10 % |
+| noviembre de 2026 | $22.043 | 6,33 % |
+
+## $10.000 de otros años
+
+2003200420052006200720082009201120122013201420152016201720182019202020212022202320242025
+
+## Otros valores de 2010
+
+$20.000$50.000$100.000$200.000$300.000$400.000$500.000$600.000$700.000$800.000$900.000$1.000.000$1.200.000$1.500.000$2.000.000$2.500.000$3.000.000$4.000.000$5.000.000$10.000.000$20.000.000$30.000.000$50.000.000$80.000.000$100.000.000$150.000.000$200.000.000$300.000.000$500.000.000
+
+Ver la tabla completaMás datos de viviendaIn English
+
+## De dónde sale
+
+- DANE, índice de precios al consumidor (base 2018), hasta noviembre de 2026.
+- Salario mínimo de cada año, decretos del Gobierno Nacional.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto valen hoy $10.000 de 2010? https://www.aptologia.com/cuanto-vale-hoy/10000-de-2010
