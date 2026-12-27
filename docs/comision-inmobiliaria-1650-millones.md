@@ -1,0 +1,81 @@
+---
+title: "Comisión por vender en $1.650 millones: $49.500.000"
+description: "Por vender una vivienda de $1.650 millones, el 3 % usual son $49.500.000, o $58.905.000 con IVA. Lo usual es que lo pague el vendedor, y se negocia."
+---
+
+# Comisión por vender en $1.650 millones: $49.500.000
+
+*Por vender una vivienda de $1.650 millones, el 3 % usual son $49.500.000, o $58.905.000 con IVA. Lo usual es que lo pague el vendedor, y se negocia.*
+
+Según Aptología, por vender una vivienda de $1.650 millones, el 3 % usual son $49.500.000, o $58.905.000 con IVA. ([Aptología](https://www.aptologia.com/comision-inmobiliaria/1650-millones))
+
+## Comisión inmobiliaria por vender en $1.650 millones
+
+Por vender una vivienda de $1.650 millones, el 3 % usual son $49.500.000, o $58.905.000 con IVA. Lo usual es que lo pague el vendedor, y se negocia.
+
+| Comisión pactada | Valor | Con IVA (19 %) | Queda del precio |
+| --- | --- | --- | --- |
+| 1 % | $16.500.000 | $19.635.000 | $1.630.365.000 |
+| 2 % | $33.000.000 | $39.270.000 | $1.610.730.000 |
+| 2,5 % | $41.250.000 | $49.087.500 | $1.600.912.500 |
+| 3 % | $49.500.000 | $58.905.000 | $1.591.095.000 |
+| 4 % | $66.000.000 | $78.540.000 | $1.571.460.000 |
+| 5 % | $82.500.000 | $98.175.000 | $1.551.825.000 |
+
+Ninguna ley fija el porcentaje: se pacta por escrito antes de mostrar el inmueble. El IVA solo se cobra si quien intermedia es responsable de IVA.
+
+## ¿Dónde cuesta un apartamento cerca de $1.650 millones?
+
+Lugares donde el precio típico de un apartamento en venta es casi ese, al 25 de diciembre de 2026.
+
+| Lugar | Mediana de venta | Comisión del 3 % | Avisos |
+| --- | --- | --- | --- |
+| Los Alpes, Bogotá | $1.570.000.000 | $47.100.000 | 28 |
+| La Tomatera, Medellín | $1.595.000.000 | $47.850.000 | 117 |
+| Los Rosales Emaus, Bogotá | $1.600.000.000 | $48.000.000 | 88 |
+| Bosques de la Cañada, Bogotá | $1.600.000.000 | $48.000.000 | 55 |
+| El Refugio I, Bogotá | $1.600.000.000 | $48.000.000 | 70 |
+| Chico Reservado, Bogotá | $1.622.000.000 | $48.660.000 | 752 |
+| El Nogal, Bogotá | $1.650.000.000 | $49.500.000 | 515 |
+| Castillogrande, Cartagena | $1.650.000.000 | $49.500.000 | 608 |
+| Castillo Grande, Cartagena | $1.650.000.000 | $49.500.000 | 152 |
+| Los Rosales Norte, Bogotá | $1.674.790.530 | $50.243.716 | 158 |
+
+## Precios cercanos
+
+| Precio de venta | 1 % | 2 % | 3 % | 3 % con IVA |
+| --- | --- | --- | --- | --- |
+| $1.400 millones | $14.000.000 | $28.000.000 | $42.000.000 | $49.980.000 |
+| $1.450 millones | $14.500.000 | $29.000.000 | $43.500.000 | $51.765.000 |
+| $1.500 millones | $15.000.000 | $30.000.000 | $45.000.000 | $53.550.000 |
+| $1.550 millones | $15.500.000 | $31.000.000 | $46.500.000 | $55.335.000 |
+| $1.600 millones | $16.000.000 | $32.000.000 | $48.000.000 | $57.120.000 |
+| $1.650 millones | $16.500.000 | $33.000.000 | $49.500.000 | $58.905.000 |
+| $1.700 millones | $17.000.000 | $34.000.000 | $51.000.000 | $60.690.000 |
+| $1.750 millones | $17.500.000 | $35.000.000 | $52.500.000 | $62.475.000 |
+| $1.800 millones | $18.000.000 | $36.000.000 | $54.000.000 | $64.260.000 |
+| $1.850 millones | $18.500.000 | $37.000.000 | $55.500.000 | $66.045.000 |
+| $1.900 millones | $19.000.000 | $38.000.000 | $57.000.000 | $67.830.000 |
+
+¿Cuánto te queda al vender?Ver la tabla completaMás datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cuánto es el 3 % de $1.650 millones?
+
+$49.500.000. Con IVA, $58.905.000.
+
+### ¿Qué pasa si no firmo un porcentaje?
+
+El Código de Comercio dice que se paga la comisión usual, por partes iguales entre comprador y vendedor.
+
+## De dónde sale
+
+- Cámara de Comercio de Neiva, estudio de costumbre mercantil de 2013: la comisión por intermediar una venta va del 1 % al 3 % y la paga el vendedor; 17 de 19 empresas encuestadas cobraban 3 %.
+- Código de Comercio, artículo 1341: si no se pacta, la comisión es la usual y se paga por partes iguales.
+- Aptologia: mediana de los apartamentos en venta publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+Es una guía para hacer cuentas; el valor final lo liquidan la notaría, la oficina de registro y tu contador.
+
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Comisión inmobiliaria por vender en $1.650 millones. https://www.aptologia.com/comision-inmobiliaria/1650-millones

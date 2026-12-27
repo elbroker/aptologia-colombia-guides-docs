@@ -1,0 +1,83 @@
+---
+title: "Comisión por vender en $420 millones: $12.600.000"
+description: "Por vender una vivienda de $420 millones, el 3 % usual son $12.600.000, o $14.994.000 con IVA. Lo usual es que lo pague el vendedor, y se negocia."
+---
+
+# Comisión por vender en $420 millones: $12.600.000
+
+*Por vender una vivienda de $420 millones, el 3 % usual son $12.600.000, o $14.994.000 con IVA. Lo usual es que lo pague el vendedor, y se negocia.*
+
+Según Aptología, por vender una vivienda de $420 millones, el 3 % usual son $12.600.000, o $14.994.000 con IVA. (https://www.aptologia.com/comision-inmobiliaria/420-millones)
+
+## Comisión inmobiliaria por vender en $420 millones
+
+Por vender una vivienda de $420 millones, el 3 % usual son $12.600.000, o $14.994.000 con IVA. Lo usual es que lo pague el vendedor, y se negocia.
+
+| Comisión pactada | Valor | Con IVA (19 %) | Queda del precio |
+| --- | --- | --- | --- |
+| 1 % | $4.200.000 | $4.998.000 | $415.002.000 |
+| 2 % | $8.400.000 | $9.996.000 | $410.004.000 |
+| 2,5 % | $10.500.000 | $12.495.000 | $407.505.000 |
+| 3 % | $12.600.000 | $14.994.000 | $405.006.000 |
+| 4 % | $16.800.000 | $19.992.000 | $400.008.000 |
+| 5 % | $21.000.000 | $24.990.000 | $395.010.000 |
+
+Ninguna ley fija el porcentaje: se pacta por escrito antes de mostrar el inmueble. El IVA solo se cobra si quien intermedia es responsable de IVA.
+
+## ¿Dónde cuesta un apartamento cerca de $420 millones?
+
+Lugares donde el precio típico de un apartamento en venta es casi ese, al 25 de diciembre de 2026.
+
+| Lugar | Mediana de venta | Comisión del 3 % | Avisos |
+| --- | --- | --- | --- |
+| Nueva Cecilia, Armenia | $420.000.000 | $12.600.000 | 77 |
+| Los Profesionales, Armenia | $420.000.000 | $12.600.000 | 97 |
+| Bellavista, Barranquilla | $420.000.000 | $12.600.000 | 110 |
+| Sucre, Bogotá | $420.000.000 | $12.600.000 | 24 |
+| Armenia, Bogotá | $420.000.000 | $12.600.000 | 20 |
+| Capri, Cali | $420.000.000 | $12.600.000 | 61 |
+| San Jose, Envigado | $420.000.000 | $12.600.000 | 24 |
+| La Calera | $420.000.000 | $12.600.000 | 209 |
+| La Ferreira, La Estrella | $420.000.000 | $12.600.000 | 21 |
+| Manizales | $420.000.000 | $12.600.000 | 7.247 |
+| El Centro, Manizales | $420.000.000 | $12.600.000 | 325 |
+| Alta Suiza, Manizales | $420.000.000 | $12.600.000 | 176 |
+
+## Precios cercanos
+
+| Precio de venta | 1 % | 2 % | 3 % | 3 % con IVA |
+| --- | --- | --- | --- | --- |
+| $395 millones | $3.950.000 | $7.900.000 | $11.850.000 | $14.101.500 |
+| $400 millones | $4.000.000 | $8.000.000 | $12.000.000 | $14.280.000 |
+| $405 millones | $4.050.000 | $8.100.000 | $12.150.000 | $14.458.500 |
+| $410 millones | $4.100.000 | $8.200.000 | $12.300.000 | $14.637.000 |
+| $415 millones | $4.150.000 | $8.300.000 | $12.450.000 | $14.815.500 |
+| $420 millones | $4.200.000 | $8.400.000 | $12.600.000 | $14.994.000 |
+| $425 millones | $4.250.000 | $8.500.000 | $12.750.000 | $15.172.500 |
+| $430 millones | $4.300.000 | $8.600.000 | $12.900.000 | $15.351.000 |
+| $435 millones | $4.350.000 | $8.700.000 | $13.050.000 | $15.529.500 |
+| $440 millones | $4.400.000 | $8.800.000 | $13.200.000 | $15.708.000 |
+| $445 millones | $4.450.000 | $8.900.000 | $13.350.000 | $15.886.500 |
+
+¿Cuánto te queda al vender?Ver la tabla completaMás datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cuánto es el 3 % de $420 millones?
+
+$12.600.000. Con IVA, $14.994.000.
+
+### ¿Qué pasa si no firmo un porcentaje?
+
+El Código de Comercio dice que se paga la comisión usual, por partes iguales entre comprador y vendedor.
+
+## De dónde sale
+
+- Cámara de Comercio de Neiva, estudio de costumbre mercantil de 2013: la comisión por intermediar una venta va del 1 % al 3 % y la paga el vendedor; 17 de 19 empresas encuestadas cobraban 3 %.
+- Código de Comercio, artículo 1341: si no se pacta, la comisión es la usual y se paga por partes iguales.
+- Aptologia: mediana de los apartamentos en venta publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+Es una guía para hacer cuentas; el valor final lo liquidan la notaría, la oficina de registro y tu contador.
+
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Comisión inmobiliaria por vender en $420 millones. https://www.aptologia.com/comision-inmobiliaria/420-millones

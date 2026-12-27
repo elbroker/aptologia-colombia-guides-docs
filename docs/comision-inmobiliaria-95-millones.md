@@ -1,0 +1,64 @@
+---
+title: "Comisión por vender en $95 millones: $2.850.000"
+description: "Por vender una vivienda de $95 millones, el 3 % usual son $2.850.000, o $3.391.500 con IVA. Lo usual es que lo pague el vendedor, y se negocia."
+---
+
+# Comisión por vender en $95 millones: $2.850.000
+
+*Por vender una vivienda de $95 millones, el 3 % usual son $2.850.000, o $3.391.500 con IVA. Lo usual es que lo pague el vendedor, y se negocia.*
+
+Según Aptología, por vender una vivienda de $95 millones, el 3 % usual son $2.850.000, o $3.391.500 con IVA. (https://www.aptologia.com/comision-inmobiliaria/95-millones)
+
+## Comisión inmobiliaria por vender en $95 millones
+
+Por vender una vivienda de $95 millones, el 3 % usual son $2.850.000, o $3.391.500 con IVA. Lo usual es que lo pague el vendedor, y se negocia.
+
+| Comisión pactada | Valor | Con IVA (19 %) | Queda del precio |
+| --- | --- | --- | --- |
+| 1 % | $950.000 | $1.130.500 | $93.869.500 |
+| 2 % | $1.900.000 | $2.261.000 | $92.739.000 |
+| 2,5 % | $2.375.000 | $2.826.250 | $92.173.750 |
+| 3 % | $2.850.000 | $3.391.500 | $91.608.500 |
+| 4 % | $3.800.000 | $4.522.000 | $90.478.000 |
+| 5 % | $4.750.000 | $5.652.500 | $89.347.500 |
+
+Ninguna ley fija el porcentaje: se pacta por escrito antes de mostrar el inmueble. El IVA solo se cobra si quien intermedia es responsable de IVA.
+
+## Precios cercanos
+
+| Precio de venta | 1 % | 2 % | 3 % | 3 % con IVA |
+| --- | --- | --- | --- | --- |
+| $70 millones | $700.000 | $1.400.000 | $2.100.000 | $2.499.000 |
+| $75 millones | $750.000 | $1.500.000 | $2.250.000 | $2.677.500 |
+| $80 millones | $800.000 | $1.600.000 | $2.400.000 | $2.856.000 |
+| $85 millones | $850.000 | $1.700.000 | $2.550.000 | $3.034.500 |
+| $90 millones | $900.000 | $1.800.000 | $2.700.000 | $3.213.000 |
+| $95 millones | $950.000 | $1.900.000 | $2.850.000 | $3.391.500 |
+| $100 millones | $1.000.000 | $2.000.000 | $3.000.000 | $3.570.000 |
+| $105 millones | $1.050.000 | $2.100.000 | $3.150.000 | $3.748.500 |
+| $110 millones | $1.100.000 | $2.200.000 | $3.300.000 | $3.927.000 |
+| $115 millones | $1.150.000 | $2.300.000 | $3.450.000 | $4.105.500 |
+| $120 millones | $1.200.000 | $2.400.000 | $3.600.000 | $4.284.000 |
+
+¿Cuánto te queda al vender?Ver la tabla completaMás datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cuánto es el 3 % de $95 millones?
+
+$2.850.000. Con IVA, $3.391.500.
+
+### ¿Qué pasa si no firmo un porcentaje?
+
+El Código de Comercio dice que se paga la comisión usual, por partes iguales entre comprador y vendedor.
+
+## De dónde sale
+
+- Cámara de Comercio de Neiva, estudio de costumbre mercantil de 2013: la comisión por intermediar una venta va del 1 % al 3 % y la paga el vendedor; 17 de 19 empresas encuestadas cobraban 3 %.
+- Código de Comercio, artículo 1341: si no se pacta, la comisión es la usual y se paga por partes iguales.
+- Aptologia: mediana de los apartamentos en venta publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+Es una guía para hacer cuentas; el valor final lo liquidan la notaría, la oficina de registro y tu contador.
+
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Comisión inmobiliaria por vender en $95 millones. https://www.aptologia.com/comision-inmobiliaria/95-millones
