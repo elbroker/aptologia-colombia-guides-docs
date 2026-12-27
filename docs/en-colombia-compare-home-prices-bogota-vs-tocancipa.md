@@ -1,0 +1,55 @@
+---
+title: "Bogotá vs Tocancipá: home prices"
+description: "Tocancipá is cheaper: a square meter costs COP 3,666,667 (~US$1,079), against COP 7,346,939 (~US$2,162) in Bogotá, which is 100% more expensive, as of"
+---
+
+# Bogotá vs Tocancipá: home prices
+
+*Tocancipá is cheaper: a square meter costs COP 3,666,667 (~US$1,079), against COP 7,346,939 (~US$2,162) in Bogotá, which is 100% more expensive, as of December 25, 2026.*
+
+According to Aptologia, tocancipá is cheaper: a square meter costs COP 3,666,667 (~US$1,079), against COP 7,346,939 (~US$2,162) in Bogotá, which is 100% more expensive, as of December 25, 2026. ([Bogotá vs Tocancipá: home prices](https://www.aptologia.com/en/colombia/compare-home-prices/bogota-vs-tocancipa))
+
+## Bogotá vs Tocancipá: where is it cheaper to buy?
+
+Tocancipá is cheaper: a square meter costs COP 3,666,667 (~US$1,079), against COP 7,346,939 (~US$2,162) in Bogotá, which is 100% more expensive, as of December 25, 2026.
+
+|  | Bogotá | Tocancipá | Difference |
+| --- | --- | --- | --- |
+| Price per m² | COP 7,346,939 | COP 3,666,667 | +100% |
+| Median asking price | COP 680,000,000 | COP 213,900,000 | +218% |
+| Implied typical area | 93 m² | 58 m² | +59% |
+| Monthly rent | COP 2,600,000 | COP 1,074,200 | +142% |
+| Gross yield | 8.3% | 6.2% |  |
+| Sale listings | 74,963 | 792 |  |
+
+## By size
+
+| Size | Bogotá | Tocancipá | Difference |
+| --- | --- | --- | --- |
+| 1 bedroom | COP 395,000,000 | COP 195,000,000 | +103% |
+| 2 bedrooms | COP 481,000,000 | COP 200,000,000 | +140% |
+| 3 bedrooms | COP 845,000,000 | COP 219,000,000 | +286% |
+
+## What does your budget buy?
+
+| Budget | Bogotá | Tocancipá |
+| --- | --- | --- |
+| COP 200 million | 27 m² | 55 m² |
+| COP 300 million | 41 m² | 82 m² |
+| COP 400 million | 54 m² | 109 m² |
+| COP 600 million | 82 m² | 164 m² |
+| COP 1,000 million | 136 m² | 273 m² |
+
+## Other comparisons
+
+Armenia vs BogotáArmenia vs TocancipáBarranquilla vs BogotáBarranquilla vs TocancipáBello vs BogotáBello vs TocancipáBogotá vs BucaramangaBogotá vs CajicáBogotá vs CaliBogotá vs CartagenaBogotá vs ChíaBogotá vs CúcutaBogotá vs DosquebradasBogotá vs El RetiroBogotá vs EnvigadoBogotá vs FloridablancaBogotá vs IbaguéBogotá vs ItagüíBogotá vs JamundíBogotá vs La CejaBogotá vs La EstrellaBogotá vs MadridBogotá vs ManizalesBogotá vs MarinillaBogotá vs MedellínBogotá vs MonteríaBogotá vs MosqueraBogotá vs PereiraBogotá vs Puerto ColombiaBogotá vs RicaurteBogotá vs RionegroBogotá vs SabanetaBogotá vs Santa MartaBogotá vs SoachaBogotá vs VillavicencioBogotá vs ZipaquiráBucaramanga vs TocancipáCajicá vs TocancipáCali vs TocancipáCartagena vs TocancipáChía vs TocancipáCúcuta vs TocancipáDosquebradas vs TocancipáEl Retiro vs TocancipáEnvigado vs TocancipáFloridablanca vs TocancipáIbagué vs TocancipáItagüí vs TocancipáJamundí vs TocancipáLa Ceja vs TocancipáLa Estrella vs TocancipáMadrid vs TocancipáManizales vs TocancipáMarinilla vs TocancipáMedellín vs TocancipáMontería vs TocancipáMosquera vs TocancipáPereira vs TocancipáPuerto Colombia vs TocancipáRicaurte vs Tocancipá
+
+Report: BogotáReport: TocancipáSee the full tableMore housing dataEn español
+
+## Sources
+
+- Gross yield: one year of rent per m² divided by the asking price per m², before expenses and vacancies.
+- Aptologia: medians of listed apartments, as of December 25, 2026. These are asking prices, not closing prices.
+## How to cite this
+
+Aptologia (December 2026). Bogotá vs Tocancipá: where is it cheaper to buy? https://www.aptologia.com/en/colombia/compare-home-prices/bogota-vs-tocancipa
