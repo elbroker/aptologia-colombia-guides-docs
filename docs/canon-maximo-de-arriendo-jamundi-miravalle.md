@@ -1,0 +1,52 @@
+---
+title: "Arriendo máximo legal en Miravalle, Jamundí: $1.920.000"
+description: "Por la vivienda típica de Miravalle, Jamundí, que vale $192.000.000, la ley permite cobrar hasta $1.920.000 al mes. El arriendo mediano que se pide es"
+---
+
+# Arriendo máximo legal en Miravalle, Jamundí: $1.920.000
+
+*Por la vivienda típica de Miravalle, Jamundí, que vale $192.000.000, la ley permite cobrar hasta $1.920.000 al mes. El arriendo mediano que se pide es $1.100.000, al 25 de diciembre de 2026.*
+
+Según Aptología, por la vivienda típica de Miravalle, Jamundí, que vale $192.000.000, la ley permite cobrar hasta $1.920.000 al mes. ([Arriendo máximo legal en Miravalle, Jamundí: $1.920.000](https://www.aptologia.com/canon-maximo-de-arriendo/jamundi/miravalle))
+
+## ¿Cuánto es lo máximo que pueden cobrar de arriendo en Miravalle, Jamundí?
+
+Por la vivienda típica de Miravalle, Jamundí, que vale $192.000.000, la ley permite cobrar hasta $1.920.000 al mes. El arriendo mediano que se pide es $1.100.000, al 25 de diciembre de 2026.
+
+La ley no deja cobrar al mes más del 1 % del valor comercial de la vivienda. Para esa cuenta, el valor comercial no puede pasar de dos veces el avalúo catastral.
+
+Comparando el metro cuadrado, en Miravalle, Jamundí se pide al mes el 0,52 % del precio de venta.
+
+## Por número de habitaciones
+
+| Tamaño | Precio de venta | Tope legal | Lo que piden |
+| --- | --- | --- | --- |
+| 2 habitaciones | $185.000.000 | $1.850.000 | $950.000 |
+| 3 habitaciones | $202.000.000 | $2.020.000 | $1.100.000 |
+
+## Otros lugares
+
+| Lugar | Precio de venta | Tope legal | Arriendo mediano |
+| --- | --- | --- | --- |
+| Los Naranjos | $210.000.000 | $2.100.000 | $1.100.000 |
+| Alfaguara | $350.000.000 | $3.500.000 | $1.290.000 |
+| La Pradera | $280.000.000 | $2.800.000 | $1.300.000 |
+| Parque Natura | $220.000.000 | $2.200.000 | $1.300.000 |
+
+## Relacionado
+
+Sueldo para arrendar en MiravalleArriendo por estrato en JamundíArriendo de casas en JamundíArriendo de amoblados en JamundíSueldo para arrendar: todo el paísComparar arriendos: todo el paísQué arriendas con tu plata: todo el paísArriendo máximo legal: todo el paísCuánto debe ir mi arriendo: todo el paísArriendo por estrato: todo el paísArriendo de casas: todo el paísArriendo de apartaestudios: todo el paísArriendo de amoblados: todo el paísMás datos de vivienda
+
+## Preguntas frecuentes
+
+### ¿Y si me cobran más del 1 %?
+
+Puedes pedir que lo ajusten y llevar el caso a la alcaldía, que vigila los arriendos de vivienda.
+
+## De dónde sale
+
+- Aptologia: medianas de los arriendos publicados, al 25 de diciembre de 2026. Son precios pedidos.
+- Ley 820 de 2003, artículos 18 y 20.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto es lo máximo que pueden cobrar de arriendo en Miravalle, Jamundí? https://www.aptologia.com/canon-maximo-de-arriendo/jamundi/miravalle
