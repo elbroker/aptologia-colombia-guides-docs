@@ -1,0 +1,103 @@
+---
+title: "Vender en Santa Rita, Cali: cuánto te queda"
+description: "Al vender un apartamento de precio típico en Santa Rita, Cali ($1.380.000.000, la mediana de 141 en venta al 25 de diciembre de 2026) te quedan unos $"
+---
+
+# Vender en Santa Rita, Cali: cuánto te queda
+
+*Al vender un apartamento de precio típico en Santa Rita, Cali ($1.380.000.000, la mediana de 141 en venta al 25 de diciembre de 2026) te quedan unos $1.314.363.729 con inmobiliaria, o $1.363.629.729 si vendes directo, antes del impuesto de ganancia ocasional.*
+
+Según Aptología, al vender un apartamento de precio típico en Santa Rita, Cali ($1.380.000.000, la mediana de 141 en venta al 25 de diciembre de 2026) te quedan unos $1.314.363.729 con inmobiliaria, o $1.363.629.729 si vendes directo, antes del impuesto de ganancia ocasional. ([Aptología](https://www.aptologia.com/cuanto-queda-al-vender/cali/santa-rita))
+
+## ¿Cuánto te queda si vendes un apartamento en Santa Rita, Cali?
+
+Al vender un apartamento de precio típico en Santa Rita, Cali ($1.380.000.000, la mediana de 141 en venta al 25 de diciembre de 2026) te quedan unos $1.314.363.729 con inmobiliaria, o $1.363.629.729 si vendes directo, antes del impuesto de ganancia ocasional.
+
+| Concepto | Con inmobiliaria | Venta directa |
+| --- | --- | --- |
+| Precio de venta | $1.380.000.000 | $1.380.000.000 |
+| Comisión del 3 % | −$41.400.000 | $0 |
+| IVA de la comisión (19 %) | −$7.866.000 | $0 |
+| Mitad de la notaría | −$2.570.271 | −$2.570.271 |
+| Retención en la fuente (1 %) | −$13.800.000 | −$13.800.000 |
+| Te queda | $1.314.363.729 | $1.363.629.729 |
+
+La comisión se negocia, y el IVA solo se cobra si quien intermedia es responsable de IVA. La retención es un anticipo: se descuenta cuando declaras renta.
+
+## Impuesto de ganancia ocasional según cuánto te costó
+
+Si la tuviste dos años o más, el impuesto es el 15 % de la utilidad. En la casa donde vives, los primeros $261.870.000 de utilidad quedan exentos si cumples los requisitos. No descuenta mejoras ni gastos.
+
+| Te costó | Utilidad | Impuesto | Si es tu vivienda |
+| --- | --- | --- | --- |
+| $414.000.000 | $966.000.000 | $144.900.000 | $105.619.500 |
+| $690.000.000 | $690.000.000 | $103.500.000 | $64.219.500 |
+| $966.000.000 | $414.000.000 | $62.100.000 | $22.819.500 |
+| $1.242.000.000 | $138.000.000 | $20.700.000 | $0 |
+
+## Según el tamaño, en Santa Rita
+
+| Tamaño | Mediana de venta | Con inmobiliaria | Venta directa |
+| --- | --- | --- | --- |
+| 1 habitación | $580.000.000 | $552.358.179 | $573.064.179 |
+| 2 habitaciones | $980.000.000 | $933.364.179 | $968.350.179 |
+| 3 habitaciones | $1.400.000.000 | $1.333.414.029 | $1.383.394.029 |
+| 4 o más habitaciones | $1.200.000.000 | $1.142.911.029 | $1.185.751.029 |
+
+## Barrios de Cali con precio parecido
+
+| Lugar | Mediana de venta | Queda al vendedor |
+| --- | --- | --- |
+| Ciudad Jardin | $800.000.000 | $761.911.479 |
+| Menga | $830.000.000 | $790.486.929 |
+| Oeste | $850.000.000 | $809.537.229 |
+| Santa Teresita Norte | $850.000.000 | $809.537.229 |
+| Santa Monica | $890.000.000 | $847.637.829 |
+| Santa Teresita | $920.000.000 | $876.213.279 |
+| Pance | $950.000.000 | $904.788.729 |
+| La Arboleda | $980.000.000 | $933.364.179 |
+| Santa Monica Residencial | $990.000.000 | $942.889.329 |
+| Aguacatal | $1.000.000.000 | $952.414.479 |
+| Arboledas | $1.000.000.000 | $952.414.479 |
+| Normandia | $1.390.000.000 | $1.323.888.879 |
+
+## Precios cercanos
+
+| Precio de venta | Comisión 3 % + IVA | Notaría y retención | Te queda |
+| --- | --- | --- | --- |
+| $1.150 millones | $41.055.000 | $13.659.721 | $1.095.285.279 |
+| $1.200 millones | $42.840.000 | $14.248.971 | $1.142.911.029 |
+| $1.250 millones | $44.625.000 | $14.838.221 | $1.190.536.779 |
+| $1.300 millones | $46.410.000 | $15.427.471 | $1.238.162.529 |
+| $1.350 millones | $48.195.000 | $16.016.721 | $1.285.788.279 |
+| $1.400 millones | $49.980.000 | $16.605.971 | $1.333.414.029 |
+| $1.450 millones | $51.765.000 | $17.195.221 | $1.381.039.779 |
+| $1.500 millones | $53.550.000 | $17.784.471 | $1.428.665.529 |
+| $1.550 millones | $55.335.000 | $18.379.521 | $1.476.285.479 |
+| $1.600 millones | $57.120.000 | $18.968.771 | $1.523.911.229 |
+| $1.650 millones | $58.905.000 | $19.558.021 | $1.571.536.979 |
+
+Gastos de notaría y registroComisión inmobiliariaCalcula tu ganancia ocasionalVer la tabla completaPrecios de venta en Santa RitaInforme de viviendaPrecio en salarios mínimos¿Sirve para la visa de inversionista?Más datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cuánto cuesta vender en Santa Rita, Cali?
+
+Con comisión del 3 % más IVA, la mitad de la notaría y la retención, $65.636.271: el 4,8 % del precio.
+
+### ¿Quién paga la comisión de la inmobiliaria?
+
+Lo usual es que la pague el vendedor. Lo que manda es el contrato que firmes.
+
+## De dónde sale
+
+- Superintendencia de Notariado y Registro, resoluciones RES-2026-000964-6 (tarifas notariales) y RES-2026-001726-6 (tarifas de registro).
+- Estatuto Tributario, artículo 398: retención del 1 % al vendedor persona natural.
+- Estatuto Tributario, artículos 311-1 y 314: ganancia ocasional del 15 % y exención de 5.000 UVT para la vivienda de habitación (UVT 2026: $52.374).
+- Cámara de Comercio de Neiva, estudio de costumbre mercantil de 2013: la comisión por intermediar una venta va del 1 % al 3 % y la paga el vendedor; 17 de 19 empresas encuestadas cobraban 3 %.
+- Aptologia: mediana de los apartamentos en venta publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+Es una guía para hacer cuentas; el valor final lo liquidan la notaría, la oficina de registro y tu contador.
+
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto te queda si vendes un apartamento en Santa Rita, Cali? https://www.aptologia.com/cuanto-queda-al-vender/cali/santa-rita
