@@ -1,0 +1,95 @@
+---
+title: "Closing costs in Los Laureles, Manizales, Colombia"
+description: "Closing on a typically priced apartment in Los Laureles, Manizales (COP 575,000,000 (~US$169,176), the median of 112 listed as of December 25, 2026) c"
+---
+
+# Closing costs in Los Laureles, Manizales, Colombia
+
+*Closing on a typically priced apartment in Los Laureles, Manizales (COP 575,000,000 (~US$169,176), the median of 112 listed as of December 25, 2026) costs the buyer COP 14,694,941 (~US$4,324), 2.6% of the price, at the official 2026 rates.*
+
+According to Aptologia, closing on a typically priced apartment in Los Laureles, Manizales (COP 575,000,000 (~US$169,176), the median of 112 listed as of December 25, 2026) costs the buyer COP 14,694,941 (~US$4,324), 2.6% of the price, at the official 2026 rates. ([Aptologia](https://www.aptologia.com/en/colombia/closing-costs/manizales/los-laureles))
+
+## Closing costs in Los Laureles, Manizales: notary and registry fees
+
+Closing on a typically priced apartment in Los Laureles, Manizales (COP 575,000,000 (~US$169,176), the median of 112 listed as of December 25, 2026) costs the buyer COP 14,694,941 (~US$4,324), 2.6% of the price, at the official 2026 rates.
+
+| Item | Total | Buyer | Seller |
+| --- | --- | --- | --- |
+| Notary fee | COP 1,755,122 | COP 877,561 | COP 877,561 |
+| Deed sheets (14) | COP 78,400 | COP 39,200 | COP 39,200 |
+| VAT on notary (19%) | COP 348,369 | COP 174,185 | COP 174,185 |
+| Notary levies | COP 71,900 | COP 35,950 | COP 35,950 |
+| Registration tax (1%) | COP 5,750,000 | COP 5,750,000 | COP 0 |
+| Registry fee (13.33 per thousand) | COP 7,664,750 | COP 7,664,750 | COP 0 |
+| Systems charge (2%) | COP 153,295 | COP 153,295 | COP 0 |
+| Withholding tax (1%) | COP 5,750,000 | COP 0 | COP 5,750,000 |
+| Total | COP 21,571,836 | COP 14,694,941 | COP 6,876,896 |
+
+Each department sets the registration tax between 0.5% and 1%; we use the maximum. At 0.5% the buyer pays COP 11,819,941. Fees apply to the higher of the price and the cadastral value, assuming 14 deed sheets.
+
+## By size, in Los Laureles
+
+| Size | Median asking price | Buyer pays | Seller pays |
+| --- | --- | --- | --- |
+| 2 bedrooms | COP 455,000,000 | COP 11,300,756 | COP 5,453,096 |
+| 3 bedrooms | COP 570,000,000 | COP 14,568,033 | COP 6,817,971 |
+| 4+ bedrooms | COP 628,000,000 | COP 16,040,165 | COP 7,501,501 |
+
+## Manizales neighborhoods with similar prices
+
+| Place | Median asking price | Buyer pays |
+| --- | --- | --- |
+| Versalles | COP 450,000,000 | COP 11,177,571 |
+| Baja Suiza | COP 450,000,000 | COP 11,177,571 |
+| Los Rosales | COP 470,000,000 | COP 11,670,311 |
+| Palermo | COP 550,000,000 | COP 14,060,401 |
+| Guayacanes | COP 550,000,000 | COP 14,060,401 |
+| Belén | COP 560,000,000 | COP 14,314,217 |
+| Palogrande | COP 570,000,000 | COP 14,568,033 |
+| Avenida Santander | COP 590,000,000 | COP 15,075,665 |
+| La Camelia | COP 595,000,000 | COP 15,202,573 |
+| Milan | COP 620,000,000 | COP 15,837,113 |
+| El Trebol | COP 650,000,000 | COP 16,598,561 |
+| Cable | COP 690,000,000 | COP 17,613,825 |
+
+## Nearby prices
+
+| Price | Notary | Registry | Buyer pays | Seller pays |
+| --- | --- | --- | --- | --- |
+| COP 520 million | COP 2,057,441 | COP 12,270,232 | COP 13,298,953 | COP 6,228,721 |
+| COP 530 million | COP 2,093,141 | COP 12,506,198 | COP 13,552,769 | COP 6,346,571 |
+| COP 540 million | COP 2,128,841 | COP 12,742,164 | COP 13,806,585 | COP 6,464,421 |
+| COP 550 million | COP 2,164,541 | COP 12,978,130 | COP 14,060,401 | COP 6,582,271 |
+| COP 560 million | COP 2,200,241 | COP 13,214,096 | COP 14,314,217 | COP 6,700,121 |
+| COP 570 million | COP 2,235,941 | COP 13,450,062 | COP 14,568,033 | COP 6,817,971 |
+| COP 580 million | COP 2,271,641 | COP 13,686,028 | COP 14,821,849 | COP 6,935,821 |
+| COP 590 million | COP 2,307,341 | COP 13,921,994 | COP 15,075,665 | COP 7,053,671 |
+| COP 600 million | COP 2,343,041 | COP 14,157,960 | COP 15,329,481 | COP 7,171,521 |
+| COP 610 million | COP 2,378,741 | COP 14,393,926 | COP 15,583,297 | COP 7,289,371 |
+| COP 620 million | COP 2,414,441 | COP 14,629,892 | COP 15,837,113 | COP 7,407,221 |
+
+How much does the seller keep?See the full tableHome prices in Los LaurelesHousing reportPrice in minimum wagesDoes it qualify for the investor visa?More housing dataEn español
+
+## Frequently asked questions
+
+### How much are closing costs in Los Laureles, Manizales?
+
+The notary costs COP 2,253,791 in total, split in half; the registry, COP 13,568,045, is paid by the buyer.
+
+### Who pays what?
+
+The notary is split in half, the buyer pays the registry, and the seller pays the withholding tax. The parties can agree otherwise.
+
+## Sources
+
+- Superintendencia de Notariado y Registro, resolutions RES-2026-000964-6 (notary fees) and RES-2026-001726-6 (registry fees).
+- Law 223 of 1995, article 230: departmental registration tax, 0.5% to 1%.
+- Tax Statute, article 398: 1% withholding for individual sellers.
+- Aptologia: median of apartments listed for sale, as of December 25, 2026. These are asking prices, not closing prices.
+A guide for budgeting; the notary, the registry office and your accountant set the final amounts.
+
+US dollar figures use the market rate of 2026-12-25.
+
+## How to cite this
+
+Aptologia (December 2026). Closing costs in Los Laureles, Manizales: notary and registry fees. https://www.aptologia.com/en/colombia/closing-costs/manizales/los-laureles
