@@ -1,0 +1,72 @@
+---
+title: "What US$350,000 buys in Pereira"
+description: "US$350,000 (about COP 1,191 million) buys 292 m² in Cuba or 149 m² in Pinares Alto in Pereira, at typical prices per square meter. In 28 of 28 neighbo"
+---
+
+# What US$350,000 buys in Pereira
+
+*US$350,000 (about COP 1,191 million) buys 292 m² in Cuba or 149 m² in Pinares Alto in Pereira, at typical prices per square meter. In 28 of 28 neighborhoods the typical apartment costs that or less.*
+
+According to Aptologia, US$350,000 (about COP 1,191 million) buys 292 m² in Cuba or 149 m² in Pinares Alto in Pereira, at typical prices per square meter. (https://www.aptologia.com/en/colombia/what-can-i-buy/350000-dollars/pereira)
+
+## What can US$350,000 buy in Pereira?
+
+US$350,000 (about COP 1,191 million) buys 292 m² in Cuba or 149 m² in Pinares Alto in Pereira, at typical prices per square meter. In 28 of 28 neighborhoods the typical apartment costs that or less.
+
+## How many bedrooms in Pereira?
+
+| Size | Median asking price | Within budget? |
+| --- | --- | --- |
+| 1 bedroom | COP 360,000,000 | Yes |
+| 2 bedrooms | COP 400,000,000 | Yes |
+| 3 bedrooms | COP 440,000,000 | Yes |
+| 4+ bedrooms | COP 780,000,000 | Yes |
+
+## By neighborhood in Pereira
+
+| Place | Buys | Median asking price | Price per m² |
+| --- | --- | --- | --- |
+| Cuba | 292 m² | COP 215,000,000 | COP 4,074,074 |
+| Centro | 257 m² | COP 420,000,000 | COP 4,634,146 |
+| Circunvalar | 254 m² | COP 455,000,000 | COP 4,690,722 |
+| Ciudad Jardin | 247 m² | COP 390,000,000 | COP 4,814,815 |
+| Jardín I | 246 m² | COP 470,000,000 | COP 4,844,961 |
+| Los Corales | 242 m² | COP 298,000,000 | COP 4,919,355 |
+| Condina | 238 m² | COP 280,000,000 | COP 5,000,000 |
+| Cuba Cuba | 238 m² | COP 300,000,000 | COP 5,000,000 |
+| Providencia | 238 m² | COP 310,000,000 | COP 5,000,000 |
+| La Villa | 229 m² | COP 350,000,000 | COP 5,194,805 |
+| Unicentro | 226 m² | COP 360,000,000 | COP 5,277,778 |
+| Los Alpes | 222 m² | COP 530,000,000 | COP 5,360,000 |
+| El Poblado | 222 m² | COP 315,000,000 | COP 5,369,863 |
+| Pinares de San Martin | 220 m² | COP 600,000,000 | COP 5,416,667 |
+| Maraya | 218 m² | COP 400,000,000 | COP 5,471,698 |
+| El Dorado | 210 m² | COP 395,000,000 | COP 5,657,895 |
+| Galicia | 208 m² | COP 398,000,000 | COP 5,737,705 |
+| El Jardin | 205 m² | COP 360,000,000 | COP 5,815,385 |
+| Jardín II | 203 m² | COP 395,000,000 | COP 5,857,143 |
+| Pinares | 198 m² | COP 670,000,000 | COP 6,000,000 |
+| Belmonte | 198 m² | COP 419,633,145 | COP 6,025,641 |
+| Avenida 30 de Agosto | 197 m² | COP 425,000,000 | COP 6,032,967 |
+| Alamos | 194 m² | COP 550,000,000 | COP 6,142,857 |
+| Av Sur | 189 m² | COP 435,000,000 | COP 6,285,714 |
+| Avenida Sur | 187 m² | COP 450,000,000 | COP 6,363,636 |
+| Aeropuerto | 185 m² | COP 430,000,000 | COP 6,438,356 |
+| Cerritos | 166 m² | COP 600,000,000 | COP 7,175,573 |
+| Pinares Alto | 149 m² | COP 910,000,000 | COP 8,000,000 |
+
+## Other budgets
+
+US$200,000US$225,000US$250,000US$300,000US$400,000US$500,000US$600,000US$750,000
+
+Set aside about COP 30,335,695 (~US$8,915) more for notary and registry fees.
+
+Housing reportIn minimum wagesInvestor visaClosing costsSelling costsMost expensive areasCheapest areasMost expensive to rentCheapest to rentSee the full tableMore housing dataEn español
+
+## Sources
+
+- Aptologia: medians of listed apartments, as of December 25, 2026. These are asking prices, not closing prices.
+- US dollar at COP 3,403, market rate of 2026-12-26.
+## How to cite this
+
+Aptologia (December 2026). What can US$350,000 buy in Pereira? https://www.aptologia.com/en/colombia/what-can-i-buy/350000-dollars/pereira
