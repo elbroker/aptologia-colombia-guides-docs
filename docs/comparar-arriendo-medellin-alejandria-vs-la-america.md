@@ -1,0 +1,48 @@
+---
+title: "Arriendo en Alejandría vs. La America, Medellín"
+description: "Arrendar es 148 % más caro en Alejandría que en La America en Medellín: $6.200.000 al mes frente a $2.500.000, al 25 de diciembre de 2026."
+---
+
+# Arriendo en Alejandría vs. La America, Medellín
+
+*Arrendar es 148 % más caro en Alejandría que en La America en Medellín: $6.200.000 al mes frente a $2.500.000, al 25 de diciembre de 2026.*
+
+Según Aptología, arrendar es 148 % más caro en Alejandría que en La America en Medellín: $6.200.000 al mes frente a $2.500.000, al 25 de diciembre de 2026. ([Arriendo en Alejandría vs. La America, Medellín](https://www.aptologia.com/comparar-arriendo/medellin/alejandria-vs-la-america))
+
+## ¿Dónde es más caro arrendar en Medellín: Alejandría o La America?
+
+Arrendar es 148 % más caro en Alejandría que en La America en Medellín: $6.200.000 al mes frente a $2.500.000, al 25 de diciembre de 2026.
+
+| Dato | Alejandría | La America |
+| --- | --- | --- |
+| Arriendo mediano | $6.200.000 | $2.500.000 |
+| 8 de cada 10 están entre | $3.900.000 – $12.000.000 | $1.600.000 – $3.700.000 |
+| Por m² al mes | $55.288 | $37.778 |
+| Sueldo para pagarlo (30 %) | $20.666.667 | $8.333.333 |
+| Avisos | 611 | 439 |
+
+## Por número de habitaciones
+
+| Tamaño | Alejandría | La America | Diferencia |
+| --- | --- | --- | --- |
+| 1 habitación | $4.400.000 | $1.800.000 | Alejandría +$2.600.000 |
+| 2 habitaciones | $5.600.000 | $2.300.000 | Alejandría +$3.300.000 |
+| 3 habitaciones | $7.000.000 | $2.950.000 | Alejandría +$4.050.000 |
+| 4 o más habitaciones | $9.200.000 | $3.350.000 | Alejandría +$5.850.000 |
+
+La diferencia en un año es de $44.400.000.
+
+## Otras comparaciones
+
+Buenos Aires vs. La AmericaAlejandría vs. El PobladoLa America vs. La FloridaAlejandría vs. Las PalmasAlejandría vs. LaurelesCastropol vs. La AmericaEl Tesoro vs. La AmericaLa America vs. Las PalmasLa America vs. LaurelesAlejandría vs. RobledoLa America vs. LalindeLa America vs. RobledoAlejandría vs. La CandelariaAlejandría vs. La CastellanaAlejandría vs. La FloridaAlejandría vs. Lalinde
+
+## Relacionado
+
+Sueldo para arrendar en AlejandríaSueldo para arrendar en La AmericaSueldo para arrendar: todo el paísComparar arriendos: todo el paísQué arriendas con tu plata: todo el paísArriendo máximo legal: todo el paísCuánto debe ir mi arriendo: todo el paísArriendo por estrato: todo el paísArriendo de casas: todo el paísArriendo de apartaestudios: todo el paísArriendo de amoblados: todo el paísMás datos de vivienda
+
+## De dónde sale
+
+- Aptologia: medianas de los arriendos publicados, al 25 de diciembre de 2026. Son precios pedidos.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Dónde es más caro arrendar en Medellín: Alejandría o La America? https://www.aptologia.com/comparar-arriendo/medellin/alejandria-vs-la-america
