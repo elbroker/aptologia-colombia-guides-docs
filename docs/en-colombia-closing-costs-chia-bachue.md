@@ -1,0 +1,92 @@
+---
+title: "Closing costs in Bachue, Chía, Colombia"
+description: "Closing on a typically priced apartment in Bachue, Chía (COP 275,000,000 (~US$80,816), the median of 35 listed as of December 25, 2026) costs the buye"
+---
+
+# Closing costs in Bachue, Chía, Colombia
+
+*Closing on a typically priced apartment in Bachue, Chía (COP 275,000,000 (~US$80,816), the median of 35 listed as of December 25, 2026) costs the buyer COP 6,499,751 (~US$1,910), 2.4% of the price, at the official 2026 rates.*
+
+According to Aptologia, closing on a typically priced apartment in Bachue, Chía (COP 275,000,000 (~US$80,816), the median of 35 listed as of December 25, 2026) costs the buyer COP 6,499,751 (~US$1,910), 2.4% of the price, at the official 2026 rates. ([Closing costs in Bachue, Chía, Colombia](https://www.aptologia.com/en/colombia/closing-costs/chia/bachue))
+
+## Closing costs in Bachue, Chía: notary and registry fees
+
+Closing on a typically priced apartment in Bachue, Chía (COP 275,000,000 (~US$80,816), the median of 35 listed as of December 25, 2026) costs the buyer COP 6,499,751 (~US$1,910), 2.4% of the price, at the official 2026 rates.
+
+| Item | Total | Buyer | Seller |
+| --- | --- | --- | --- |
+| Notary fee | COP 855,122 | COP 427,561 | COP 427,561 |
+| Deed sheets (14) | COP 78,400 | COP 39,200 | COP 39,200 |
+| VAT on notary (19%) | COP 177,369 | COP 88,685 | COP 88,685 |
+| Notary levies | COP 43,700 | COP 21,850 | COP 21,850 |
+| Registration tax (1%) | COP 2,750,000 | COP 2,750,000 | COP 0 |
+| Registry fee (11.31 per thousand) | COP 3,110,250 | COP 3,110,250 | COP 0 |
+| Systems charge (2%) | COP 62,205 | COP 62,205 | COP 0 |
+| Withholding tax (1%) | COP 2,750,000 | COP 0 | COP 2,750,000 |
+| Total | COP 9,827,046 | COP 6,499,751 | COP 3,327,296 |
+
+Each department sets the registration tax between 0.5% and 1%; we use the maximum. At 0.5% the buyer pays COP 5,124,751. Fees apply to the higher of the price and the cadastral value, assuming 14 deed sheets.
+
+## By size, in Bachue
+
+| Size | Median asking price | Buyer pays | Seller pays |
+| --- | --- | --- | --- |
+| 2 bedrooms | COP 271,000,000 | COP 6,406,466 | COP 3,280,156 |
+| 3 bedrooms | COP 280,000,000 | COP 6,616,357 | COP 3,386,221 |
+
+## Chía neighborhoods with similar prices
+
+| Place | Median asking price | Buyer pays |
+| --- | --- | --- |
+| Bojaca | COP 250,000,000 | COP 5,916,721 |
+| El Cairo | COP 300,000,000 | COP 7,082,781 |
+| Chía Centro | COP 304,000,000 | COP 7,180,565 |
+| Santa Lucia | COP 338,000,000 | COP 8,418,227 |
+| Centro | COP 339,900,000 | COP 8,465,037 |
+| Delicias Norte | COP 355,000,000 | COP 8,837,056 |
+| La Balsa | COP 370,000,000 | COP 9,206,611 |
+| Vereda la Balsa | COP 389,000,000 | COP 9,674,714 |
+| Aleros de la Sabana | COP 395,000,000 | COP 9,822,536 |
+| 20 de Julio | COP 430,000,000 | COP 10,684,831 |
+
+## Nearby prices
+
+| Price | Notary | Registry | Buyer pays | Seller pays |
+| --- | --- | --- | --- | --- |
+| COP 250 million | COP 1,065,341 | COP 5,384,050 | COP 5,916,721 | COP 3,032,671 |
+| COP 255 million | COP 1,083,191 | COP 5,491,731 | COP 6,033,327 | COP 3,091,596 |
+| COP 260 million | COP 1,101,041 | COP 5,599,412 | COP 6,149,933 | COP 3,150,521 |
+| COP 265 million | COP 1,118,891 | COP 5,707,093 | COP 6,266,539 | COP 3,209,446 |
+| COP 270 million | COP 1,136,741 | COP 5,814,774 | COP 6,383,145 | COP 3,268,371 |
+| COP 275 million | COP 1,154,591 | COP 5,922,455 | COP 6,499,751 | COP 3,327,296 |
+| COP 280 million | COP 1,172,441 | COP 6,030,136 | COP 6,616,357 | COP 3,386,221 |
+| COP 285 million | COP 1,190,291 | COP 6,137,817 | COP 6,732,963 | COP 3,445,146 |
+| COP 290 million | COP 1,208,141 | COP 6,245,498 | COP 6,849,569 | COP 3,504,071 |
+| COP 295 million | COP 1,225,991 | COP 6,353,179 | COP 6,966,175 | COP 3,562,996 |
+| COP 300 million | COP 1,243,841 | COP 6,460,860 | COP 7,082,781 | COP 3,621,921 |
+
+How much does the seller keep?See the full tableHome prices in BachueHousing reportPrice in minimum wagesDoes it qualify for the investor visa?More housing dataEn español
+
+## Frequently asked questions
+
+### How much are closing costs in Bachue, Chía?
+
+The notary costs COP 1,154,591 in total, split in half; the registry, COP 5,922,455, is paid by the buyer.
+
+### Who pays what?
+
+The notary is split in half, the buyer pays the registry, and the seller pays the withholding tax. The parties can agree otherwise.
+
+## Sources
+
+- Superintendencia de Notariado y Registro, resolutions RES-2026-000964-6 (notary fees) and RES-2026-001726-6 (registry fees).
+- Law 223 of 1995, article 230: departmental registration tax, 0.5% to 1%.
+- Tax Statute, article 398: 1% withholding for individual sellers.
+- Aptologia: median of apartments listed for sale, as of December 25, 2026. These are asking prices, not closing prices.
+A guide for budgeting; the notary, the registry office and your accountant set the final amounts.
+
+US dollar figures use the market rate of 2026-12-26.
+
+## How to cite this
+
+Aptologia (December 2026). Closing costs in Bachue, Chía: notary and registry fees. https://www.aptologia.com/en/colombia/closing-costs/chia/bachue
