@@ -1,0 +1,47 @@
+---
+title: "Arriendo en Alcala vs. La Abadia, Envigado"
+description: "Arrendar es 50 % más caro en La Abadia que en Alcala en Envigado: $4.200.000 al mes frente a $2.800.000, al 25 de diciembre de 2026."
+---
+
+# Arriendo en Alcala vs. La Abadia, Envigado
+
+*Arrendar es 50 % más caro en La Abadia que en Alcala en Envigado: $4.200.000 al mes frente a $2.800.000, al 25 de diciembre de 2026.*
+
+Según Aptología, arrendar es 50 % más caro en La Abadia que en Alcala en Envigado: $4.200.000 al mes frente a $2.800.000, al 25 de diciembre de 2026. ([Arriendo en Alcala vs. La Abadia, Envigado](https://www.aptologia.com/comparar-arriendo/envigado/alcala-vs-la-abadia))
+
+## ¿Dónde es más caro arrendar en Envigado: Alcala o La Abadia?
+
+Arrendar es 50 % más caro en La Abadia que en Alcala en Envigado: $4.200.000 al mes frente a $2.800.000, al 25 de diciembre de 2026.
+
+| Dato | Alcala | La Abadia |
+| --- | --- | --- |
+| Arriendo mediano | $2.800.000 | $4.200.000 |
+| 8 de cada 10 están entre | $2.300.000 – $4.800.000 | $3.450.000 – $6.100.000 |
+| Por m² al mes | $40.000 | $46.575 |
+| Sueldo para pagarlo (30 %) | $9.333.333 | $14.000.000 |
+| Avisos | 147 | 246 |
+
+## Por número de habitaciones
+
+| Tamaño | Alcala | La Abadia | Diferencia |
+| --- | --- | --- | --- |
+| 2 habitaciones | $3.000.000 | $3.900.000 | La Abadia +$900.000 |
+| 3 habitaciones | $3.100.000 | $4.350.000 | La Abadia +$1.250.000 |
+| 4 o más habitaciones | $3.100.000 | $5.800.000 | La Abadia +$2.700.000 |
+
+La diferencia en un año es de $16.800.000.
+
+## Otras comparaciones
+
+Alcala vs. El TrianonEl Chingui vs. La AbadiaEl Trianon vs. La AbadiaCumbres vs. La AbadiaLa Abadia vs. Loma del EsmeraldalAlcala vs. Loma del EsmeraldalCamino Verde vs. La AbadiaLa Abadia vs. La MesaLa Abadia vs. La InmaculadaLa Abadia vs. Loma del EscoberoEl Dorado vs. La AbadiaEl Portal vs. La AbadiaAlcala vs. La CuencaAlcala vs. La InmaculadaAlcala vs. La MesaAlcala vs. La Mina
+
+## Relacionado
+
+Sueldo para arrendar en AlcalaSueldo para arrendar en La AbadiaSueldo para arrendar: todo el paísComparar arriendos: todo el paísQué arriendas con tu plata: todo el paísArriendo máximo legal: todo el paísCuánto debe ir mi arriendo: todo el paísArriendo por estrato: todo el paísArriendo de casas: todo el paísArriendo de apartaestudios: todo el paísArriendo de amoblados: todo el paísMás datos de vivienda
+
+## De dónde sale
+
+- Aptologia: medianas de los arriendos publicados, al 25 de diciembre de 2026. Son precios pedidos.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Dónde es más caro arrendar en Envigado: Alcala o La Abadia? https://www.aptologia.com/comparar-arriendo/envigado/alcala-vs-la-abadia

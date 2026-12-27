@@ -1,0 +1,47 @@
+---
+title: "Arriendo en Alcala vs. Zona Centro, Envigado"
+description: "Arrendar es 31 % más caro en Zona Centro que en Alcala en Envigado: $3.675.000 al mes frente a $2.800.000, al 25 de diciembre de 2026."
+---
+
+# Arriendo en Alcala vs. Zona Centro, Envigado
+
+*Arrendar es 31 % más caro en Zona Centro que en Alcala en Envigado: $3.675.000 al mes frente a $2.800.000, al 25 de diciembre de 2026.*
+
+Según Aptología, arrendar es 31 % más caro en Zona Centro que en Alcala en Envigado: $3.675.000 al mes frente a $2.800.000, al 25 de diciembre de 2026. ([Aptología](https://www.aptologia.com/comparar-arriendo/envigado/alcala-vs-zona-centro))
+
+## ¿Dónde es más caro arrendar en Envigado: Alcala o Zona Centro?
+
+Arrendar es 31 % más caro en Zona Centro que en Alcala en Envigado: $3.675.000 al mes frente a $2.800.000, al 25 de diciembre de 2026.
+
+| Dato | Alcala | Zona Centro |
+| --- | --- | --- |
+| Arriendo mediano | $2.800.000 | $3.675.000 |
+| 8 de cada 10 están entre | $2.300.000 – $4.800.000 | $2.600.000 – $6.400.000 |
+| Por m² al mes | $40.000 | $42.268 |
+| Sueldo para pagarlo (30 %) | $9.333.333 | $12.250.000 |
+| Avisos | 147 | 146 |
+
+## Por número de habitaciones
+
+| Tamaño | Alcala | Zona Centro | Diferencia |
+| --- | --- | --- | --- |
+| 2 habitaciones | $3.000.000 | $3.650.000 | Zona Centro +$650.000 |
+| 3 habitaciones | $3.100.000 | $3.800.000 | Zona Centro +$700.000 |
+| 4 o más habitaciones | $3.100.000 | $3.600.000 | Zona Centro +$500.000 |
+
+La diferencia en un año es de $10.500.000.
+
+## Otras comparaciones
+
+Alcala vs. El TrianonEl Esmeraldal vs. Zona CentroLa Inmaculada vs. Zona CentroZona Centro vs. ZuñigaEl Chingui vs. Zona CentroEl Trianon vs. Zona CentroLas Palmas vs. Zona CentroCumbres vs. Zona CentroLa Mesa vs. Zona CentroLa Mina vs. Zona CentroLoma de las Brujas vs. Zona CentroLoma el Atravesado vs. Zona CentroAlcala vs. ZuñigaBosques de Zuñiga vs. Camino VerdeBosques de Zuñiga vs. CumbresBosques de Zuñiga vs. El Chingui
+
+## Relacionado
+
+Sueldo para arrendar en AlcalaSueldo para arrendar en Zona CentroSueldo para arrendar: todo el paísComparar arriendos: todo el paísQué arriendas con tu plata: todo el paísArriendo máximo legal: todo el paísCuánto debe ir mi arriendo: todo el paísArriendo por estrato: todo el paísArriendo de casas: todo el paísArriendo de apartaestudios: todo el paísArriendo de amoblados: todo el paísMás datos de vivienda
+
+## De dónde sale
+
+- Aptologia: medianas de los arriendos publicados, al 25 de diciembre de 2026. Son precios pedidos.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Dónde es más caro arrendar en Envigado: Alcala o Zona Centro? https://www.aptologia.com/comparar-arriendo/envigado/alcala-vs-zona-centro
