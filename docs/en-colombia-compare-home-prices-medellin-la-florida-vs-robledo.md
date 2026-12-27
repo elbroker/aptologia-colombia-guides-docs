@@ -1,0 +1,56 @@
+---
+title: "La Florida vs Robledo, Medellín: home prices"
+description: "Robledo is cheaper: a square meter costs COP 4,750,000 (~US$1,396), against COP 7,894,737 (~US$2,320) in La Florida, which is 66% more expensive, as o"
+---
+
+# La Florida vs Robledo, Medellín: home prices
+
+*Robledo is cheaper: a square meter costs COP 4,750,000 (~US$1,396), against COP 7,894,737 (~US$2,320) in La Florida, which is 66% more expensive, as of December 25, 2026.*
+
+According to Aptologia, robledo is cheaper: a square meter costs COP 4,750,000 (~US$1,396), against COP 7,894,737 (~US$2,320) in La Florida, which is 66% more expensive, as of December 25, 2026. ([La Florida vs Robledo, Medellín: home prices](https://www.aptologia.com/en/colombia/compare-home-prices/medellin/la-florida-vs-robledo))
+
+## La Florida vs Robledo, Medellín: where is it cheaper to buy?
+
+Robledo is cheaper: a square meter costs COP 4,750,000 (~US$1,396), against COP 7,894,737 (~US$2,320) in La Florida, which is 66% more expensive, as of December 25, 2026.
+
+|  | La Florida | Robledo | Difference |
+| --- | --- | --- | --- |
+| Price per m² | COP 7,894,737 | COP 4,750,000 | +66% |
+| Median asking price | COP 1,250,000,000 | COP 260,000,000 | +381% |
+| Implied typical area | 158 m² | 55 m² | +189% |
+| Monthly rent | COP 6,400,000 | COP 1,700,000 | +276% |
+| Gross yield | 7.5% | 8.3% |  |
+| Sale listings | 483 | 514 |  |
+
+## By size
+
+| Size | La Florida | Robledo | Difference |
+| --- | --- | --- | --- |
+| 1 bedroom | COP 840,000,000 | COP 182,000,000 | +362% |
+| 2 bedrooms | COP 1,050,000,000 | COP 220,000,000 | +377% |
+| 3 bedrooms | COP 1,220,000,000 | COP 270,000,000 | +352% |
+| 4+ bedrooms | COP 1,780,000,000 | COP 370,000,000 | +381% |
+
+## What does your budget buy?
+
+| Budget | La Florida | Robledo |
+| --- | --- | --- |
+| COP 200 million | 25 m² | 42 m² |
+| COP 300 million | 38 m² | 63 m² |
+| COP 400 million | 51 m² | 84 m² |
+| COP 600 million | 76 m² | 126 m² |
+| COP 1,000 million | 127 m² | 211 m² |
+
+## Other comparisons
+
+Alejandría vs La FloridaAlejandría vs RobledoAltos del Poblado vs La FloridaAltos del Poblado vs RobledoBelen vs La FloridaBelen vs RobledoBoston vs La FloridaBoston vs RobledoBuenos Aires vs La FloridaBuenos Aires vs RobledoCalasanz vs La FloridaCalasanz vs RobledoCastropol vs La FloridaCastropol vs RobledoCiudad del Rio vs La FloridaCiudad del Rio vs RobledoConquistadores vs La FloridaConquistadores vs RobledoEl Campestre vs La FloridaEl Campestre vs RobledoEl Poblado vs La FloridaEl Poblado vs RobledoEl Tesoro vs La FloridaEl Tesoro vs RobledoFlorida Nueva vs La FloridaFlorida Nueva vs RobledoGuayabal vs La FloridaGuayabal vs RobledoLa America vs La FloridaLa America vs RobledoLa Castellana vs La FloridaLa Castellana vs RobledoLa Florida vs LalindeLa Florida vs Las PalmasLa Florida vs LaurelesLa Florida vs Loma de los BernalLa Florida vs Los BalsosLa Florida vs Los ColoresLa Florida vs Patio BonitoLa Florida vs Rodeo AltoLa Florida vs San LucasLa Florida vs Santa María de los ÁngelesLalinde vs RobledoLas Palmas vs RobledoLaureles vs RobledoLoma de los Bernal vs RobledoLos Balsos vs RobledoLos Colores vs RobledoPatio Bonito vs RobledoRobledo vs Rodeo AltoRobledo vs San LucasRobledo vs Santa María de los Ángeles
+
+Report: La FloridaReport: RobledoSee the full tableMore housing dataEn español
+
+## Sources
+
+- Gross yield: one year of rent per m² divided by the asking price per m², before expenses and vacancies.
+- Aptologia: medians of listed apartments, as of December 25, 2026. These are asking prices, not closing prices.
+## How to cite this
+
+Aptologia (December 2026). La Florida vs Robledo, Medellín: where is it cheaper to buy? https://www.aptologia.com/en/colombia/compare-home-prices/medellin/la-florida-vs-robledo

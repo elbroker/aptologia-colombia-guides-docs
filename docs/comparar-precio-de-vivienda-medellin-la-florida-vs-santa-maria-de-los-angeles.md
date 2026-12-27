@@ -1,0 +1,56 @@
+---
+title: "La Florida o Santa María de los Ángeles, Medellín: precios de vivienda"
+description: "Es más barato La Florida: el metro cuadrado cuesta $7.894.737, contra $8.088.235 en Santa María de los Ángeles, que es 2 % más caro, al 25 de diciembr"
+---
+
+# La Florida o Santa María de los Ángeles, Medellín: precios de vivienda
+
+*Es más barato La Florida: el metro cuadrado cuesta $7.894.737, contra $8.088.235 en Santa María de los Ángeles, que es 2 % más caro, al 25 de diciembre de 2026.*
+
+Según Aptología, es más barato La Florida: el metro cuadrado cuesta $7.894.737, contra $8.088.235 en Santa María de los Ángeles, que es 2 % más caro, al 25 de diciembre de 2026. (https://www.aptologia.com/comparar-precio-de-vivienda/medellin/la-florida-vs-santa-maria-de-los-angeles)
+
+## La Florida o Santa María de los Ángeles, Medellín: ¿dónde es más barato comprar?
+
+Es más barato La Florida: el metro cuadrado cuesta $7.894.737, contra $8.088.235 en Santa María de los Ángeles, que es 2 % más caro, al 25 de diciembre de 2026.
+
+|  | La Florida | Santa María de los Ángeles | Diferencia |
+| --- | --- | --- | --- |
+| Precio por m² | $7.894.737 | $8.088.235 | −2 % |
+| Mediana de venta | $1.250.000.000 | $960.000.000 | +30 % |
+| Área típica que sale | 158 m² | 119 m² | +33 % |
+| Arriendo mensual | $6.400.000 | $5.300.000 | +21 % |
+| Rentabilidad bruta | 7,5 % | 7,5 % |  |
+| Avisos de venta | 483 | 632 |  |
+
+## Según el tamaño
+
+| Tamaño | La Florida | Santa María de los Ángeles | Diferencia |
+| --- | --- | --- | --- |
+| 1 habitación | $840.000.000 | $645.000.000 | +30 % |
+| 2 habitaciones | $1.050.000.000 | $760.000.000 | +38 % |
+| 3 habitaciones | $1.220.000.000 | $1.050.000.000 | +16 % |
+| 4 o más habitaciones | $1.780.000.000 | $1.250.000.000 | +42 % |
+
+## ¿Cuánto te alcanza?
+
+| Presupuesto | La Florida | Santa María de los Ángeles |
+| --- | --- | --- |
+| $200 millones | 25 m² | 25 m² |
+| $300 millones | 38 m² | 37 m² |
+| $400 millones | 51 m² | 49 m² |
+| $600 millones | 76 m² | 74 m² |
+| $1.000 millones | 127 m² | 124 m² |
+
+## Otras comparaciones
+
+Alejandría o La FloridaAlejandría o Santa María de los ÁngelesAltos del Poblado o La FloridaAltos del Poblado o Santa María de los ÁngelesBelen o La FloridaBelen o Santa María de los ÁngelesBoston o La FloridaBoston o Santa María de los ÁngelesBuenos Aires o La FloridaBuenos Aires o Santa María de los ÁngelesCalasanz o La FloridaCalasanz o Santa María de los ÁngelesCastropol o La FloridaCastropol o Santa María de los ÁngelesCiudad del Rio o La FloridaCiudad del Rio o Santa María de los ÁngelesConquistadores o La FloridaConquistadores o Santa María de los ÁngelesEl Campestre o La FloridaEl Campestre o Santa María de los ÁngelesEl Poblado o La FloridaEl Poblado o Santa María de los ÁngelesEl Tesoro o La FloridaEl Tesoro o Santa María de los ÁngelesFlorida Nueva o La FloridaFlorida Nueva o Santa María de los ÁngelesGuayabal o La FloridaGuayabal o Santa María de los ÁngelesLa America o La FloridaLa America o Santa María de los ÁngelesLa Castellana o La FloridaLa Castellana o Santa María de los ÁngelesLa Florida o LalindeLa Florida o Las PalmasLa Florida o LaurelesLa Florida o Loma de los BernalLa Florida o Los BalsosLa Florida o Los ColoresLa Florida o Patio BonitoLa Florida o RobledoLa Florida o Rodeo AltoLa Florida o San LucasLalinde o Santa María de los ÁngelesLas Palmas o Santa María de los ÁngelesLaureles o Santa María de los ÁngelesLoma de los Bernal o Santa María de los ÁngelesLos Balsos o Santa María de los ÁngelesLos Colores o Santa María de los ÁngelesPatio Bonito o Santa María de los ÁngelesRobledo o Santa María de los ÁngelesRodeo Alto o Santa María de los ÁngelesSan Lucas o Santa María de los Ángeles
+
+Informe de La FloridaInforme de Santa María de los ÁngelesVer la tabla completaMás datos de viviendaIn English
+
+## De dónde sale
+
+- Rentabilidad bruta: arriendo de un año por m² dividido por precio de venta por m², sin descontar gastos ni meses vacíos.
+- Aptologia: medianas de los apartamentos publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). La Florida o Santa María de los Ángeles, Medellín: ¿dónde es más barato comprar? https://www.aptologia.com/comparar-precio-de-vivienda/medellin/la-florida-vs-santa-maria-de-los-angeles

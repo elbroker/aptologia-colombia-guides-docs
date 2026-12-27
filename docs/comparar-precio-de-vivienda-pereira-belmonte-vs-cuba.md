@@ -1,0 +1,54 @@
+---
+title: "Belmonte o Cuba, Pereira: precios de vivienda"
+description: "Es más barato Cuba: el metro cuadrado cuesta $4.074.074, contra $6.025.641 en Belmonte, que es 48 % más caro, al 25 de diciembre de 2026."
+---
+
+# Belmonte o Cuba, Pereira: precios de vivienda
+
+*Es más barato Cuba: el metro cuadrado cuesta $4.074.074, contra $6.025.641 en Belmonte, que es 48 % más caro, al 25 de diciembre de 2026.*
+
+Según Aptología, es más barato Cuba: el metro cuadrado cuesta $4.074.074, contra $6.025.641 en Belmonte, que es 48 % más caro, al 25 de diciembre de 2026. (https://www.aptologia.com/comparar-precio-de-vivienda/pereira/belmonte-vs-cuba)
+
+## Belmonte o Cuba, Pereira: ¿dónde es más barato comprar?
+
+Es más barato Cuba: el metro cuadrado cuesta $4.074.074, contra $6.025.641 en Belmonte, que es 48 % más caro, al 25 de diciembre de 2026.
+
+|  | Belmonte | Cuba | Diferencia |
+| --- | --- | --- | --- |
+| Precio por m² | $6.025.641 | $4.074.074 | +48 % |
+| Mediana de venta | $419.633.145 | $215.000.000 | +95 % |
+| Área típica que sale | 70 m² | 53 m² | +32 % |
+| Arriendo mensual | $2.100.000 | $1.800.000 | +17 % |
+| Rentabilidad bruta | 6,2 % | 8,2 % |  |
+| Avisos de venta | 157 | 61 |  |
+
+## Según el tamaño
+
+| Tamaño | Belmonte | Cuba | Diferencia |
+| --- | --- | --- | --- |
+| 2 habitaciones | $405.000.000 | $210.000.000 | +93 % |
+| 3 habitaciones | $450.000.000 | $220.000.000 | +105 % |
+
+## ¿Cuánto te alcanza?
+
+| Presupuesto | Belmonte | Cuba |
+| --- | --- | --- |
+| $200 millones | 33 m² | 49 m² |
+| $300 millones | 50 m² | 74 m² |
+| $400 millones | 66 m² | 98 m² |
+| $600 millones | 100 m² | 147 m² |
+| $1.000 millones | 166 m² | 245 m² |
+
+## Otras comparaciones
+
+Alamos o BelmonteAlamos o CubaAv Sur o BelmonteAv Sur o CubaAvenida 30 de Agosto o BelmonteAvenida 30 de Agosto o CubaAvenida Sur o BelmonteAvenida Sur o CubaBelmonte o CentroBelmonte o CerritosBelmonte o CircunvalarBelmonte o CondinaBelmonte o Cuba CubaBelmonte o El PobladoBelmonte o GaliciaBelmonte o Jardín IBelmonte o La VillaBelmonte o Los AlpesBelmonte o Los CoralesBelmonte o MarayaBelmonte o PinaresBelmonte o Pinares AltoBelmonte o Pinares de San MartinBelmonte o ProvidenciaBelmonte o UnicentroCentro o CubaCerritos o CubaCircunvalar o CubaCondina o CubaCuba o Cuba CubaCuba o El PobladoCuba o GaliciaCuba o Jardín ICuba o La VillaCuba o Los AlpesCuba o Los CoralesCuba o MarayaCuba o PinaresCuba o Pinares AltoCuba o Pinares de San MartinCuba o ProvidenciaCuba o Unicentro
+
+Informe de BelmonteInforme de CubaVer la tabla completaMás datos de viviendaIn English
+
+## De dónde sale
+
+- Rentabilidad bruta: arriendo de un año por m² dividido por precio de venta por m², sin descontar gastos ni meses vacíos.
+- Aptologia: medianas de los apartamentos publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Belmonte o Cuba, Pereira: ¿dónde es más barato comprar? https://www.aptologia.com/comparar-precio-de-vivienda/pereira/belmonte-vs-cuba
