@@ -1,0 +1,48 @@
+---
+title: "Arriendo en Loma de las Brujas vs. Mesa, Envigado"
+description: "Arrendar es 30 % más caro en Loma de las Brujas que en Mesa en Envigado: $5.000.000 al mes frente a $3.850.000, al 25 de diciembre de 2026."
+---
+
+# Arriendo en Loma de las Brujas vs. Mesa, Envigado
+
+*Arrendar es 30 % más caro en Loma de las Brujas que en Mesa en Envigado: $5.000.000 al mes frente a $3.850.000, al 25 de diciembre de 2026.*
+
+Según Aptología, arrendar es 30 % más caro en Loma de las Brujas que en Mesa en Envigado: $5.000.000 al mes frente a $3.850.000, al 25 de diciembre de 2026. ([Aptología](https://www.aptologia.com/comparar-arriendo/envigado/loma-de-las-brujas-vs-mesa))
+
+## ¿Dónde es más caro arrendar en Envigado: Loma de las Brujas o Mesa?
+
+Arrendar es 30 % más caro en Loma de las Brujas que en Mesa en Envigado: $5.000.000 al mes frente a $3.850.000, al 25 de diciembre de 2026.
+
+| Dato | Loma de las Brujas | Mesa |
+| --- | --- | --- |
+| Arriendo mediano | $5.000.000 | $3.850.000 |
+| 8 de cada 10 están entre | $3.600.000 – $9.000.000 | $2.200.000 – $6.000.000 |
+| Por m² al mes | $50.625 | $40.000 |
+| Sueldo para pagarlo (30 %) | $16.666.667 | $12.833.333 |
+| Avisos | 626 | 300 |
+
+## Por número de habitaciones
+
+| Tamaño | Loma de las Brujas | Mesa | Diferencia |
+| --- | --- | --- | --- |
+| 1 habitación | $3.650.000 | $1.600.000 | Loma de las Brujas +$2.050.000 |
+| 2 habitaciones | $4.300.000 | $3.650.000 | Loma de las Brujas +$650.000 |
+| 3 habitaciones | $6.150.000 | $4.000.000 | Loma de las Brujas +$2.150.000 |
+| 4 o más habitaciones | $10.000.000 | $3.500.000 | Loma de las Brujas +$6.500.000 |
+
+La diferencia en un año es de $13.800.000.
+
+## Otras comparaciones
+
+El Chingui vs. MesaEl Trianon vs. MesaLas Palmas vs. MesaCumbres vs. MesaLa Mesa vs. MesaLa Mina vs. MesaLoma de las Brujas vs. Loma del EscoberoEl Esmeraldal vs. Loma de las BrujasLa Inmaculada vs. Loma de las BrujasLoma el Atravesado vs. MesaLoma de las Brujas vs. Loma del BarroEl Chingui vs. Loma de las BrujasLoma de las Brujas vs. OtraparteLoma de las Brujas vs. Zona CentroLoma de las Brujas vs. ZuñigaLoma del Barro vs. Loma del Chocho
+
+## Relacionado
+
+Sueldo para arrendar en Loma de las BrujasSueldo para arrendar en MesaSueldo para arrendar: todo el paísComparar arriendos: todo el paísQué arriendas con tu plata: todo el paísArriendo máximo legal: todo el paísCuánto debe ir mi arriendo: todo el paísArriendo por estrato: todo el paísArriendo de casas: todo el paísArriendo de apartaestudios: todo el paísArriendo de amoblados: todo el paísMás datos de vivienda
+
+## De dónde sale
+
+- Aptologia: medianas de los arriendos publicados, al 25 de diciembre de 2026. Son precios pedidos.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Dónde es más caro arrendar en Envigado: Loma de las Brujas o Mesa? https://www.aptologia.com/comparar-arriendo/envigado/loma-de-las-brujas-vs-mesa
