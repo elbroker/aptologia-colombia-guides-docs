@@ -1,0 +1,52 @@
+---
+title: "What COP 900,000 Rents in Envigado"
+description: "COP 900,000 (~US$264) a month does not cover the typical apartment in any of the 73 Envigado neighborhoods with data. The cheapest is Maria Auxiliador"
+---
+
+# What COP 900,000 Rents in Envigado
+
+*COP 900,000 (~US$264) a month does not cover the typical apartment in any of the 73 Envigado neighborhoods with data. The cheapest is Maria Auxiliadora, at COP 1,800,000, as of December 25, 2026.*
+
+According to Aptologia, COP 900,000 (~US$264) a month does not cover the typical apartment in any of the 73 Envigado neighborhoods with data. (https://www.aptologia.com/en/colombia/what-can-i-rent/900000/envigado)
+
+## What can you rent in Envigado for COP 900,000 a month?
+
+COP 900,000 (~US$264) a month does not cover the typical apartment in any of the 73 Envigado neighborhoods with data. The cheapest is Maria Auxiliadora, at COP 1,800,000, as of December 25, 2026.
+
+## Sizes across Envigado
+
+| Size | Median rent | Does it fit? |
+| --- | --- | --- |
+| 1 bedroom | COP 3,600,000 | COP 2,700,000 short |
+| 2 bedrooms | COP 4,150,000 | COP 3,250,000 short |
+| 3 bedrooms | COP 4,350,000 | COP 3,450,000 short |
+| 4+ bedrooms | COP 5,100,000 | COP 4,200,000 short |
+
+## Just out of reach
+
+| Neighborhood | Median rent | Short by |
+| --- | --- | --- |
+| Maria Auxiliadora | COP 1,800,000 | COP 900,000 |
+| San Rafael | COP 2,200,000 | COP 1,300,000 |
+| Las Flores | COP 2,300,000 | COP 1,400,000 |
+| La Mina | COP 2,300,000 | COP 1,400,000 |
+| El Dorado | COP 2,300,000 | COP 1,400,000 |
+| Alto de las Flores | COP 2,500,000 | COP 1,600,000 |
+| Obrero | COP 2,700,000 | COP 1,800,000 |
+| Las Cometas | COP 2,800,000 | COP 1,900,000 |
+| La Magnolia | COP 2,800,000 | COP 1,900,000 |
+| Alcala | COP 2,800,000 | COP 1,900,000 |
+| Los Almendros | COP 2,950,000 | COP 2,050,000 |
+| Centro | COP 3,000,000 | COP 2,100,000 |
+
+## Related
+
+COP 900,000 across the countryCOP 700,000COP 800,000COP 1,000,000COP 1,100,000Salary to rent in EnvigadoMaximum legal rent in EnvigadoRent by stratum in EnvigadoStudio rent in EnvigadoHouse rent in EnvigadoFurnished rent in EnvigadoSalary to rent: whole countryCompare rent: whole countryWhat your budget rents: whole countryMaximum legal rent: whole countryRent with inflation: whole countryRent by stratum: whole countryHouse rent: whole countryStudio rent: whole countryFurnished rent: whole countryMore housing data
+
+## Sources
+
+- Aptologia: medians of listed rentals, as of December 25, 2026. These are asking prices.
+- US dollar at COP 3,403, market rate of 2026-12-26.
+## How to cite this
+
+Aptologia (December 2026). What can you rent in Envigado for COP 900,000 a month? https://www.aptologia.com/en/colombia/what-can-i-rent/900000/envigado
