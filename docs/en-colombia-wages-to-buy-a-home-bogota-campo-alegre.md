@@ -1,0 +1,63 @@
+---
+title: "Campo Alegre, Bogotá: 166 minimum wages to buy a home"
+description: "A typical apartment in Campo Alegre, Bogotá costs COP 290,000,000 (~US$85,225): 166 monthly minimum wages in 2026, or 13.8 years of full pay with noth"
+---
+
+# Campo Alegre, Bogotá: 166 minimum wages to buy a home
+
+*A typical apartment in Campo Alegre, Bogotá costs COP 290,000,000 (~US$85,225): 166 monthly minimum wages in 2026, or 13.8 years of full pay with nothing spent on anything else.*
+
+According to Aptologia, A typical apartment in Campo Alegre, Bogotá costs COP 290,000,000 (~US$85,225): 166 monthly minimum wages in 2026, or 13.8 years of full pay with nothing spent on anything else. ([Aptologia](https://www.aptologia.com/en/colombia/wages-to-buy-a-home/bogota/campo-alegre))
+
+## How many minimum wages does an apartment cost in Campo Alegre, Bogotá?
+
+A typical apartment in Campo Alegre, Bogotá costs COP 290,000,000 (~US$85,225): 166 monthly minimum wages in 2026, or 13.8 years of full pay with nothing spent on anything else.
+
+| Household income | Years of full pay | Years saving 30% | Years to the down payment |
+| --- | --- | --- | --- |
+| 1 minimum wage | 13.8 | 46.0 | 20.7 |
+| 2 minimum wages | 6.9 | 23.0 | 10.4 |
+| 3 minimum wages | 4.6 | 15.3 | 6.9 |
+| 4 minimum wages | 3.5 | 11.5 | 5.2 |
+| 6 minimum wages | 2.3 | 7.7 | 3.5 |
+| 10 minimum wages | 1.4 | 4.6 | 2.1 |
+
+The last column assumes a 30% down payment saving 20% of income. It ignores future pay and price increases.
+
+## What about renting?
+
+Typical rent is COP 2,600,000 (~US$764) a month, 1.5 minimum wages.
+
+## By size
+
+| Size | Median asking price | Minimum wages | Years of full pay |
+| --- | --- | --- | --- |
+| 2 bedrooms | COP 242,000,000 | 138 | 11.5 |
+| 3 bedrooms | COP 320,000,000 | 183 | 15.2 |
+
+## Bogotá neighborhoods with similar prices
+
+| Place | Median asking price | Minimum wages | Years of full pay |
+| --- | --- | --- | --- |
+| El Liston | COP 284,300,000 | 162 | 13.5 |
+| Paloquemao | COP 285,000,000 | 163 | 13.6 |
+| San Cristobal Norte | COP 285,000,000 | 163 | 13.6 |
+| La Estrada | COP 285,000,000 | 163 | 13.6 |
+| Villa Alsacia | COP 290,000,000 | 166 | 13.8 |
+| Kennedy | COP 290,000,000 | 166 | 13.8 |
+| Usatama | COP 290,000,000 | 166 | 13.8 |
+| Toberin | COP 299,000,000 | 171 | 14.2 |
+| Puente Aranda | COP 299,800,000 | 171 | 14.3 |
+| Castilla | COP 300,000,000 | 171 | 14.3 |
+| San Antonio Norte | COP 300,000,000 | 171 | 14.3 |
+| Las Orquideas | COP 300,000,000 | 171 | 14.3 |
+
+Housing reportInvestor visaClosing costsSelling costsSee the full tableMore housing dataEn español
+
+## Sources
+
+- 2026 minimum wage: COP 1,750,905 a month, without the transport allowance.
+- Aptologia: medians of listed apartments, as of December 25, 2026. These are asking prices, not closing prices.
+## How to cite this
+
+Aptologia (December 2026). How many minimum wages does an apartment cost in Campo Alegre, Bogotá? https://www.aptologia.com/en/colombia/wages-to-buy-a-home/bogota/campo-alegre
