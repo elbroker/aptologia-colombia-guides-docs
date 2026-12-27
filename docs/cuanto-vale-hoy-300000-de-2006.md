@@ -1,0 +1,60 @@
+---
+title: "$300.000 de 2006 hoy son $791.988"
+description: "$300.000 de diciembre de 2006 equivalen a $791.988 de noviembre de 2026. Los precios subieron 164,0 % desde entonces."
+---
+
+# $300.000 de 2006 hoy son $791.988
+
+*$300.000 de diciembre de 2006 equivalen a $791.988 de noviembre de 2026. Los precios subieron 164,0 % desde entonces.*
+
+Según Aptología, $300.000 de diciembre de 2006 equivalen a $791.988 de noviembre de 2026. ([$300.000 de 2006 hoy son $791.988](https://www.aptologia.com/cuanto-vale-hoy/300000-de-2006))
+
+## ¿Cuánto valen hoy $300.000 de 2006?
+
+$300.000 de diciembre de 2006 equivalen a $791.988 de noviembre de 2026. Los precios subieron 164,0 % desde entonces.
+
+En 2006 esa plata eran 0,74 salarios mínimos; hoy $791.988 son 0,45. Para conservar el valor, la plata tenía que rentar en promedio 4,99 % al año.
+
+## Año por año
+
+| Diciembre de | Plata equivalente | Inflación del año |
+| --- | --- | --- |
+| 2006 | $300.000 | – |
+| 2007 | $317.072 | 5,69 % |
+| 2008 | $341.432 | 7,67 % |
+| 2009 | $348.280 | 2,00 % |
+| 2010 | $359.286 | 3,17 % |
+| 2011 | $372.689 | 3,73 % |
+| 2012 | $381.787 | 2,44 % |
+| 2013 | $389.173 | 1,94 % |
+| 2014 | $403.408 | 3,66 % |
+| 2015 | $430.703 | 6,77 % |
+| 2016 | $455.454 | 5,75 % |
+| 2017 | $474.091 | 4,09 % |
+| 2018 | $489.157 | 3,18 % |
+| 2019 | $507.745 | 3,80 % |
+| 2020 | $515.963 | 1,61 % |
+| 2021 | $544.970 | 5,62 % |
+| 2022 | $616.485 | 13,12 % |
+| 2023 | $673.667 | 9,28 % |
+| 2024 | $708.691 | 5,20 % |
+| 2025 | $744.839 | 5,10 % |
+| noviembre de 2026 | $791.988 | 6,33 % |
+
+## $300.000 de otros años
+
+2003200420052007200820092010201120122013201420152016201720182019202020212022202320242025
+
+## Otros valores de 2006
+
+$10.000$20.000$50.000$100.000$200.000$400.000$500.000$600.000$700.000$800.000$900.000$1.000.000$1.200.000$1.500.000$2.000.000$2.500.000$3.000.000$4.000.000$5.000.000$10.000.000$20.000.000$30.000.000$50.000.000$80.000.000$100.000.000$150.000.000$200.000.000$300.000.000$500.000.000
+
+Ver la tabla completaMás datos de viviendaIn English
+
+## De dónde sale
+
+- DANE, índice de precios al consumidor (base 2018), hasta noviembre de 2026.
+- Salario mínimo de cada año, decretos del Gobierno Nacional.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto valen hoy $300.000 de 2006? https://www.aptologia.com/cuanto-vale-hoy/300000-de-2006

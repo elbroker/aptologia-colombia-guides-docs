@@ -1,0 +1,67 @@
+---
+title: "Colombia capital gains: bought 180, sold 250 million"
+description: "If you paid COP 180 million and sold for COP 250 million, the gain is COP 70,000,000 (~US$20,571) and the tax is 15%: COP 10,500,000 (~US$3,086). If i"
+---
+
+# Colombia capital gains: bought 180, sold 250 million
+
+*If you paid COP 180 million and sold for COP 250 million, the gain is COP 70,000,000 (~US$20,571) and the tax is 15%: COP 10,500,000 (~US$3,086). If it is your primary home and you meet the requirements, you pay COP 0.*
+
+According to Aptologia, if you paid COP 180 million and sold for COP 250 million, the gain is COP 70,000,000 (~US$20,571) and the tax is 15%: COP 10,500,000 (~US$3,086). (https://www.aptologia.com/en/colombia/capital-gains-tax/bought-180-sold-250)
+
+## Bought for COP 180 million, sold for COP 250 million: how much capital gains tax in Colombia?
+
+If you paid COP 180 million and sold for COP 250 million, the gain is COP 70,000,000 (~US$20,571) and the tax is 15%: COP 10,500,000 (~US$3,086). If it is your primary home and you meet the requirements, you pay COP 0.
+
+| Item | Second home or investment | Primary home |
+| --- | --- | --- |
+| Sale price | COP 250,000,000 | COP 250,000,000 |
+| Purchase price | COP 180,000,000 | COP 180,000,000 |
+| Gain | COP 70,000,000 | COP 70,000,000 |
+| Exempt | COP 0 | COP 70,000,000 |
+| Tax (15%) | COP 10,500,000 | COP 0 |
+
+Applies if you owned the home for two years or more. The COP 261,870,000 exemption requires a primary home and using the money to buy another or pay off its mortgage. Improvements and legal cost adjustments reduce the gain and are not included.
+
+The notary withholds COP 2,500,000 (1% of the sale) from individual sellers; that amount is credited on your tax return.
+
+## Same purchase price, other sale prices
+
+| You sell for | Tax | If primary home |
+| --- | --- | --- |
+| COP 200 million | COP 3,000,000 | COP 0 |
+| COP 250 million | COP 10,500,000 | COP 0 |
+| COP 300 million | COP 18,000,000 | COP 0 |
+| COP 350 million | COP 25,500,000 | COP 0 |
+| COP 400 million | COP 33,000,000 | COP 0 |
+| COP 450 million | COP 40,500,000 | COP 1,219,500 |
+| COP 500 million | COP 48,000,000 | COP 8,719,500 |
+| COP 600 million | COP 63,000,000 | COP 23,719,500 |
+| COP 700 million | COP 78,000,000 | COP 38,719,500 |
+| COP 800 million | COP 93,000,000 | COP 53,719,500 |
+| COP 900 million | COP 108,000,000 | COP 68,719,500 |
+| COP 1,000 million | COP 123,000,000 | COP 83,719,500 |
+| COP 1,200 million | COP 153,000,000 | COP 113,719,500 |
+| COP 1,500 million | COP 198,000,000 | COP 158,719,500 |
+| COP 2,000 million | COP 273,000,000 | COP 233,719,500 |
+
+## Same sale price, other purchase prices
+
+| You paid | Tax | If primary home |
+| --- | --- | --- |
+| COP 50 million | COP 30,000,000 | COP 0 |
+| COP 80 million | COP 25,500,000 | COP 0 |
+| COP 100 million | COP 22,500,000 | COP 0 |
+| COP 120 million | COP 19,500,000 | COP 0 |
+| COP 150 million | COP 15,000,000 | COP 0 |
+| COP 180 million | COP 10,500,000 | COP 0 |
+| COP 200 million | COP 7,500,000 | COP 0 |
+
+See the full tableMore housing dataEn español
+
+## Sources
+
+- Tax Statute, articles 311-1 and 314: 15% rate and 5,000 UVT exemption for a primary home (2026 UVT: COP 52,374).
+## How to cite this
+
+Aptologia (December 2026). Bought for COP 180 million, sold for COP 250 million: how much capital gains tax in Colombia? https://www.aptologia.com/en/colombia/capital-gains-tax/bought-180-sold-250

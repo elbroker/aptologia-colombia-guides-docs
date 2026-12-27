@@ -1,0 +1,66 @@
+---
+title: "Ganancia ocasional: compré en 200 y vendí en 250 millones"
+description: "Si te costó $200 millones y vendiste en $250 millones, la utilidad es $50.000.000 y el impuesto es el 15 %: $7.500.000. Si es la casa donde vives y cu"
+---
+
+# Ganancia ocasional: compré en 200 y vendí en 250 millones
+
+*Si te costó $200 millones y vendiste en $250 millones, la utilidad es $50.000.000 y el impuesto es el 15 %: $7.500.000. Si es la casa donde vives y cumples los requisitos, pagas $0.*
+
+Según Aptología, si te costó $200 millones y vendiste en $250 millones, la utilidad es $50.000.000 y el impuesto es el 15 %: $7.500.000. ([Ganancia ocasional: compré en 200 y vendí en 250 millones](https://www.aptologia.com/ganancia-ocasional/compre-en-200-vendi-en-250))
+
+## Compré en $200 millones y vendí en $250 millones: ¿cuánto pago de ganancia ocasional?
+
+Si te costó $200 millones y vendiste en $250 millones, la utilidad es $50.000.000 y el impuesto es el 15 %: $7.500.000. Si es la casa donde vives y cumples los requisitos, pagas $0.
+
+| Concepto | Segunda vivienda o inversión | Tu vivienda |
+| --- | --- | --- |
+| Precio de venta | $250.000.000 | $250.000.000 |
+| Lo que costó | $200.000.000 | $200.000.000 |
+| Utilidad | $50.000.000 | $50.000.000 |
+| Parte exenta | $0 | $50.000.000 |
+| Impuesto (15 %) | $7.500.000 | $0 |
+
+Aplica si tuviste la vivienda dos años o más. La exención de $261.870.000 pide que sea tu vivienda y que la plata vaya a comprar otra o a pagar su crédito. Las mejoras y el ajuste del costo que permite la ley bajan la utilidad, y no están aquí.
+
+La notaría te retiene $2.500.000 (1 % de la venta) si eres persona natural; ese valor se descuenta del impuesto cuando declaras.
+
+## Si compraste en $200 millones y vendes en otro precio
+
+| Vendes en | Impuesto | Si es tu vivienda |
+| --- | --- | --- |
+| $250 millones | $7.500.000 | $0 |
+| $300 millones | $15.000.000 | $0 |
+| $350 millones | $22.500.000 | $0 |
+| $400 millones | $30.000.000 | $0 |
+| $450 millones | $37.500.000 | $0 |
+| $500 millones | $45.000.000 | $5.719.500 |
+| $600 millones | $60.000.000 | $20.719.500 |
+| $700 millones | $75.000.000 | $35.719.500 |
+| $800 millones | $90.000.000 | $50.719.500 |
+| $900 millones | $105.000.000 | $65.719.500 |
+| $1.000 millones | $120.000.000 | $80.719.500 |
+| $1.200 millones | $150.000.000 | $110.719.500 |
+| $1.500 millones | $195.000.000 | $155.719.500 |
+| $2.000 millones | $270.000.000 | $230.719.500 |
+
+## Si vendes en $250 millones y te costó otro precio
+
+| Te costó | Impuesto | Si es tu vivienda |
+| --- | --- | --- |
+| $50 millones | $30.000.000 | $0 |
+| $80 millones | $25.500.000 | $0 |
+| $100 millones | $22.500.000 | $0 |
+| $120 millones | $19.500.000 | $0 |
+| $150 millones | $15.000.000 | $0 |
+| $180 millones | $10.500.000 | $0 |
+| $200 millones | $7.500.000 | $0 |
+
+Calcula tu caso exactoVer la tabla completaMás datos de viviendaIn English
+
+## De dónde sale
+
+- Estatuto Tributario, artículos 311-1 y 314: tarifa del 15 % y exención de 5.000 UVT para la vivienda de habitación (UVT 2026: $52.374).
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Compré en $200 millones y vendí en $250 millones: ¿cuánto pago de ganancia ocasional? https://www.aptologia.com/ganancia-ocasional/compre-en-200-vendi-en-250
