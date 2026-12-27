@@ -1,0 +1,56 @@
+---
+title: "Buenos Aires vs El Poblado, Medellín: home prices"
+description: "Buenos Aires is cheaper: a square meter costs COP 5,750,000 (~US$1,690), against COP 8,631,068 (~US$2,536) in El Poblado, which is 50% more expensive,"
+---
+
+# Buenos Aires vs El Poblado, Medellín: home prices
+
+*Buenos Aires is cheaper: a square meter costs COP 5,750,000 (~US$1,690), against COP 8,631,068 (~US$2,536) in El Poblado, which is 50% more expensive, as of December 25, 2026.*
+
+According to Aptologia, buenos Aires is cheaper: a square meter costs COP 5,750,000 (~US$1,690), against COP 8,631,068 (~US$2,536) in El Poblado, which is 50% more expensive, as of December 25, 2026. (https://www.aptologia.com/en/colombia/compare-home-prices/medellin/buenos-aires-vs-el-poblado)
+
+## Buenos Aires vs El Poblado, Medellín: where is it cheaper to buy?
+
+Buenos Aires is cheaper: a square meter costs COP 5,750,000 (~US$1,690), against COP 8,631,068 (~US$2,536) in El Poblado, which is 50% more expensive, as of December 25, 2026.
+
+|  | Buenos Aires | El Poblado | Difference |
+| --- | --- | --- | --- |
+| Price per m² | COP 5,750,000 | COP 8,631,068 | −33% |
+| Median asking price | COP 390,000,000 | COP 1,200,000,000 | −68% |
+| Implied typical area | 68 m² | 139 m² | −51% |
+| Monthly rent | COP 2,300,000 | COP 5,700,000 | −60% |
+| Gross yield | 8.0% | 7.7% |  |
+| Sale listings | 317 | 6,883 |  |
+
+## By size
+
+| Size | Buenos Aires | El Poblado | Difference |
+| --- | --- | --- | --- |
+| 1 bedroom | COP 280,000,000 | COP 700,000,000 | −60% |
+| 2 bedrooms | COP 347,000,000 | COP 1,060,000,000 | −67% |
+| 3 bedrooms | COP 400,000,000 | COP 1,250,000,000 | −68% |
+| 4+ bedrooms | COP 480,000,000 | COP 1,600,000,000 | −70% |
+
+## What does your budget buy?
+
+| Budget | Buenos Aires | El Poblado |
+| --- | --- | --- |
+| COP 200 million | 35 m² | 23 m² |
+| COP 300 million | 52 m² | 35 m² |
+| COP 400 million | 70 m² | 46 m² |
+| COP 600 million | 104 m² | 70 m² |
+| COP 1,000 million | 174 m² | 116 m² |
+
+## Other comparisons
+
+Alejandría vs Buenos AiresAlejandría vs El PobladoAltos del Poblado vs Buenos AiresAltos del Poblado vs El PobladoBelen vs Buenos AiresBelen vs El PobladoBoston vs Buenos AiresBoston vs El PobladoBuenos Aires vs CalasanzBuenos Aires vs CastropolBuenos Aires vs Ciudad del RioBuenos Aires vs ConquistadoresBuenos Aires vs El CampestreBuenos Aires vs El TesoroBuenos Aires vs Florida NuevaBuenos Aires vs GuayabalBuenos Aires vs La AmericaBuenos Aires vs La CastellanaBuenos Aires vs La FloridaBuenos Aires vs LalindeBuenos Aires vs Las PalmasBuenos Aires vs LaurelesBuenos Aires vs Loma de los BernalBuenos Aires vs Los BalsosBuenos Aires vs Los ColoresBuenos Aires vs Patio BonitoBuenos Aires vs RobledoBuenos Aires vs Rodeo AltoBuenos Aires vs San LucasBuenos Aires vs Santa María de los ÁngelesCalasanz vs El PobladoCastropol vs El PobladoCiudad del Rio vs El PobladoConquistadores vs El PobladoEl Campestre vs El PobladoEl Poblado vs El TesoroEl Poblado vs Florida NuevaEl Poblado vs GuayabalEl Poblado vs La AmericaEl Poblado vs La CastellanaEl Poblado vs La FloridaEl Poblado vs LalindeEl Poblado vs Las PalmasEl Poblado vs LaurelesEl Poblado vs Loma de los BernalEl Poblado vs Los BalsosEl Poblado vs Los ColoresEl Poblado vs Patio BonitoEl Poblado vs RobledoEl Poblado vs Rodeo AltoEl Poblado vs San LucasEl Poblado vs Santa María de los Ángeles
+
+Report: Buenos AiresReport: El PobladoSee the full tableMore housing dataEn español
+
+## Sources
+
+- Gross yield: one year of rent per m² divided by the asking price per m², before expenses and vacancies.
+- Aptologia: medians of listed apartments, as of December 25, 2026. These are asking prices, not closing prices.
+## How to cite this
+
+Aptologia (December 2026). Buenos Aires vs El Poblado, Medellín: where is it cheaper to buy? https://www.aptologia.com/en/colombia/compare-home-prices/medellin/buenos-aires-vs-el-poblado
