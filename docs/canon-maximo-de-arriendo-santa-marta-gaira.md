@@ -1,0 +1,60 @@
+---
+title: "Arriendo máximo legal en Gaira, Santa Marta: $4.661.640"
+description: "Por la vivienda típica de Gaira, Santa Marta, que vale $466.164.000, la ley permite cobrar hasta $4.661.640 al mes. El arriendo mediano que se pide es"
+---
+
+# Arriendo máximo legal en Gaira, Santa Marta: $4.661.640
+
+*Por la vivienda típica de Gaira, Santa Marta, que vale $466.164.000, la ley permite cobrar hasta $4.661.640 al mes. El arriendo mediano que se pide es $2.200.000, al 25 de diciembre de 2026.*
+
+Según Aptología, por la vivienda típica de Gaira, Santa Marta, que vale $466.164.000, la ley permite cobrar hasta $4.661.640 al mes. ([Aptología](https://www.aptologia.com/canon-maximo-de-arriendo/santa-marta/gaira))
+
+## ¿Cuánto es lo máximo que pueden cobrar de arriendo en Gaira, Santa Marta?
+
+Por la vivienda típica de Gaira, Santa Marta, que vale $466.164.000, la ley permite cobrar hasta $4.661.640 al mes. El arriendo mediano que se pide es $2.200.000, al 25 de diciembre de 2026.
+
+La ley no deja cobrar al mes más del 1 % del valor comercial de la vivienda. Para esa cuenta, el valor comercial no puede pasar de dos veces el avalúo catastral.
+
+Comparando el metro cuadrado, en Gaira, Santa Marta se pide al mes el 0,58 % del precio de venta.
+
+## Por número de habitaciones
+
+| Tamaño | Precio de venta | Tope legal | Lo que piden |
+| --- | --- | --- | --- |
+| 1 habitación | $240.000.000 | $2.400.000 | $1.450.000 |
+| 2 habitaciones | $446.400.000 | $4.464.000 | $1.650.000 |
+| 3 habitaciones | $470.000.000 | $4.700.000 | $2.400.000 |
+
+## Otros lugares
+
+| Lugar | Precio de venta | Tope legal | Arriendo mediano |
+| --- | --- | --- | --- |
+| Rodadero | $470.000.000 | $4.700.000 | $2.400.000 |
+| El Rodadero Tradicional | $585.000.000 | $5.850.000 | $2.500.000 |
+| Don Jaca | $500.000.000 | $5.000.000 | $2.500.000 |
+| Centro | $470.000.000 | $4.700.000 | $2.500.000 |
+| Bavaria | $480.000.000 | $4.800.000 | $2.700.000 |
+| Pozos Colorados | $731.280.000 | $7.312.800 | $2.900.000 |
+| Rodadero Sur | $595.000.000 | $5.950.000 | $3.000.000 |
+| Salguero | $750.000.000 | $7.500.000 | $3.150.000 |
+| El Prado | $680.000.000 | $6.800.000 | $3.300.000 |
+| Playa Salguero | $737.327.500 | $7.373.275 | $3.500.000 |
+| Acodis | $750.000.000 | $7.500.000 | $3.600.000 |
+
+## Relacionado
+
+Sueldo para arrendar en GairaArriendo por estrato en Santa MartaArriendo de apartaestudios en Santa MartaArriendo de casas en Santa MartaArriendo de amoblados en Santa MartaSueldo para arrendar: todo el paísComparar arriendos: todo el paísQué arriendas con tu plata: todo el paísArriendo máximo legal: todo el paísCuánto debe ir mi arriendo: todo el paísArriendo por estrato: todo el paísArriendo de casas: todo el paísArriendo de apartaestudios: todo el paísArriendo de amoblados: todo el paísMás datos de vivienda
+
+## Preguntas frecuentes
+
+### ¿Y si me cobran más del 1 %?
+
+Puedes pedir que lo ajusten y llevar el caso a la alcaldía, que vigila los arriendos de vivienda.
+
+## De dónde sale
+
+- Aptologia: medianas de los arriendos publicados, al 25 de diciembre de 2026. Son precios pedidos.
+- Ley 820 de 2003, artículos 18 y 20.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto es lo máximo que pueden cobrar de arriendo en Gaira, Santa Marta? https://www.aptologia.com/canon-maximo-de-arriendo/santa-marta/gaira
