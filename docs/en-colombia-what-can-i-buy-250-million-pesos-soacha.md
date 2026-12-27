@@ -1,0 +1,50 @@
+---
+title: "What COP 250 million buys in Soacha"
+description: "COP 250 million (~US$73,470) buys 84 m² in Hogares Soacha or 72 m² in San Mateo in Soacha, at typical prices per square meter. In 6 of 6 neighborhoods"
+---
+
+# What COP 250 million buys in Soacha
+
+*COP 250 million (~US$73,470) buys 84 m² in Hogares Soacha or 72 m² in San Mateo in Soacha, at typical prices per square meter. In 6 of 6 neighborhoods the typical apartment costs that or less.*
+
+According to Aptologia, COP 250 million (~US$73,470) buys 84 m² in Hogares Soacha or 72 m² in San Mateo in Soacha, at typical prices per square meter. (https://www.aptologia.com/en/colombia/what-can-i-buy/250-million-pesos/soacha)
+
+## What can COP 250 million buy in Soacha?
+
+COP 250 million (~US$73,470) buys 84 m² in Hogares Soacha or 72 m² in San Mateo in Soacha, at typical prices per square meter. In 6 of 6 neighborhoods the typical apartment costs that or less.
+
+## How many bedrooms in Soacha?
+
+| Size | Median asking price | Within budget? |
+| --- | --- | --- |
+| 1 bedroom | COP 138,000,000 | Yes |
+| 2 bedrooms | COP 140,000,000 | Yes |
+| 3 bedrooms | COP 160,000,000 | Yes |
+| 4+ bedrooms | COP 210,000,000 | Yes |
+
+## By neighborhood in Soacha
+
+| Place | Buys | Median asking price | Price per m² |
+| --- | --- | --- | --- |
+| Hogares Soacha | 84 m² | COP 147,000,000 | COP 2,981,818 |
+| Hogares | 82 m² | COP 147,000,000 | COP 3,037,736 |
+| Parque Campestre | 82 m² | COP 140,000,000 | COP 3,046,512 |
+| Compartir | 81 m² | COP 147,000,000 | COP 3,070,175 |
+| Ciudad Verde | 75 m² | COP 160,000,000 | COP 3,333,333 |
+| San Mateo | 72 m² | COP 169,000,000 | COP 3,452,381 |
+
+## Other budgets
+
+COP 150 millionCOP 180 millionCOP 200 millionCOP 220 millionCOP 280 millionCOP 300 millionCOP 350 millionCOP 400 million
+
+Set aside about COP 5,916,721 (~US$1,739) more for notary and registry fees.
+
+Housing reportIn minimum wagesInvestor visaClosing costsSelling costsMost expensive areasCheapest areasSee the full tableMore housing dataEn español
+
+## Sources
+
+- Aptologia: medians of listed apartments, as of December 25, 2026. These are asking prices, not closing prices.
+- US dollar at COP 3,403, market rate of 2026-12-26.
+## How to cite this
+
+Aptologia (December 2026). What can COP 250 million buy in Soacha? https://www.aptologia.com/en/colombia/what-can-i-buy/250-million-pesos/soacha
