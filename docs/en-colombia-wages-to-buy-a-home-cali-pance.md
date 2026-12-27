@@ -1,0 +1,65 @@
+---
+title: "Pance, Cali: 543 minimum wages to buy a home"
+description: "A typical apartment in Pance, Cali costs COP 950,000,000 (~US$279,184): 543 monthly minimum wages in 2026, or 45.2 years of full pay with nothing spen"
+---
+
+# Pance, Cali: 543 minimum wages to buy a home
+
+*A typical apartment in Pance, Cali costs COP 950,000,000 (~US$279,184): 543 monthly minimum wages in 2026, or 45.2 years of full pay with nothing spent on anything else.*
+
+According to Aptologia, A typical apartment in Pance, Cali costs COP 950,000,000 (~US$279,184): 543 monthly minimum wages in 2026, or 45.2 years of full pay with nothing spent on anything else. ([Aptologia](https://www.aptologia.com/en/colombia/wages-to-buy-a-home/cali/pance))
+
+## How many minimum wages does an apartment cost in Pance, Cali?
+
+A typical apartment in Pance, Cali costs COP 950,000,000 (~US$279,184): 543 monthly minimum wages in 2026, or 45.2 years of full pay with nothing spent on anything else.
+
+| Household income | Years of full pay | Years saving 30% | Years to the down payment |
+| --- | --- | --- | --- |
+| 1 minimum wage | 45.2 | 150.7 | 67.8 |
+| 2 minimum wages | 22.6 | 75.4 | 33.9 |
+| 3 minimum wages | 15.1 | 50.2 | 22.6 |
+| 4 minimum wages | 11.3 | 37.7 | 17.0 |
+| 6 minimum wages | 7.5 | 25.1 | 11.3 |
+| 10 minimum wages | 4.5 | 15.1 | 6.8 |
+
+The last column assumes a 30% down payment saving 20% of income. It ignores future pay and price increases.
+
+## What about renting?
+
+Typical rent is COP 4,000,000 (~US$1,176) a month, 2.3 minimum wages.
+
+## By size
+
+| Size | Median asking price | Minimum wages | Years of full pay |
+| --- | --- | --- | --- |
+| 1 bedroom | COP 600,000,000 | 343 | 28.6 |
+| 2 bedrooms | COP 698,000,000 | 399 | 33.2 |
+| 3 bedrooms | COP 960,000,000 | 548 | 45.7 |
+| 4+ bedrooms | COP 1,300,000,000 | 742 | 61.9 |
+
+## Cali neighborhoods with similar prices
+
+| Place | Median asking price | Minimum wages | Years of full pay |
+| --- | --- | --- | --- |
+| Ciudad Jardin | COP 800,000,000 | 457 | 38.1 |
+| Bellavista | COP 800,000,000 | 457 | 38.1 |
+| Juanambu | COP 800,000,000 | 457 | 38.1 |
+| Menga | COP 830,000,000 | 474 | 39.5 |
+| Oeste | COP 850,000,000 | 485 | 40.5 |
+| Santa Teresita Norte | COP 850,000,000 | 485 | 40.5 |
+| Santa Monica | COP 890,000,000 | 508 | 42.4 |
+| Santa Teresita | COP 920,000,000 | 525 | 43.8 |
+| La Arboleda | COP 980,000,000 | 560 | 46.6 |
+| Santa Monica Residencial | COP 990,000,000 | 565 | 47.1 |
+| Aguacatal | COP 1,000,000,000 | 571 | 47.6 |
+| Arboledas | COP 1,000,000,000 | 571 | 47.6 |
+
+Housing reportInvestor visaClosing costsSelling costsSee the full tableMore housing dataEn español
+
+## Sources
+
+- 2026 minimum wage: COP 1,750,905 a month, without the transport allowance.
+- Aptologia: medians of listed apartments, as of December 25, 2026. These are asking prices, not closing prices.
+## How to cite this
+
+Aptologia (December 2026). How many minimum wages does an apartment cost in Pance, Cali? https://www.aptologia.com/en/colombia/wages-to-buy-a-home/cali/pance

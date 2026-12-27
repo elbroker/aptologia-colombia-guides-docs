@@ -1,0 +1,78 @@
+---
+title: "Pance, Cali, Colombia housing report"
+description: "In Pance, Cali a typical apartment is listed at COP 950,000,000 (~US$279,184) and rents for COP 4,000,000 (~US$1,176) a month, as of December 25, 2026"
+---
+
+# Pance, Cali, Colombia housing report
+
+*In Pance, Cali a typical apartment is listed at COP 950,000,000 (~US$279,184) and rents for COP 4,000,000 (~US$1,176) a month, as of December 25, 2026. Comparing rent and price per square meter, the gross yield is 8.4% a year.*
+
+According to Aptologia, in Pance, Cali a typical apartment is listed at COP 950,000,000 (~US$279,184) and rents for COP 4,000,000 (~US$1,176) a month, as of December 25, 2026. ([Aptologia](https://www.aptologia.com/en/colombia/housing-report/cali/pance))
+
+## Pance, Cali housing report, December 2026
+
+In Pance, Cali a typical apartment is listed at COP 950,000,000 (~US$279,184) and rents for COP 4,000,000 (~US$1,176) a month, as of December 25, 2026. Comparing rent and price per square meter, the gross yield is 8.4% a year.
+
+| Indicator | For sale | For rent |
+| --- | --- | --- |
+| Median | COP 950,000,000 (~US$279,184) | COP 4,000,000 (~US$1,176) |
+| Price per m² | COP 6,962,025 | COP 48,872 |
+| 8 in 10 are between | COP 615,000,000 – COP 1,650,000,000 | COP 2,500,000 – COP 9,800,000 |
+| Listings | 642 | 225 |
+
+By price per square meter it ranks 2 of 71 Cali neighborhoods with data, from most to least expensive; the city median is COP 4,625,000 per m².
+
+## Prices by size
+
+| Size | For sale | For rent |
+| --- | --- | --- |
+| 1 bedroom | COP 600,000,000 | COP 3,200,000 |
+| 2 bedrooms | COP 698,000,000 | COP 4,800,000 |
+| 3 bedrooms | COP 960,000,000 | COP 5,800,000 |
+| 4+ bedrooms | COP 1,300,000,000 | COP 11,000,000 |
+
+## Cali neighborhoods with similar prices
+
+| Place | Median asking price | Price per m² | Rent | Yield |
+| --- | --- | --- | --- | --- |
+| Ciudad Jardin | COP 800,000,000 | COP 6,073,171 | COP 3,500,000 | 8.2% |
+| Bellavista | COP 800,000,000 | COP 6,000,000 | COP 4,500,000 | 8.9% |
+| Juanambu | COP 800,000,000 | COP 5,882,353 | COP 5,250,000 | 7.4% |
+| Menga | COP 830,000,000 | COP 6,250,000 | COP 3,500,000 | 6.2% |
+| Oeste | COP 850,000,000 | COP 5,743,802 | COP 5,350,000 | 8.0% |
+| Santa Teresita Norte | COP 850,000,000 | COP 5,171,642 | COP 5,000,000 | 9.3% |
+| Santa Monica | COP 890,000,000 | COP 5,828,221 | COP 4,500,000 | 10.9% |
+| Santa Teresita | COP 920,000,000 | COP 5,379,747 | COP 6,300,000 | 7.0% |
+| La Arboleda | COP 980,000,000 | COP 6,000,000 | COP 7,000,000 | 8.5% |
+| Santa Monica Residencial | COP 990,000,000 | COP 7,432,432 | COP 4,500,000 | 6.5% |
+| Aguacatal | COP 1,000,000,000 | COP 5,250,000 | COP 5,000,000 | 6.9% |
+| Arboledas | COP 1,000,000,000 | COP 5,941,558 | COP 8,000,000 | 7.6% |
+
+## Compare Pance with
+
+AguacatalBellavistaBochalemaCaneyCiudad BochalemaCiudad JardinCiudad MelendezCiudad PacificaCristalesEl IngenioEl LimonarEl RefugioJuanambuLa ArboledaLa FloraLa HaciendaMengaNormandiaOesteParcelaciones PancePrados del NorteSanta IsabelSanta MonicaSanta RitaSanta TeresitaValle del LiliVersalles
+
+In minimum wagesInvestor visaClosing costsSelling costsSee the full tableMore housing dataEn español
+
+## Frequently asked questions
+
+### How much is an apartment in Pance, Cali?
+
+COP 950,000,000 (~US$279,184), the median of 642 listed for sale.
+
+### How much is rent in Pance, Cali?
+
+COP 4,000,000 (~US$1,176) a month, the median of 225 listed for rent.
+
+## Sources
+
+- Gross yield: one year of rent per m² divided by the asking price per m², before expenses and vacancies.
+- Aptologia: medians of listed apartments, as of December 25, 2026. These are asking prices, not closing prices.
+## How to cite this
+
+Aptologia (December 2026). Pance, Cali housing report, December 2026. https://www.aptologia.com/en/colombia/housing-report/cali/pance
+
+## Rent figures
+
+- Salary to rent
+- Maximum legal rent

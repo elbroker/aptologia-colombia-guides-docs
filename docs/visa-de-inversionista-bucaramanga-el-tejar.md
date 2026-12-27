@@ -1,0 +1,60 @@
+---
+title: "Visa de inversionista con vivienda en El Tejar, Bucaramanga"
+description: "Sí por precio: el mínimo de 2026 es $612.816.750 (~US$180.093) y un apartamento típico en El Tejar, Bucaramanga cuesta $630.000.000. Se llega al mínim"
+---
+
+# Visa de inversionista con vivienda en El Tejar, Bucaramanga
+
+*Sí por precio: el mínimo de 2026 es $612.816.750 (~US$180.093) y un apartamento típico en El Tejar, Bucaramanga cuesta $630.000.000. Se llega al mínimo con unos 98 m².*
+
+Según Aptología, sí por precio: el mínimo de 2026 es $612.816.750 (~US$180.093) y un apartamento típico en El Tejar, Bucaramanga cuesta $630.000.000. ([Aptología](https://www.aptologia.com/visa-de-inversionista/bucaramanga/el-tejar))
+
+## ¿Un apartamento en El Tejar, Bucaramanga sirve para la visa de inversionista?
+
+Sí por precio: el mínimo de 2026 es $612.816.750 (~US$180.093) y un apartamento típico en El Tejar, Bucaramanga cuesta $630.000.000. Se llega al mínimo con unos 98 m².
+
+El valor que cuenta es el que quede en los documentos de la compra, y se compara con el salario mínimo del año en que pides la visa. Cumplir el monto no garantiza la visa: la decide la Cancillería.
+
+| Dato | Valor |
+| --- | --- |
+| Mínimo para la visa en 2026 | $612.816.750 (~US$180.093) |
+| Apartamento típico · El Tejar, Bucaramanga | $630.000.000 (~US$185.143) |
+| Pasa el mínimo por | $17.183.250 (~US$5.050) |
+| Precio por m² | $6.250.000 (~US$1.837) |
+| Área para llegar al mínimo | 98 m² |
+
+## Según el tamaño
+
+| Tamaño | Mediana de venta | ¿Llega al mínimo? |
+| --- | --- | --- |
+| 3 habitaciones | $630.000.000 | Sí |
+| 4 o más habitaciones | $780.000.000 | Sí |
+
+## Barrios de Bucaramanga con precio parecido
+
+| Lugar | Mediana de venta | ¿Llega al mínimo? | m² para llegar |
+| --- | --- | --- | --- |
+| San Alonso | $400.000.000 | No | 140 m² |
+| El Prado | $430.000.000 | No | 136 m² |
+| La Victoria | $450.000.000 | No | 114 m² |
+| La Aurora | $460.000.000 | No | 115 m² |
+| La Floresta | $460.000.000 | No | 149 m² |
+| Mejoras Publicas | $465.000.000 | No | 124 m² |
+| Nuevo Sotomayor | $480.000.000 | No | 134 m² |
+| Sotomayor | $600.000.000 | No | 130 m² |
+| Terrazas | $630.000.000 | Sí | 127 m² |
+| Cabecera | $740.000.000 | Sí | 121 m² |
+| Cabecera del Llano | $750.000.000 | Sí | 113 m² |
+| Lagos del Cacique | $820.000.000 | Sí | 89 m² |
+
+Informe de preciosEn salarios mínimosGastos notarialesCuánto queda al venderVer la tabla completaMás datos de viviendaIn English
+
+## De dónde sale
+
+- Cancillería de Colombia, visa M Inversionista: inmueble a nombre del solicitante por 350 salarios mínimos o más (Resolución 5477 de 2022).
+- Salario mínimo de 2026: $1.750.905 al mes, sin auxilio de transporte.
+- Dólar a $3.403, tasa de mercado del 26/12/2026.
+- Aptologia: medianas de los apartamentos publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Un apartamento en El Tejar, Bucaramanga sirve para la visa de inversionista? https://www.aptologia.com/visa-de-inversionista/bucaramanga/el-tejar
