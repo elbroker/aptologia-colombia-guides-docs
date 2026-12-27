@@ -1,0 +1,54 @@
+---
+title: "Fatima o Villa Paula, Itagüí: precios de vivienda"
+description: "Es más barato Villa Paula: el metro cuadrado cuesta $5.263.158, contra $7.500.000 en Fatima, que es 42 % más caro, al 25 de diciembre de 2026."
+---
+
+# Fatima o Villa Paula, Itagüí: precios de vivienda
+
+*Es más barato Villa Paula: el metro cuadrado cuesta $5.263.158, contra $7.500.000 en Fatima, que es 42 % más caro, al 25 de diciembre de 2026.*
+
+Según Aptología, es más barato Villa Paula: el metro cuadrado cuesta $5.263.158, contra $7.500.000 en Fatima, que es 42 % más caro, al 25 de diciembre de 2026. (https://www.aptologia.com/comparar-precio-de-vivienda/itagui/fatima-vs-villa-paula)
+
+## Fatima o Villa Paula, Itagüí: ¿dónde es más barato comprar?
+
+Es más barato Villa Paula: el metro cuadrado cuesta $5.263.158, contra $7.500.000 en Fatima, que es 42 % más caro, al 25 de diciembre de 2026.
+
+|  | Fatima | Villa Paula | Diferencia |
+| --- | --- | --- | --- |
+| Precio por m² | $7.500.000 | $5.263.158 | +42 % |
+| Mediana de venta | $470.000.000 | $370.000.000 | +27 % |
+| Área típica que sale | 63 m² | 70 m² | −11 % |
+| Arriendo mensual | $2.775.000 | $1.840.000 | +51 % |
+| Rentabilidad bruta | 6,7 % | 7,2 % |  |
+| Avisos de venta | 160 | 41 |  |
+
+## Según el tamaño
+
+| Tamaño | Fatima | Villa Paula | Diferencia |
+| --- | --- | --- | --- |
+| 2 habitaciones | $475.000.000 | $305.000.000 | +56 % |
+| 3 habitaciones | $460.000.000 | $390.000.000 | +18 % |
+
+## ¿Cuánto te alcanza?
+
+| Presupuesto | Fatima | Villa Paula |
+| --- | --- | --- |
+| $200 millones | 27 m² | 38 m² |
+| $300 millones | 40 m² | 57 m² |
+| $400 millones | 53 m² | 76 m² |
+| $600 millones | 80 m² | 114 m² |
+| $1.000 millones | 133 m² | 190 m² |
+
+## Otras comparaciones
+
+Asturias o FatimaAsturias o Villa PaulaCentro o FatimaCentro o Villa PaulaCentro de la Moda o FatimaCentro de la Moda o Villa PaulaDitaires o FatimaDitaires o Villa PaulaFatima o PilsenFatima o San GabrielFatima o Santa CatalinaFatima o Santa MariaFatima o Simon BolivarFatima o SuramericaFatima o Viviendas del SurPilsen o Villa PaulaSan Gabriel o Villa PaulaSanta Catalina o Villa PaulaSanta Maria o Villa PaulaSimon Bolivar o Villa PaulaSuramerica o Villa PaulaVilla Paula o Viviendas del Sur
+
+Informe de FatimaInforme de Villa PaulaVer la tabla completaMás datos de viviendaIn English
+
+## De dónde sale
+
+- Rentabilidad bruta: arriendo de un año por m² dividido por precio de venta por m², sin descontar gastos ni meses vacíos.
+- Aptologia: medianas de los apartamentos publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Fatima o Villa Paula, Itagüí: ¿dónde es más barato comprar? https://www.aptologia.com/comparar-precio-de-vivienda/itagui/fatima-vs-villa-paula
