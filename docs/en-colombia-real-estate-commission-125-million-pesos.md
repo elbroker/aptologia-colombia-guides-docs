@@ -1,0 +1,66 @@
+---
+title: "Commission on a COP 125 million sale in Colombia"
+description: "On a COP 125 million (~US$36,735) sale, the usual 3% is COP 3,750,000 (~US$1,102), or COP 4,462,500 with VAT. The seller usually pays it, and it is ne"
+---
+
+# Commission on a COP 125 million sale in Colombia
+
+*On a COP 125 million (~US$36,735) sale, the usual 3% is COP 3,750,000 (~US$1,102), or COP 4,462,500 with VAT. The seller usually pays it, and it is negotiable.*
+
+According to Aptologia, on a COP 125 million (~US$36,735) sale, the usual 3% is COP 3,750,000 (~US$1,102), or COP 4,462,500 with VAT. (https://www.aptologia.com/en/colombia/real-estate-commission/125-million-pesos)
+
+## Real estate commission on a COP 125 million home in Colombia
+
+On a COP 125 million (~US$36,735) sale, the usual 3% is COP 3,750,000 (~US$1,102), or COP 4,462,500 with VAT. The seller usually pays it, and it is negotiable.
+
+| Agreed commission | Amount | With VAT (19%) | Left from the price |
+| --- | --- | --- | --- |
+| 1% | COP 1,250,000 | COP 1,487,500 | COP 123,512,500 |
+| 2% | COP 2,500,000 | COP 2,975,000 | COP 122,025,000 |
+| 2.5% | COP 3,125,000 | COP 3,718,750 | COP 121,281,250 |
+| 3% | COP 3,750,000 | COP 4,462,500 | COP 120,537,500 |
+| 4% | COP 5,000,000 | COP 5,950,000 | COP 119,050,000 |
+| 5% | COP 6,250,000 | COP 7,437,500 | COP 117,562,500 |
+
+No law sets the rate: agree on it in writing before the home is shown. VAT applies only if the agent is VAT-registered.
+
+## Nearby prices
+
+| Sale price | 1% | 2% | 3% | 3% with VAT |
+| --- | --- | --- | --- | --- |
+| COP 100 million | COP 1,000,000 | COP 2,000,000 | COP 3,000,000 | COP 3,570,000 |
+| COP 105 million | COP 1,050,000 | COP 2,100,000 | COP 3,150,000 | COP 3,748,500 |
+| COP 110 million | COP 1,100,000 | COP 2,200,000 | COP 3,300,000 | COP 3,927,000 |
+| COP 115 million | COP 1,150,000 | COP 2,300,000 | COP 3,450,000 | COP 4,105,500 |
+| COP 120 million | COP 1,200,000 | COP 2,400,000 | COP 3,600,000 | COP 4,284,000 |
+| COP 125 million | COP 1,250,000 | COP 2,500,000 | COP 3,750,000 | COP 4,462,500 |
+| COP 130 million | COP 1,300,000 | COP 2,600,000 | COP 3,900,000 | COP 4,641,000 |
+| COP 135 million | COP 1,350,000 | COP 2,700,000 | COP 4,050,000 | COP 4,819,500 |
+| COP 140 million | COP 1,400,000 | COP 2,800,000 | COP 4,200,000 | COP 4,998,000 |
+| COP 145 million | COP 1,450,000 | COP 2,900,000 | COP 4,350,000 | COP 5,176,500 |
+| COP 150 million | COP 1,500,000 | COP 3,000,000 | COP 4,500,000 | COP 5,355,000 |
+
+How much do you keep?See the full tableMore housing dataEn español
+
+## Frequently asked questions
+
+### How much is 3% of COP 125 million?
+
+COP 3,750,000. With VAT, COP 4,462,500.
+
+### What if no rate is agreed?
+
+The Commercial Code says the usual commission applies, split equally between buyer and seller.
+
+## Sources
+
+- Neiva Chamber of Commerce, 2013 study of commercial customs: the sale commission runs from 1% to 3% and the seller pays it; 17 of 19 firms surveyed charged 3%.
+- Commercial Code, article 1341: with no agreement, the usual commission applies and is split equally.
+- Aptologia: median of apartments listed for sale, as of December 25, 2026. These are asking prices, not closing prices.
+A guide for budgeting; the notary, the registry office and your accountant set the final amounts.
+
+US dollar figures use the market rate of 2026-12-26.
+
+## How to cite this
+
+Aptologia (December 2026). Real estate commission on a COP 125 million home in Colombia. https://www.aptologia.com/en/colombia/real-estate-commission/125-million-pesos

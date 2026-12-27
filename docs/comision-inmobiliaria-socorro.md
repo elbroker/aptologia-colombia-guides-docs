@@ -1,0 +1,90 @@
+---
+title: "Comisión inmobiliaria en Socorro: cuánto cobran"
+description: "Con el 3 % usual en Colombia, vender un apartamento de precio típico en Socorro ($215.000.000, la mediana de 50 en venta al 25 de diciembre de 2026) c"
+---
+
+# Comisión inmobiliaria en Socorro: cuánto cobran
+
+*Con el 3 % usual en Colombia, vender un apartamento de precio típico en Socorro ($215.000.000, la mediana de 50 en venta al 25 de diciembre de 2026) cuesta $6.450.000 de comisión, o $7.675.500 con IVA.*
+
+Según Aptología, con el 3 % usual en Colombia, vender un apartamento de precio típico en Socorro ($215.000.000, la mediana de 50 en venta al 25 de diciembre de 2026) cuesta $6.450.000 de comisión, o $7.675.500 con IVA. ([Aptología](https://www.aptologia.com/comision-inmobiliaria/socorro))
+
+## ¿Cuánto cobra una inmobiliaria por vender en Socorro?
+
+Con el 3 % usual en Colombia, vender un apartamento de precio típico en Socorro ($215.000.000, la mediana de 50 en venta al 25 de diciembre de 2026) cuesta $6.450.000 de comisión, o $7.675.500 con IVA.
+
+| Comisión pactada | Valor | Con IVA (19 %) | Queda del precio |
+| --- | --- | --- | --- |
+| 1 % | $2.150.000 | $2.558.500 | $212.441.500 |
+| 2 % | $4.300.000 | $5.117.000 | $209.883.000 |
+| 2,5 % | $5.375.000 | $6.396.250 | $208.603.750 |
+| 3 % | $6.450.000 | $7.675.500 | $207.324.500 |
+| 4 % | $8.600.000 | $10.234.000 | $204.766.000 |
+| 5 % | $10.750.000 | $12.792.500 | $202.207.500 |
+
+Ninguna ley fija el porcentaje: se pacta por escrito antes de mostrar el inmueble. El IVA solo se cobra si quien intermedia es responsable de IVA.
+
+El 3 % es la cifra usual del país; no tenemos una tarifa propia de Socorro.
+
+## Según el tamaño, en Socorro
+
+| Tamaño | Mediana de venta | Comisión del 3 % | Con IVA |
+| --- | --- | --- | --- |
+| 2 habitaciones | $185.000.000 | $5.550.000 | $6.604.500 |
+| 3 habitaciones | $238.000.000 | $7.140.000 | $8.496.600 |
+
+## Otras ciudades con precio parecido
+
+| Lugar | Mediana de venta | Comisión del 3 % |
+| --- | --- | --- |
+| Flandes | $195.000.000 | $5.850.000 |
+| Girón | $205.000.000 | $6.150.000 |
+| Jamundí | $210.000.000 | $6.300.000 |
+| Madrid | $210.000.000 | $6.300.000 |
+| Piedecuesta | $210.000.000 | $6.300.000 |
+| Yumbo | $210.000.000 | $6.300.000 |
+| Tocancipá | $213.900.000 | $6.417.000 |
+| San Gil | $215.000.000 | $6.450.000 |
+| Santa Rosa de Cabal | $220.000.000 | $6.600.000 |
+| Barrancabermeja | $235.000.000 | $7.050.000 |
+| Girardot | $240.000.000 | $7.200.000 |
+| Tuluá | $245.000.000 | $7.350.000 |
+
+## Precios cercanos
+
+| Precio de venta | 1 % | 2 % | 3 % | 3 % con IVA |
+| --- | --- | --- | --- | --- |
+| $190 millones | $1.900.000 | $3.800.000 | $5.700.000 | $6.783.000 |
+| $195 millones | $1.950.000 | $3.900.000 | $5.850.000 | $6.961.500 |
+| $200 millones | $2.000.000 | $4.000.000 | $6.000.000 | $7.140.000 |
+| $205 millones | $2.050.000 | $4.100.000 | $6.150.000 | $7.318.500 |
+| $210 millones | $2.100.000 | $4.200.000 | $6.300.000 | $7.497.000 |
+| $215 millones | $2.150.000 | $4.300.000 | $6.450.000 | $7.675.500 |
+| $220 millones | $2.200.000 | $4.400.000 | $6.600.000 | $7.854.000 |
+| $225 millones | $2.250.000 | $4.500.000 | $6.750.000 | $8.032.500 |
+| $230 millones | $2.300.000 | $4.600.000 | $6.900.000 | $8.211.000 |
+| $235 millones | $2.350.000 | $4.700.000 | $7.050.000 | $8.389.500 |
+| $240 millones | $2.400.000 | $4.800.000 | $7.200.000 | $8.568.000 |
+
+¿Cuánto te queda al vender?Ver la tabla completaPrecios de venta en SocorroInforme de viviendaPrecio en salarios mínimos¿Sirve para la visa de inversionista?Más datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cuánto es la comisión por vender en Socorro?
+
+$6.450.000. Con IVA, $7.675.500.
+
+### ¿Qué pasa si no firmo un porcentaje?
+
+El Código de Comercio dice que se paga la comisión usual, por partes iguales entre comprador y vendedor.
+
+## De dónde sale
+
+- Cámara de Comercio de Neiva, estudio de costumbre mercantil de 2013: la comisión por intermediar una venta va del 1 % al 3 % y la paga el vendedor; 17 de 19 empresas encuestadas cobraban 3 %.
+- Código de Comercio, artículo 1341: si no se pacta, la comisión es la usual y se paga por partes iguales.
+- Aptologia: mediana de los apartamentos en venta publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+Es una guía para hacer cuentas; el valor final lo liquidan la notaría, la oficina de registro y tu contador.
+
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto cobra una inmobiliaria por vender en Socorro? https://www.aptologia.com/comision-inmobiliaria/socorro
