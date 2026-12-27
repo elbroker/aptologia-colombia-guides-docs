@@ -1,0 +1,46 @@
+---
+title: "Arriendo en Lili vs. Santa Monica, Cali"
+description: "Arrendar es 98 % más caro en Santa Monica que en Lili en Cali: $4.500.000 al mes frente a $2.275.000, al 25 de diciembre de 2026."
+---
+
+# Arriendo en Lili vs. Santa Monica, Cali
+
+*Arrendar es 98 % más caro en Santa Monica que en Lili en Cali: $4.500.000 al mes frente a $2.275.000, al 25 de diciembre de 2026.*
+
+Según Aptología, arrendar es 98 % más caro en Santa Monica que en Lili en Cali: $4.500.000 al mes frente a $2.275.000, al 25 de diciembre de 2026. ([Aptología](https://www.aptologia.com/comparar-arriendo/cali/lili-vs-santa-monica))
+
+## ¿Dónde es más caro arrendar en Cali: Lili o Santa Monica?
+
+Arrendar es 98 % más caro en Santa Monica que en Lili en Cali: $4.500.000 al mes frente a $2.275.000, al 25 de diciembre de 2026.
+
+| Dato | Lili | Santa Monica |
+| --- | --- | --- |
+| Arriendo mediano | $2.275.000 | $4.500.000 |
+| 8 de cada 10 están entre | $1.570.000 – $3.720.000 | $1.320.000 – $10.500.000 |
+| Por m² al mes | $33.951 | $52.941 |
+| Sueldo para pagarlo (30 %) | $7.583.333 | $15.000.000 |
+| Avisos | 52 | 59 |
+
+## Por número de habitaciones
+
+| Tamaño | Lili | Santa Monica | Diferencia |
+| --- | --- | --- | --- |
+| 2 habitaciones | $1.990.000 | $4.100.000 | Santa Monica +$2.110.000 |
+| 3 habitaciones | $2.950.000 | $7.200.000 | Santa Monica +$4.250.000 |
+
+La diferencia en un año es de $26.700.000.
+
+## Otras comparaciones
+
+Caney vs. LiliLa Arboleda vs. Santa MonicaLili vs. Parcelaciones PanceCiudad Jardin vs. LiliLili vs. PanceJuanambu vs. Santa MonicaLa Flora vs. Santa MonicaMelendez vs. Santa MonicaParcelaciones Pance vs. Santa MonicaBellavista vs. LiliChipichape vs. LiliEl Ingenio vs. LiliLili vs. Santa TeresitaLili vs. Valle del LiliLili vs. VersallesMelendez vs. Miraflores
+
+## Relacionado
+
+Sueldo para arrendar en LiliSueldo para arrendar en Santa MonicaSueldo para arrendar: todo el paísComparar arriendos: todo el paísQué arriendas con tu plata: todo el paísArriendo máximo legal: todo el paísCuánto debe ir mi arriendo: todo el paísArriendo por estrato: todo el paísArriendo de casas: todo el paísArriendo de apartaestudios: todo el paísArriendo de amoblados: todo el paísMás datos de vivienda
+
+## De dónde sale
+
+- Aptologia: medianas de los arriendos publicados, al 25 de diciembre de 2026. Son precios pedidos.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Dónde es más caro arrendar en Cali: Lili o Santa Monica? https://www.aptologia.com/comparar-arriendo/cali/lili-vs-santa-monica
