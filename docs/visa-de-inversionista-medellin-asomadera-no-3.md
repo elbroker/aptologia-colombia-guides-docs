@@ -1,0 +1,60 @@
+---
+title: "Visa de inversionista con vivienda en Asomadera No 3, Medellín"
+description: "Sí por precio: el mínimo de 2026 es $612.816.750 (~US$180.093) y un apartamento típico en Asomadera No 3, Medellín cuesta $1.846.675.502. Se llega al "
+---
+
+# Visa de inversionista con vivienda en Asomadera No 3, Medellín
+
+*Sí por precio: el mínimo de 2026 es $612.816.750 (~US$180.093) y un apartamento típico en Asomadera No 3, Medellín cuesta $1.846.675.502. Se llega al mínimo con unos 43 m².*
+
+Según Aptología, sí por precio: el mínimo de 2026 es $612.816.750 (~US$180.093) y un apartamento típico en Asomadera No 3, Medellín cuesta $1.846.675.502. (https://www.aptologia.com/visa-de-inversionista/medellin/asomadera-no-3)
+
+## ¿Un apartamento en Asomadera No 3, Medellín sirve para la visa de inversionista?
+
+Sí por precio: el mínimo de 2026 es $612.816.750 (~US$180.093) y un apartamento típico en Asomadera No 3, Medellín cuesta $1.846.675.502. Se llega al mínimo con unos 43 m².
+
+El valor que cuenta es el que quede en los documentos de la compra, y se compara con el salario mínimo del año en que pides la visa. Cumplir el monto no garantiza la visa: la decide la Cancillería.
+
+| Dato | Valor |
+| --- | --- |
+| Mínimo para la visa en 2026 | $612.816.750 (~US$180.093) |
+| Apartamento típico · Asomadera No 3, Medellín | $1.846.675.502 (~US$542.697) |
+| Pasa el mínimo por | $1.233.858.752 (~US$362.604) |
+| Precio por m² | $14.268.053 (~US$4.193) |
+| Área para llegar al mínimo | 43 m² |
+
+## Según el tamaño
+
+| Tamaño | Mediana de venta | ¿Llega al mínimo? |
+| --- | --- | --- |
+| 2 habitaciones | $750.000.000 | Sí |
+| 3 habitaciones | $1.950.000.000 | Sí |
+
+## Barrios de Medellín con precio parecido
+
+| Lugar | Mediana de venta | ¿Llega al mínimo? | m² para llegar |
+| --- | --- | --- | --- |
+| El Campestre | $1.350.000.000 | Sí | 71 m² |
+| Poblado San Lucas | $1.350.000.000 | Sí | 72 m² |
+| El Poblado el Tesoro | $1.350.000.000 | Sí | 72 m² |
+| Los Gonzalez | $1.360.000.000 | Sí | 65 m² |
+| Los Balsos | $1.370.000.000 | Sí | 70 m² |
+| Loma del Campestre | $1.380.000.000 | Sí | 87 m² |
+| Los Balsos Poblado | $1.390.000.000 | Sí | 63 m² |
+| Cola del Zorro | $1.400.000.000 | Sí | 55 m² |
+| Poblado los Balsos | $1.420.000.000 | Sí | 67 m² |
+| Las Santas | $1.500.000.000 | Sí | 68 m² |
+| La Tomatera | $1.595.000.000 | Sí | 83 m² |
+| La Calera | $2.350.000.000 | Sí | 60 m² |
+
+Informe de preciosEn salarios mínimosGastos notarialesCuánto queda al venderVer la tabla completaMás datos de viviendaIn English
+
+## De dónde sale
+
+- Cancillería de Colombia, visa M Inversionista: inmueble a nombre del solicitante por 350 salarios mínimos o más (Resolución 5477 de 2022).
+- Salario mínimo de 2026: $1.750.905 al mes, sin auxilio de transporte.
+- Dólar a $3.403, tasa de mercado del 26/12/2026.
+- Aptologia: medianas de los apartamentos publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Un apartamento en Asomadera No 3, Medellín sirve para la visa de inversionista? https://www.aptologia.com/visa-de-inversionista/medellin/asomadera-no-3

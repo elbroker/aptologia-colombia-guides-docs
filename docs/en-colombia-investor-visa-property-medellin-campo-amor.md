@@ -1,0 +1,60 @@
+---
+title: "Campo Amor, Medellín: investor visa property minimum"
+description: "On price, the typical one falls short: the 2026 minimum is COP 612,816,750 (~US$180,093) and a typical apartment in Campo Amor, Medellín is listed at "
+---
+
+# Campo Amor, Medellín: investor visa property minimum
+
+*On price, the typical one falls short: the 2026 minimum is COP 612,816,750 (~US$180,093) and a typical apartment in Campo Amor, Medellín is listed at COP 600,000,000 (~US$176,327). About 93 m² reaches the minimum.*
+
+According to Aptologia, on price, the typical one falls short: the 2026 minimum is COP 612,816,750 (~US$180,093) and a typical apartment in Campo Amor, Medellín is listed at COP 600,000,000 (~US$176,327). ([Aptologia](https://www.aptologia.com/en/colombia/investor-visa-property/medellin/campo-amor))
+
+## Does an apartment in Campo Amor, Medellín qualify for Colombia's investor visa?
+
+On price, the typical one falls short: the 2026 minimum is COP 612,816,750 (~US$180,093) and a typical apartment in Campo Amor, Medellín is listed at COP 600,000,000 (~US$176,327). About 93 m² reaches the minimum.
+
+What counts is the value shown in the purchase documents, measured against the minimum wage in the year you apply. Meeting the amount does not guarantee the visa: the Ministry decides.
+
+| Item | Value |
+| --- | --- |
+| 2026 visa minimum | COP 612,816,750 (~US$180,093) |
+| Typical apartment · Campo Amor, Medellín | COP 600,000,000 (~US$176,327) |
+| Short by | COP 12,816,750 (~US$3,767) |
+| Price per m² | COP 6,607,143 (~US$1,942) |
+| Area needed | 93 m² |
+
+## By size
+
+| Size | Median asking price | Meets the minimum? |
+| --- | --- | --- |
+| 2 bedrooms | COP 716,825,000 | Yes |
+| 3 bedrooms | COP 570,000,000 | No |
+
+## Medellín neighborhoods with similar prices
+
+| Place | Median asking price | Meets the minimum? | m² needed |
+| --- | --- | --- | --- |
+| Loma del Indio | COP 580,000,000 | No | 76 m² |
+| Belen Fatima | COP 580,000,000 | No | 91 m² |
+| Belen Malibu | COP 580,000,000 | No | 78 m² |
+| Fátima | COP 585,000,000 | No | 96 m² |
+| La Palma | COP 600,000,000 | No | 91 m² |
+| Asomadera 1 | COP 600,000,000 | No | 77 m² |
+| Miravalle | COP 600,000,000 | No | 106 m² |
+| Las Vegas | COP 610,000,000 | No | 88 m² |
+| Loma de San Julian | COP 620,000,000 | Yes | 76 m² |
+| La Almeria | COP 620,000,000 | Yes | 82 m² |
+| Nueva Villa de Aburra | COP 620,000,000 | Yes | 120 m² |
+| Loma de los Bernal | COP 625,000,000 | Yes | 83 m² |
+
+Housing reportIn minimum wagesClosing costsSelling costsSee the full tableMore housing dataEn español
+
+## Sources
+
+- Colombian Ministry of Foreign Affairs, M Investor visa: property in the applicant's name worth at least 350 monthly minimum wages (Resolution 5477 of 2022).
+- 2026 minimum wage: COP 1,750,905 a month, without the transport allowance.
+- US dollar at COP 3,403, market rate of 2026-12-26.
+- Aptologia: medians of listed apartments, as of December 25, 2026. These are asking prices, not closing prices.
+## How to cite this
+
+Aptologia (December 2026). Does an apartment in Campo Amor, Medellín qualify for Colombia's investor visa? https://www.aptologia.com/en/colombia/investor-visa-property/medellin/campo-amor
