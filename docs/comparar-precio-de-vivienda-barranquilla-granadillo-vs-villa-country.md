@@ -1,0 +1,55 @@
+---
+title: "Granadillo o Villa Country, Barranquilla: precios de vivienda"
+description: "Es más barato Villa Country: el metro cuadrado cuesta $4.084.507, contra $4.195.122 en Granadillo, que es 3 % más caro, al 25 de diciembre de 2026."
+---
+
+# Granadillo o Villa Country, Barranquilla: precios de vivienda
+
+*Es más barato Villa Country: el metro cuadrado cuesta $4.084.507, contra $4.195.122 en Granadillo, que es 3 % más caro, al 25 de diciembre de 2026.*
+
+Según Aptología, es más barato Villa Country: el metro cuadrado cuesta $4.084.507, contra $4.195.122 en Granadillo, que es 3 % más caro, al 25 de diciembre de 2026. (https://www.aptologia.com/comparar-precio-de-vivienda/barranquilla/granadillo-vs-villa-country)
+
+## Granadillo o Villa Country, Barranquilla: ¿dónde es más barato comprar?
+
+Es más barato Villa Country: el metro cuadrado cuesta $4.084.507, contra $4.195.122 en Granadillo, que es 3 % más caro, al 25 de diciembre de 2026.
+
+|  | Granadillo | Villa Country | Diferencia |
+| --- | --- | --- | --- |
+| Precio por m² | $4.195.122 | $4.084.507 | +3 % |
+| Mediana de venta | $390.000.000 | $568.000.000 | −31 % |
+| Área típica que sale | 93 m² | 139 m² | −33 % |
+| Arriendo mensual | $2.385.000 | $3.400.000 | −30 % |
+| Rentabilidad bruta | 9,1 % | 9,6 % |  |
+| Avisos de venta | 130 | 260 |  |
+
+## Según el tamaño
+
+| Tamaño | Granadillo | Villa Country | Diferencia |
+| --- | --- | --- | --- |
+| 2 habitaciones | $360.000.000 | $420.000.000 | −14 % |
+| 3 habitaciones | $450.000.000 | $568.000.000 | −21 % |
+| 4 o más habitaciones | $950.000.000 | $1.200.000.000 | −21 % |
+
+## ¿Cuánto te alcanza?
+
+| Presupuesto | Granadillo | Villa Country |
+| --- | --- | --- |
+| $200 millones | 48 m² | 49 m² |
+| $300 millones | 72 m² | 73 m² |
+| $400 millones | 95 m² | 98 m² |
+| $600 millones | 143 m² | 147 m² |
+| $1.000 millones | 238 m² | 245 m² |
+
+## Otras comparaciones
+
+Alameda del Rio o GranadilloAlameda del Rio o Villa CountryAlto Prado o GranadilloAlto Prado o Villa CountryAltos de Riomar o GranadilloAltos de Riomar o Villa CountryAltos del Limon o GranadilloAltos del Limon o Villa CountryAltos del Prado o GranadilloAltos del Prado o Villa CountryAndalucia o GranadilloAndalucia o Villa CountryBoston o GranadilloBoston o Villa CountryBuenavista o GranadilloBuenavista o Villa CountryCiudad Jardin o GranadilloCiudad Jardin o Villa CountryCiudad Mallorquin o GranadilloCiudad Mallorquin o Villa CountryEl Golf o GranadilloEl Golf o Villa CountryEl Poblado o GranadilloEl Poblado o Villa CountryEl Porvenir o GranadilloEl Porvenir o Villa CountryEl Prado o GranadilloEl Prado o Villa CountryEl Recreo o GranadilloEl Recreo o Villa CountryEl Tabor o GranadilloEl Tabor o Villa CountryGranadillo o Localidad Norte Centro HistóricoGranadillo o MiramarGranadillo o Nuevo HorizonteGranadillo o ParaisoGranadillo o Rio AltoGranadillo o RiomarGranadillo o San VicenteGranadillo o Villa CampestreGranadillo o Villa CarolinaGranadillo o Villa SantosLocalidad Norte Centro Histórico o Villa CountryMiramar o Villa CountryNuevo Horizonte o Villa CountryParaiso o Villa CountryRio Alto o Villa CountryRiomar o Villa CountrySan Vicente o Villa CountryVilla Campestre o Villa CountryVilla Carolina o Villa CountryVilla Country o Villa Santos
+
+Informe de GranadilloInforme de Villa CountryVer la tabla completaMás datos de viviendaIn English
+
+## De dónde sale
+
+- Rentabilidad bruta: arriendo de un año por m² dividido por precio de venta por m², sin descontar gastos ni meses vacíos.
+- Aptologia: medianas de los apartamentos publicados, al 25 de diciembre de 2026. Son precios pedidos, no de cierre.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Granadillo o Villa Country, Barranquilla: ¿dónde es más barato comprar? https://www.aptologia.com/comparar-precio-de-vivienda/barranquilla/granadillo-vs-villa-country
