@@ -1,0 +1,105 @@
+---
+title: "Selling costs in Bellavista, Bogotá, Colombia"
+description: "Selling a typically priced apartment in Bellavista, Bogotá (COP 1,950,000,000 (~US$573,062), the median of 147 listed as of December 25, 2026) leaves "
+---
+
+# Selling costs in Bellavista, Bogotá, Colombia
+
+*Selling a typically priced apartment in Bellavista, Bogotá (COP 1,950,000,000 (~US$573,062), the median of 147 listed as of December 25, 2026) leaves about COP 1,857,291,479 (~US$545,817) with an agent, or COP 1,926,906,479 without one, before capital gains tax.*
+
+According to Aptologia, selling a typically priced apartment in Bellavista, Bogotá (COP 1,950,000,000 (~US$573,062), the median of 147 listed as of December 25, 2026) leaves about COP 1,857,291,479 (~US$545,817) with an agent, or COP 1,926,906,479 without one, before capital gains tax. (https://www.aptologia.com/en/colombia/selling-costs/bogota/bellavista)
+
+## Selling an apartment in Bellavista, Bogotá: how much do you keep?
+
+Selling a typically priced apartment in Bellavista, Bogotá (COP 1,950,000,000 (~US$573,062), the median of 147 listed as of December 25, 2026) leaves about COP 1,857,291,479 (~US$545,817) with an agent, or COP 1,926,906,479 without one, before capital gains tax.
+
+| Item | With an agent | Without an agent |
+| --- | --- | --- |
+| Sale price | COP 1,950,000,000 | COP 1,950,000,000 |
+| 3% commission | −COP 58,500,000 | COP 0 |
+| VAT on commission (19%) | −COP 11,115,000 | COP 0 |
+| Half of the notary | −COP 3,593,521 | −COP 3,593,521 |
+| Withholding tax (1%) | −COP 19,500,000 | −COP 19,500,000 |
+| You keep | COP 1,857,291,479 | COP 1,926,906,479 |
+
+The commission is negotiable, and VAT applies only if the agent is VAT-registered. The withholding is an advance credited on your tax return.
+
+## Capital gains tax by what you paid
+
+If you owned it for two years or more, the tax is 15% of the gain. On your primary home, the first COP 261,870,000 of gain is exempt if you meet the requirements. Improvements and expenses are not deducted here.
+
+| You paid | Gain | Tax | If primary home |
+| --- | --- | --- | --- |
+| COP 585,000,000 | COP 1,365,000,000 | COP 204,750,000 | COP 165,469,500 |
+| COP 975,000,000 | COP 975,000,000 | COP 146,250,000 | COP 106,969,500 |
+| COP 1,365,000,000 | COP 585,000,000 | COP 87,750,000 | COP 48,469,500 |
+| COP 1,755,000,000 | COP 195,000,000 | COP 29,250,000 | COP 0 |
+
+## By size, in Bellavista
+
+| Size | Median asking price | With an agent | Without an agent |
+| --- | --- | --- | --- |
+| 1 bedroom | COP 780,000,000 | COP 742,861,179 | COP 770,707,179 |
+| 2 bedrooms | COP 1,100,000,000 | COP 1,047,659,529 | COP 1,086,929,529 |
+| 3 bedrooms | COP 1,980,000,000 | COP 1,885,866,929 | COP 1,956,552,929 |
+| 4+ bedrooms | COP 3,500,000,000 | COP 3,333,689,729 | COP 3,458,639,729 |
+
+## Bogotá neighborhoods with similar prices
+
+| Place | Median asking price | Seller keeps |
+| --- | --- | --- |
+| Los Rosales | COP 1,800,000,000 | COP 1,714,414,229 |
+| Chicó Alto | COP 1,800,000,000 | COP 1,714,414,229 |
+| Los Rosales Chico | COP 1,860,000,000 | COP 1,771,565,129 |
+| El Refugio | COP 1,900,000,000 | COP 1,809,665,729 |
+| El Retiro | COP 1,900,000,000 | COP 1,809,665,729 |
+| Rosales | COP 1,900,000,000 | COP 1,809,665,729 |
+| Sierras del Moral | COP 1,900,000,000 | COP 1,809,665,729 |
+| Rosales Bajo | COP 1,950,000,000 | COP 1,857,291,479 |
+| Chico Cabrera | COP 1,980,000,000 | COP 1,885,866,929 |
+| Bosque Medina Usaquen | COP 1,980,000,000 | COP 1,885,866,929 |
+| Bosque Medina | COP 2,100,000,000 | COP 2,000,168,729 |
+| Reserva de la Sierra | COP 2,200,000,000 | COP 2,095,420,229 |
+
+## Nearby prices
+
+| Sale price | 3% commission + VAT | Notary and withholding | You keep |
+| --- | --- | --- | --- |
+| COP 1,700 million | COP 60,690,000 | COP 20,147,271 | COP 1,619,162,729 |
+| COP 1,750 million | COP 62,475,000 | COP 20,736,521 | COP 1,666,788,479 |
+| COP 1,800 million | COP 64,260,000 | COP 21,325,771 | COP 1,714,414,229 |
+| COP 1,850 million | COP 66,045,000 | COP 21,915,021 | COP 1,762,039,979 |
+| COP 1,900 million | COP 67,830,000 | COP 22,504,271 | COP 1,809,665,729 |
+| COP 1,950 million | COP 69,615,000 | COP 23,093,521 | COP 1,857,291,479 |
+| COP 2,000 million | COP 71,400,000 | COP 23,682,771 | COP 1,904,917,229 |
+| COP 2,050 million | COP 73,185,000 | COP 24,272,021 | COP 1,952,542,979 |
+| COP 2,100 million | COP 74,970,000 | COP 24,861,271 | COP 2,000,168,729 |
+| COP 2,150 million | COP 76,755,000 | COP 25,450,521 | COP 2,047,794,479 |
+| COP 2,200 million | COP 78,540,000 | COP 26,039,771 | COP 2,095,420,229 |
+
+Notary and registry costsAgent commissionSee the full tableHome prices in BellavistaHousing reportPrice in minimum wagesDoes it qualify for the investor visa?More housing dataEn español
+
+## Frequently asked questions
+
+### What does it cost to sell in Bellavista, Bogotá?
+
+With a 3% commission plus VAT, half the notary and the withholding, COP 92,708,521: 4.8% of the price.
+
+### Who pays the agent?
+
+Usually the seller. What counts is the contract you sign.
+
+## Sources
+
+- Superintendencia de Notariado y Registro, resolutions RES-2026-000964-6 (notary fees) and RES-2026-001726-6 (registry fees).
+- Tax Statute, article 398: 1% withholding for individual sellers.
+- Tax Statute, articles 311-1 and 314: 15% capital gains tax and 5,000 UVT exemption for a primary home (2026 UVT: COP 52,374).
+- Neiva Chamber of Commerce, 2013 study of commercial customs: the sale commission runs from 1% to 3% and the seller pays it; 17 of 19 firms surveyed charged 3%.
+- Aptologia: median of apartments listed for sale, as of December 25, 2026. These are asking prices, not closing prices.
+A guide for budgeting; the notary, the registry office and your accountant set the final amounts.
+
+US dollar figures use the market rate of 2026-12-26.
+
+## How to cite this
+
+Aptologia (December 2026). Selling an apartment in Bellavista, Bogotá: how much do you keep? https://www.aptologia.com/en/colombia/selling-costs/bogota/bellavista
