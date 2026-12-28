@@ -1,0 +1,280 @@
+---
+title: "Edificio Flores del Recreo, El recreo Barranquilla: arriendos, precios y preguntas"
+description: "Edificio Flores del Recreo en El recreo, Barranquilla: dónde queda, precios de los últimos avisos y conjuntos vecinos con apartamentos disponibles al "
+---
+
+# Edificio Flores del Recreo, El recreo Barranquilla: arriendos, precios y preguntas
+
+*Edificio Flores del Recreo en El recreo, Barranquilla: dónde queda, precios de los últimos avisos y conjuntos vecinos con apartamentos disponibles al 6 de*
+
+Según Aptología, edificio Flores del Recreo en El recreo, Barranquilla: dónde queda, precios de los últimos avisos y conjuntos vecinos con apartamentos disponibles al 6 de ([Aptología](https://www.aptologia.com/conjunto/barranquilla/flores-del-recreo))
+
+← Conjuntos y edificios en Barranquilla
+
+## Edificio Flores del Recreo, El recreo, Barranquilla
+
+## Avisos en Edificio Flores del Recreo al 27 de diciembre
+
+Al 27 de diciembre no vemos avisos publicados que nombren Edificio Flores del Recreo. Aptologia revisa los portales cada día.
+
+Para amoblarlo: qué cabe en 80 m² · qué cama cabe en la alcoba · lista para estrenar
+
+Edificio Flores del Recreo queda en el barrio El recreo de Barranquilla. El 6 de noviembre no vemos avisos publicados que lo nombren; los últimos se vieron el 6 de noviembre de 2026, con un arriendo mediano de $1.800.000.
+
+$1.800.000arriendo mediano al mes81 m²área típica, 3 hab.Estrato 4el que declaran los avisos1inmuebles vistos desde el 17 de octubre de 2026
+
+De los avisos vistos hasta el 6 de noviembre de 2026, sin repetidos entre portales. En Aptologia los vemos desde el 17 de octubre de 2026.
+
+## Edificio Flores del Recreo frente al barrio El recreo
+
+|  | Edificio Flores del Recreo | El recreo | Diferencia |
+| --- | --- | --- | --- |
+| Arriendo mediano | $1.800.000 | $1.500.000 | +20 % |
+| Arriendo por m² | $22.000 | $23.000 | -3 % |
+
+Medianas de los avisos del conjunto y del barrio (precio pedido).
+
+## Transporte cerca de Edificio Flores del Recreo
+
+- Alfredo Correa de Andreis (Transmetro): a unos 600 m en línea recta
+- Esthercita Forero (Transmetro): a unos 1.000 m en línea recta
+- La Catedral (Transmetro): a unos 1.050 m en línea recta
+- La Arenosa (Transmetro): a unos 1.300 m en línea recta
+- Chiquinquirá (Transmetro): a unos 1.400 m en línea recta
+## Qué hay cerca de Edificio Flores del Recreo
+
+- Colegio: COLEGIO COLON, a unos 450 m en línea recta
+- Hospital o clínica: Clínica La Merced, a unos 200 m en línea recta
+- Parque: Parque Plaza de la Paz, a unos 1.100 m en línea recta
+- Supermercado: Olímpica Calle 61, a unos 100 m en línea recta
+- Universidad: Universidad Santo Tomas, a unos 700 m en línea recta
+- Centro comercial: C.C. Plaza Sevilla, a unos 950 m en línea recta
+## ¿Tienes un apartamento en Edificio Flores del Recreo?
+
+Aquí se piden unos $1.800.000 al mes de mediana. ¿Cuánto se arrienda o vale el tuyo? Calcúlalo con los avisos de Edificio Flores del Recreo y de su barrio, o publícalo gratis para que quien busca aquí lo vea.
+
+¿Cuánto se arrienda el tuyo? →Publica tu apartamento gratis →
+
+## Dónde queda Edificio Flores del Recreo
+
+Edificio Flores del Recreo queda en el barrio El recreo de Barranquilla, estrato 4. Para comparar con el resto del barrio: arriendos en El recreo y ventas en El recreo · mediana $290.000.000. Toda la ciudad: apartamentos en arriendo en Barranquilla · mediana $2.568.000.
+
+Ubicación aproximada, de la mediana de los avisos que lo nombran.
+
+### Ver ubicación aproximada en el mapa (El recreo, Barranquilla)
+
+Ubicación aproximada (unos 100 m), no la dirección exacta. Abrir en Google Maps
+
+## El recreo en datos oficiales
+
+Cifras públicas del DANE, el ICFES, el IDEAM, MinTIC y las alcaldías, asignadas a El recreo por cercanía al centro de sus avisos: son aproximadas y no siguen el límite oficial del barrio.
+
+### Quién vive en El recreo
+
+En el censo de 2018, las 24 manzanas más cercanas al centro de El recreo tenían 3.569 habitantes en 1.182 hogares y 1.301 viviendas. El 85% de las viviendas tenía internet y el 89%, gas natural. El 56% de los habitantes había hecho estudios técnicos, universitarios o de posgrado.
+
+Estrato 20,9%Estrato 320%Estrato 479%
+
+### Colegios cerca y su puntaje Saber 11
+
+- Institucion Educativa Distrital Alexander Von Humboldt (oficial): 359 puntos, a 1,5 km
+- Ateneo Tecnico Comercial (privado): 327,8 puntos, a 900 m
+- Colegio Nuestra Señora de Lourdes (privado): 314,5 puntos, a 1,4 km
+- Instituto la Salle (privado): 304,7 puntos, a 1,3 km
+- Institucion Educativa Distrital Maria Inmaculada (oficial): 299,5 puntos, a 1,1 km
+Puntaje global promedio de sus estudiantes en Saber 11 de 2022 (ICFES). Distancia en línea recta desde el centro del barrio. Barrios con mejores colegios en Barranquilla →
+
+### Calidad del aire
+
+La estación de calidad del aire más cercana (Movil Unireformada, de EPA BARRANQUILLA, a 1,7 km) midió en 2022 un promedio de 27,8 µg/m³ de PM2.5 (material particulado fino). La norma colombiana anual es 25 µg/m³ y la guía de la OMS, 5. Calidad del aire en Barranquilla →
+
+### Internet en el estrato 4
+
+En Barranquilla, los hogares de estrato 4 tienen 42.855 conexiones fijas a internet; el 66% es por fibra óptica y el 34% por cable (HFC), según MinTIC (segundo trimestre de 2026). Internet por estrato en Barranquilla →
+
+Fuentes de este bloque: DANE, Censo Nacional de Población y Vivienda 2018 por manzana (uso libre citando al DANE) · ICFES, resultados Saber 11 (datos.gov.co, CC BY-SA 4.0) · © colaboradores de OpenStreetMap (ODbL 1.0) · IDEAM, calidad del aire por estación (datos.gov.co, CC BY-SA 4.0) · Resolución 2254 de 2017, MinAmbiente (norma de calidad del aire) · MinTIC, accesos fijos a internet por municipio, estrato y tecnología (datos.gov.co, CC BY-SA 4.0)
+
+## El recreo: verde, ruido y riesgo
+
+### Parques y árboles
+
+A menos de 500 m del centro de El recreo hay 1.579 m² de parques en 3 parques: 0,2 m² por habitante para las 9.122 personas que viven en ese radio (la meta nacional de espacio público es 15 m²). Los más grandes: Parque Cartagena (1.473 m², a 300 m), Parque Haití (379 m², a 500 m).
+
+Barrios más verdes de Barranquilla →
+
+Cifras públicas asignadas a El recreo por cercanía al centro de sus avisos: son aproximadas y no siguen el límite oficial del barrio.
+
+Fuentes de este bloque: © colaboradores de OpenStreetMap, parques y jardines (ODbL 1.0, extracto de Geofabrik) · DANE, Censo Nacional de Población y Vivienda 2018 por manzana
+
+## Conjuntos y edificios vecinos
+
+- Edificio Alameda Plaza · a 300 m
+- Edificio Tajamar · a 300 m · 4 avisos
+- Edificio Balcones del Recreo · a 300 m · 2 avisos
+- Edificio Julia Michela, El Recreo · a 400 m
+- Conjunto Residencial Mirador, Ciudad Mallorquin · a 400 m · 3 avisos · arriendo $1.489.000
+- Edificio Mont Marie, El Recreo · a 400 m
+- Edificio Puerta de Alcala, Boston · a 400 m
+- Edificio New Boston Towers, Boston · a 500 m
+Apartamentos disponibles al 6 de noviembre en El recreo · Apartamentos hasta $2.500.000 en El recreo (67 al 6 de noviembre) · Apartamentos hasta $2.000.000 en El recreo (63 al 6 de noviembre) · Apartamentos hasta $1.800.000 en El recreo (56 al 6 de noviembre)
+
+Demanda · últimos 90 días
+
+Sé de los primeros en decir qué buscas en El recreo
+
+En Barranquilla ya lo hicieron 12 personas: 12 apartamentos · arriendo hasta $1,2 millones al mes (mediana).
+
+Son personas que publicaron en Aptologia qué vivienda buscan. Los dueños y las inmobiliarias las ven y les escriben.
+
+Publica lo que buscasVer quién busca en Barranquilla →
+
+## Conjuntos y edificios en El recreo, Barranquilla
+
+Edificio Balcones del Recreo · Edificio Tajamar · Urbanización El Cisne · Edificio Alameda Plaza · Conjunto Residencial Andarrios Alameda del Rio · Edificio Julia Michela · Edificio Mont Marie · Edificio Palmera Plaza · Torres de San Alejo · Torres de Don Alejo
+
+Todos los conjuntos y edificios de Barranquilla →
+
+## Cerca de El recreo
+
+- Apartamento en boston
+- Vivir en Nueva Granada
+- Arriendos en Chiquinquirá
+- Arriendo directo con el dueño en delicias, barranquilla
+- Arriendos en El Prado
+- Apartamentos en arriendo barranquilla
+## Lo más buscado en Barranquilla
+
+- Barrio el recreo
+- Barrio el golf barranquilla
+- Grupo arena
+- Barrio limoncito
+- Edificio biel
+- Edificio actually barranquilla
+- Edificio catleya
+- Arriendos barranquilla
+- Coninsa barranquilla
+- Conjunto kairos
+- Casarriendos
+- Azulejo alameda
+- Hold house
+- Edificio vivace barranquilla dirección
+- Ariza y correa
+- Alquiler apartamentos amoblados barranquilla
+- Bienco
+- Agencia Linesco
+- Conjunto Gaviota
+- Riomar
+## Más búsquedas en Barranquilla
+
+- Inmobiliarias en El Prado
+- Inmobiliarias en Altamira
+- Arriendo directo en 2 Habitaciones Hasta 2500000
+- Arriendo directo en Villa Campestre
+- Arriendo directo en Altos de Riomar, con parqueadero
+- Venta en Alto de Riomar
+- Venta en Corregimiento Juan Mina
+- Precios de arriendo en Conjunto Residencial Villa Campestre
+- Precios de arriendo en Sin Datos
+- Arriendo en Ciudad Jardín: conjunto cerrado
+- Arriendo en Alto Prado: conjunto cerrado
+- Apartaestudios en venta en Altos del Prado, hasta 300000000
+Lo más buscado en Barranquilla →
+
+Avísame cuando salga algo en Edificio Flores del Recreo
+
+Te mandamos los avisos nuevos de esta búsqueda cada mañana. Gratis, sin cuenta.
+
+Listo. Cada mañana te escribimos si salen avisos nuevos con esta búsqueda. Te puedes dar de baja con un clic.
+
+Revisa el correo e inténtalo otra vez.
+
+## ¿Buscas en Edificio Flores del Recreo o cerca?
+
+Revisamos los avisos de todas las inmobiliarias y dueños directos y te mandamos los que encajan con lo que buscas.
+
+Buscar mi apartamento
+
+## Vivir en un conjunto
+
+Las reglas las pone la Ley 675 de 2001 y, dentro de ella, el reglamento de propiedad horizontal de el edificio Flores del Recreo.
+
+Ley 675 de 2001 en resumen →¿Quién paga la administración? →Calculadora de la cuota de administración →Mascotas en el conjunto →
+
+## Comentarios de vecinos sobre Edificio Flores del Recreo
+
+Todavía no hay comentarios publicados.
+
+## Preguntas frecuentes
+
+### ¿Dónde queda Edificio Flores del Recreo?
+
+Edificio Flores del Recreo queda en el barrio El recreo de Barranquilla, en estrato 4. La ubicación sale de los avisos que lo nombran: es aproximada, no la portería.
+
+### ¿Cuánto cuesta el arriendo en Edificio Flores del Recreo?
+
+El canon mediano de los 1 avisos de arriendo es $1.800.000 al mes, para 81 m² típicos. Revisa si la administración va incluida: cada aviso lo dice distinto.
+
+### ¿Qué estrato es Edificio Flores del Recreo?
+
+Los avisos lo declaran casi siempre en estrato 4.
+
+### ¿Hay apartamentos disponibles en Edificio Flores del Recreo?
+
+Al 27 de diciembre no vemos avisos publicados que lo nombren. Los conjuntos vecinos, más abajo en la página, pueden tener opciones.
+
+### ¿Qué estación de transporte queda cerca de Edificio Flores del Recreo?
+
+La más cercana es Alfredo Correa de Andreis, a unos 600 m en línea recta; también Esthercita Forero (1.000 m) y La Catedral (1.050 m).
+
+### ¿Qué hay cerca de Edificio Flores del Recreo?
+
+colegio COLEGIO COLON a unos 450 m; hospital o clínica Clínica La Merced a unos 200 m; parque Parque Plaza de la Paz a unos 1.100 m; supermercado Olímpica Calle 61 a unos 100 m (en línea recta).
+
+Aptologia no administra ni representa a el edificio Flores del Recreo: contamos los avisos públicos de portales e inmobiliarias que lo nombran. Para trámites del conjunto, la administración y la portería.
+
+¿Cómo es vivir en El recreo? →Apartamentos en arriendo en El recreo →Todos los conjuntos en Barranquilla →Buscar otro conjunto por nombre →Arriendos en Barranquilla →
+
+Fuente de los precios: avisos publicados que Aptologia revisa a diario.
+
+Fuentes oficiales: Ley 675 de 2001 (propiedad horizontal) · DANE, estratificación socioeconómica · DANE, Índice de Precios al Consumidor (IPC)
+
+Datos: DANE; planes de ordenamiento municipales.
+
+Todos los barrios de Barranquilla, con sus conjuntos e inmuebles
+
+## También buscan en Barranquilla
+
+- Parques de Bolívar 2, Barranquilla: proyecto de vivienda de Constructora Bolívar
+- Pelicano, Barranquilla: proyecto de vivienda de Prodesa
+- Picaflor Alameda del Rio, Barranquilla: proyecto de vivienda de Amarilo
+- Primavera, Barranquilla: proyecto de vivienda de Arquitectura y Concreto
+- Ravello, Barranquilla: proyecto de vivienda de Arquitectura y Concreto
+## Arriendos en Barranquilla
+
+- Apartamentos en arriendo en Barranquilla
+- Arriendos en Barranquilla
+- Apartaestudios en arriendo en Barranquilla
+- Casas en arriendo en Barranquilla
+- Arriendo directo con el dueño en Barranquilla, sin inmobiliaria
+- Casas en arriendo en Barranquilla directamente con el dueño
+- Apartaestudios en Barranquilla directo con el dueño
+## Por zona de Barranquilla
+
+- Apartamentos en arriendo en Metropolitana, Barranquilla
+- Casas en arriendo en Metropolitana, Barranquilla
+- Apartamentos en arriendo en Norte Centro Historico, Barranquilla
+- Casas en arriendo en Norte Centro Historico, Barranquilla
+- Apartaestudios en arriendo en Norte Centro Historico, Barranquilla
+- Apartamentos en arriendo en Riomar, Barranquilla
+## Arriendos económicos en Barranquilla, al 27 de diciembre
+
+- Apartamento de 3 habitaciones en arriendo en Norte-Centro Histórico: $1.520.000
+- Apartamento de 3 habitaciones en arriendo en Suroccidente: $1.420.000
+- Apartamento de 2 habitaciones en arriendo en Suroccidente: $1.350.000
+- Apartamento de 2 habitaciones en arriendo en Norte-Centro Histórico: $1.530.000
+- Apartamento de 1 habitación en arriendo en Norte-Centro Histórico: $1.500.000
+- Apartamento de 3 habitaciones en arriendo en Suroccidente: $1.700.000
+- Apartamento de 3 habitaciones en arriendo en Norte-Centro Histórico: $1.700.000
+- Apartamento de 2 habitaciones en arriendo en Alameda: $1.340.000
+- Apartamento de 1 habitación en arriendo en Betania: $1.400.000
+- Apartamento de 3 habitaciones en arriendo en San Isidro: $1.420.000
