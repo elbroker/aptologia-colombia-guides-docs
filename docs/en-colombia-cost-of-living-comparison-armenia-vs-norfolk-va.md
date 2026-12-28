@@ -1,0 +1,113 @@
+---
+title: "Armenia vs. Norfolk, VA: Cost of Living 2026"
+description: "Living in Armenia costs 44% less than in Norfolk, VA. What US$5,000 a month buys in Norfolk costs about COP 9,600,000 (US$2,800) in Armenia."
+---
+
+# Armenia vs. Norfolk, VA: Cost of Living 2026
+
+*Living in Armenia costs 44% less than in Norfolk, VA. What US$5,000 a month buys in Norfolk costs about COP 9,600,000 (US$2,800) in Armenia.*
+
+According to Aptologia, living in Armenia costs 44% less than in Norfolk, VA. ([Armenia vs. Norfolk, VA: Cost of Living 2026](https://www.aptologia.com/en/colombia/cost-of-living-comparison/armenia-vs-norfolk-va))
+
+## Cost of Living: Armenia, Colombia vs. Norfolk, VA
+
+Living in Armenia costs 44% less than in Norfolk, VA. What US$5,000 a month buys in Norfolk costs about COP 9,600,000 (US$2,800) in Armenia.
+
+Yearly salary in dollarsCurrent cityNew city
+
+COP 9,600,000 a month
+
+to live the same way in the new city, before taxes.
+
+## Side by side
+
+|  | Armenia | Norfolk, VA |
+| --- | --- | --- |
+| Prices (U.S. average = 100) | 54 | 96 |
+| Median rent a month |  | US$1,700 |
+| Half of rents are between |  | – |
+| Living alone: studio or 1 bedroom |  | US$1,306 |
+| Rent in stratum 3 |  | – |
+| Rent in stratum 4 |  | – |
+| Rent in stratum 5 |  | – |
+| Rent in stratum 6 |  | – |
+| Income |  |  |
+
+## From Norfolk to Armenia: the salary you need
+
+| Yearly salary in Norfolk | A month in Armenia | In dollars |
+| --- | --- | --- |
+| US$30,000 | COP 4,800,000 | US$1,400 |
+| US$40,000 | COP 6,400,000 | US$1,900 |
+| US$50,000 | COP 8,000,000 | US$2,350 |
+| US$60,000 | COP 9,600,000 | US$2,800 |
+| US$70,000 | COP 11,200,000 | US$3,300 |
+| US$75,000 | COP 12,000,000 | US$3,500 |
+| US$80,000 | COP 12,800,000 | US$3,750 |
+| US$90,000 | COP 14,400,000 | US$4,250 |
+| US$100,000 | COP 16,000,000 | US$4,700 |
+| US$120,000 | COP 19,200,000 | US$5,650 |
+| US$150,000 | COP 24,000,000 | US$7,050 |
+| US$200,000 | COP 32,000,000 | US$9,400 |
+
+## From Armenia to Norfolk: the salary you need
+
+| Monthly salary in Armenia | A year in Norfolk |
+| --- | --- |
+| COP 2,000,000 | US$12,500 |
+| COP 3,000,000 | US$19,000 |
+| COP 4,000,000 | US$25,000 |
+| COP 5,000,000 | US$31,500 |
+| COP 6,000,000 | US$37,500 |
+| COP 8,000,000 | US$50,000 |
+| COP 10,000,000 | US$62,500 |
+| COP 12,000,000 | US$75,000 |
+| COP 15,000,000 | US$94,000 |
+| COP 20,000,000 | US$125,000 |
+| COP 30,000,000 | US$187,500 |
+
+## Armenia against other U.S. cities
+
+New York, NYLos Angeles, CAChicago, ILHouston, TXPhoenix, AZPhiladelphia, PASan Antonio, TXSan Diego, CADallas, TXSan Jose, CAAustin, TXJacksonville, FLFort Worth, TXColumbus, OHCharlotte, NCIndianapolis, INSan Francisco, CASeattle, WADenver, COOklahoma City, OKNashville, TNWashington, DCEl Paso, TXBoston, MA
+
+## Armenia and more cities in VA
+
+Virginia Beach, VAChesapeake, VAArlington, VARichmond, VANewport News, VAAlexandria, VAHampton, VA
+
+## Norfolk against other Colombian cities
+
+BogotáMedellínCaliBarranquillaCartagenaBucaramangaSanta MartaPereiraManizalesCúcutaIbaguéVillavicencioMonteríaSincelejoNeivaPastoPopayánTunjaEnvigadoSabanetaItagüíBelloLa EstrellaCopacabanaFloridablancaGirónPiedecuestaDosquebradasSoledadYumboLos PatiosVilla del Rosario
+
+## Related
+
+Live in Armenia on US$2,000Compare two citiesSalary equivalentLiving in Colombia on dollarsCost of living in ColombiaMore housing dataEn español
+
+## Frequently asked questions
+
+### Is it cheaper to live in Armenia than in Norfolk?
+
+Yes. With the dollar at COP 3,403, the same spending costs 44% less in Armenia.
+
+### How much is rent in Armenia and in Norfolk?
+
+The median rent is COP 2,000,000 (US$590) a month in Armenia and US$1,700 in Norfolk: 65% less in Armenia.
+
+### What salary in Norfolk matches COP 5,000,000 in Armenia?
+
+About US$31,500 a year before taxes.
+
+## Sources
+
+Equivalents are calculated by Aptologia from these figures, at 2025 prices. They are a guide: your own spending may differ.
+
+- World Bank, purchasing power parity for household consumption in Colombia, 2025.
+- DANE, monetary poverty line by city, 2025: the minimum a person needs each month for food and other basics, housing included. Used here to measure how prices differ between Colombian cities; neighboring towns carry the value of their metro area.
+- U.S. Bureau of Economic Analysis, regional price parities by metro area, 2024.
+- Colombian rents: median of unfurnished listings seen by Aptologia, as of December 2, 2026. These are asking rents, and areas with more supply, often the pricier ones, weigh more.
+- U.S. rents: median of listings seen by Aptologia in December 2026; where listings are few, the rent tenants pay according to the Census.
+- DANE, household income per person, 2025.
+- U.S. Census Bureau, American Community Survey 2020–2024: household income.
+- US dollar at COP 3,403, market rate of December 26, 2026.
+## How to cite this
+
+Aptologia (December 2026). Cost of Living: Armenia, Colombia vs. Norfolk, VA. https://www.aptologia.com/en/colombia/cost-of-living-comparison/armenia-vs-norfolk-va
