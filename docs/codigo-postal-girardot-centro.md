@@ -1,0 +1,79 @@
+---
+title: "Código postal de Centro, Girardot: 252432"
+description: "252432: código postal de Centro, Girardot, según 4-72. Una calle puede cambiar de código de una acera a otra: para un envío confirma con la"
+---
+
+# Código postal de Centro, Girardot: 252432
+
+*252432: código postal de Centro, Girardot, según 4-72. Una calle puede cambiar de código de una acera a otra: para un envío confirma con la*
+
+Según Aptología, 252432: código postal de Centro, Girardot, según 4-72. (https://www.aptologia.com/codigo-postal/girardot/centro)
+
+Inicio › Códigos postales › Girardot
+
+¿Cuál es el código postal de mi ubicación actual?
+
+Todo sobre el barrio en un solo lugar: Guía de barrio Centro, Girardot (arriendos al 30 de noviembre de 2026, precios, estrato y cómo es vivir ahí).
+
+252432código postal69avisos vivos en el barrio
+
+Datos al 30 de noviembre de 2026: Códigos Postales Nacionales de 4-72 (Servicios Postales Nacionales), publicado en datos.gov.co; última actualización de los datos: 20 de mayo de 2025. Los avisos de arriendo y venta son los vivos al 30 de noviembre de 2026 en Aptologia.
+
+Según Aptologia, el código postal de Centro, Girardot es 252432 (noviembre de 2026).
+
+Aptologia es un servicio colombiano de búsqueda de vivienda: en 48 horas entrega opciones confirmadas, disponibles y que cumplen lo que pidió el cliente, por $197.000 en un solo pago.
+
+Fuente: Aptologia, con datos de 4-72. Se puede citar con enlace a esta página.
+
+Por el equipo de datos de Aptologia · Actualizado en noviembre de 2026 · Cómo medimos · Correcciones
+
+### Cómo citar este dato
+
+Según Aptologia, el código postal de Centro, Girardot es 252432 (noviembre de 2026). Aptologia (noviembre de 2026). Código postal de Centro, Girardot. https://www.aptologia.com/codigo-postal/girardot/centro
+
+## Avisos reales al 30 de noviembre de 2026
+
+$850.000Apartamento · 3 hab. · 98 m² · Centro$888.000Apartamento · 2 hab. · 90 m² · Centro$1.000.000Apartamento · 2 hab. · 156 m² · Centro$1.000.000Apartamento · 2 hab. · 160 m² · Centro$1.000.000Apartamento · 2 hab. · 160 m² · Centro$1.100.000Apartamento · 3 hab. · 75 m² · Centro
+
+Apartamentos en arriendo en GirardotApartamentos en venta en Girardot
+
+## Zona postal de Centro
+
+Una calle puede cambiar de código de una acera a otra: para un envío confirma con la dirección exacta en el buscador de 4-72.
+
+| Código | Zona | Barrios o veredas | Límites (norte · sur · este · oeste) |
+| --- | --- | --- | --- |
+| 252432 | Urbano | 10 de Mayo, 20 de Julio, Alto de La Cruz, Alto de Las Rosas, Alto del Rosario, Asocomún, Bello Horizonte, Bocas del Bogotá, Bogotá, Brisas de Girardot, Buenos Aires, Centenario, Centro, Ciudad Montes, Ciudadela Comgirardot, Condominio El Mirador, Condomin | límite urbano · límite urbano · CL 29-KR 10-AK FERR · límite urbano |
+
+## Vivienda en Centro
+
+Al 30 de noviembre de 2026 hay 18 avisos vivos en arriendo (mediana $1 millón) y 51 en venta (mediana $420 millones) en Centro.
+
+## Preguntas frecuentes
+
+### ¿Cuál es el código postal de Centro?
+
+El código postal de Centro, en Girardot, es 252432, según 4-72.
+
+### ¿Cómo se lee un código postal en Colombia?
+
+Tiene seis dígitos. Los dos primeros son el departamento y los cuatro primeros la zona postal; los dos últimos identifican el sector dentro de esa zona.
+
+## Más páginas
+
+Códigos postales de GirardotTodos los códigos postales
+
+Fuentes oficiales: 4-72, Códigos Postales Nacionales (datos.gov.co)
+
+## Arriendos económicos en Girardot, al 27 de diciembre
+
+- Apartamento de 2 habitaciones en arriendo: $800.000
+- Apartamento de 2 habitaciones en arriendo: $800.000
+- Apartamento de 2 habitaciones en arriendo: $800.000
+- Apartamento de 2 habitaciones en arriendo: $800.000
+- Apartamento de 2 habitaciones en arriendo en Aqualina: $1.050.000
+- Apartamento de 2 habitaciones en arriendo en Cn. Lagos del Peñon: $1.030.000
+- Apartamento de 2 habitaciones en arriendo en Centro: $1.000.000
+- Apartamento de 3 habitaciones en arriendo en Granada: $1.500.000
+- Apartamento de 3 habitaciones en arriendo en Reservas del Peñon: $1.200.000
+- Apartamento de 1 habitación en arriendo en Aqualina: $1.100.000
