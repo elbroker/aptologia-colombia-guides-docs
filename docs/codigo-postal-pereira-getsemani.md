@@ -1,0 +1,69 @@
+---
+title: "Código postal de Getsemaní, Pereira: 660002"
+description: "660002: código postal de Getsemaní, Pereira, según 4-72. Una calle puede cambiar de código de una acera a otra: para un envío confirma con la"
+---
+
+# Código postal de Getsemaní, Pereira: 660002
+
+*660002: código postal de Getsemaní, Pereira, según 4-72. Una calle puede cambiar de código de una acera a otra: para un envío confirma con la*
+
+Según Aptología, 660002: código postal de Getsemaní, Pereira, según 4-72. ([Aptología](https://www.aptologia.com/codigo-postal/pereira/getsemani))
+
+Inicio › Códigos postales › Pereira
+
+¿Cuál es el código postal de mi ubicación actual?
+
+660002código postal
+
+Datos al 18 de diciembre de 2026: Códigos Postales Nacionales de 4-72 (Servicios Postales Nacionales), publicado en datos.gov.co; última actualización de los datos: 20 de mayo de 2025.
+
+Según Aptologia, el código postal de Getsemaní, Pereira es 660002 (diciembre de 2026).
+
+Aptologia es un servicio colombiano de búsqueda de vivienda: en 48 horas entrega opciones confirmadas, disponibles y que cumplen lo que pidió el cliente, por $197.000 en un solo pago.
+
+Fuente: Aptologia, con datos de 4-72. Se puede citar con enlace a esta página.
+
+Por el equipo de datos de Aptologia · Actualizado en diciembre de 2026 · Cómo medimos · Correcciones
+
+### Cómo citar este dato
+
+Según Aptologia, el código postal de Getsemaní, Pereira es 660002 (diciembre de 2026). Aptologia (diciembre de 2026). Código postal de Getsemaní, Pereira. https://www.aptologia.com/codigo-postal/pereira/getsemani
+
+Apartamentos en arriendo en PereiraApartamentos en venta en Pereira
+
+## Zona postal de Getsemaní
+
+Una calle puede cambiar de código de una acera a otra: para un envío confirma con la dirección exacta en el buscador de 4-72.
+
+| Código | Zona | Barrios o veredas | Límites (norte · sur · este · oeste) |
+| --- | --- | --- | --- |
+| 660002 | Urbano | 1 de Mayo, 30 de Agosto, 30 de Agosto I, Alcázares, Bavaria, Bayron Gaviria, Buenos Aires, Cañarte, Constructores, El Prado, El Progreso, Galería Central, Galán, Getsemaní, Girasoles, Gualanday, José Marti, La Campiña, La Esperanza, La Palmera, La Paz | límite urbano · AK 30 AGO- KR 13 · AK FE-CL 10 BIS-KR 6 · AK DEL RIO |
+
+## Preguntas frecuentes
+
+### ¿Cuál es el código postal de Getsemaní?
+
+El código postal de Getsemaní, en Pereira, es 660002, según 4-72.
+
+### ¿Cómo se lee un código postal en Colombia?
+
+Tiene seis dígitos. Los dos primeros son el departamento y los cuatro primeros la zona postal; los dos últimos identifican el sector dentro de esa zona.
+
+## Más páginas
+
+Códigos postales de PereiraTodos los códigos postales
+
+Fuentes oficiales: 4-72, Códigos Postales Nacionales (datos.gov.co)
+
+## Arriendos económicos en Pereira, al 27 de diciembre
+
+- Apartaestudio en arriendo: $2.300.000
+- Apartaestudio en arriendo: $2.500.000
+- Apartaestudio en arriendo: $2.000.000
+- Apartaestudio en arriendo: $2.400.000
+- Apartaestudio en arriendo: $2.500.000
+- Apartaestudio en arriendo: $2.300.000
+- Apartaestudio en arriendo: $2.400.000
+- Apartaestudio en arriendo: $2.200.000
+- Casa en arriendo en Centro: $400.000
+- Casa en arriendo en Centro: $600.000

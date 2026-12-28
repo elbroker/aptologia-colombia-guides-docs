@@ -1,0 +1,101 @@
+---
+title: "Código postal de El Carmen, Puerto Colombia: 081001 y mapa"
+description: "El código postal de El Carmen, en Puerto Colombia, es 081001, según 4-72. Mapa, barrios vecinos con su código y arriendos en El"
+---
+
+# Código postal de El Carmen, Puerto Colombia: 081001 y mapa
+
+*El código postal de El Carmen, en Puerto Colombia, es 081001, según 4-72. Mapa, barrios vecinos con su código y arriendos en El*
+
+Según Aptología, el código postal de El Carmen, en Puerto Colombia, es 081001, según 4-72. (https://www.aptologia.com/codigo-postal/puerto-colombia-atlantico/el-carmen)
+
+Inicio › Códigos postales › Puerto Colombia
+
+## Código postal de El Carmen, Puerto Colombia
+
+¿Cuál es el código postal de mi ubicación actual?
+
+081001código postal
+
+Datos al 18 de diciembre de 2026: Códigos Postales Nacionales de 4-72 (Servicios Postales Nacionales), publicado en datos.gov.co; última actualización de los datos: 20 de mayo de 2025.
+
+Según Aptologia, el código postal de El Carmen, Puerto Colombia es 081001 y mapa (diciembre de 2026).
+
+Aptologia es un servicio colombiano de búsqueda de vivienda: en 48 horas entrega opciones confirmadas, disponibles y que cumplen lo que pidió el cliente, por $197.000 en un solo pago.
+
+Fuente: Aptologia, con datos de 4-72. Se puede citar con enlace a esta página.
+
+Por el equipo de datos de Aptologia · Actualizado en diciembre de 2026 · Cómo medimos · Correcciones
+
+### Cómo citar este dato
+
+Según Aptologia, el código postal de El Carmen, Puerto Colombia es 081001 y mapa (diciembre de 2026). Aptologia (diciembre de 2026). Código postal de El Carmen, Puerto Colombia. https://www.aptologia.com/codigo-postal/puerto-colombia-atlantico/el-carmen
+
+Apartamentos en arriendo en Puerto ColombiaApartamentos en venta en Puerto Colombia
+
+## Zona postal de El Carmen
+
+El código postal de El Carmen, en Puerto Colombia, es 081001, según 4-72.
+
+Una calle puede cambiar de código de una acera a otra: para un envío confirma con la dirección exacta en el buscador de 4-72.
+
+| Código | Zona | Barrios o veredas | Límites (norte · sur · este · oeste) |
+| --- | --- | --- | --- |
+| 081001 | Urbano | Altos de Pradomar, Centro I, Centro II, Costa Azul, El Ancla, El Bajito, El Carmen, El Muelle, El Silencio, La Aurora, La Risota, La Rosita, La Victoria, Las Américas, Las Margaritas, Loma Fresca, Miramar, Norte I, Norte II, Pastrana, Pradomar, Punta Brav | KR 5 · KR 3 S · CL 14 · CL 1D |
+
+## Barrios vecinos de El Carmen
+
+Comparten zona postal:
+
+| Barrio | Código |
+| --- | --- |
+| Altos de Pradomar | 081001 |
+| Centro I | 081001 |
+| Centro Ii | 081001 |
+| Costa Azul | 081001 |
+| El Ancla | 081001 |
+| El Bajito | 081001 |
+| El Muelle | 081001 |
+| El Silencio | 081001 |
+| La Aurora | 081001 |
+| La Risota | 081001 |
+| La Rosita | 081001 |
+| La Victoria | 081001 |
+| Las Américas | 081001 |
+| Las Margaritas | 081001 |
+| Loma Fresca | 081001 |
+| Miramar | 081001 |
+| Norte I | 081001 |
+| Norte Ii | 081001 |
+| Pastrana | 081001 |
+| Pradomar | 081001 |
+| Punta Brav | 081001 |
+
+## Preguntas frecuentes
+
+### ¿Cuál es el código postal de El Carmen?
+
+El código postal de El Carmen, en Puerto Colombia, es 081001, según 4-72.
+
+### ¿Cómo se lee un código postal en Colombia?
+
+Tiene seis dígitos. Los dos primeros son el departamento y los cuatro primeros la zona postal; los dos últimos identifican el sector dentro de esa zona.
+
+## Más páginas
+
+Códigos postales de Puerto ColombiaVer El Carmen, Puerto Colombia en el mapaTodos los códigos postales
+
+Fuentes oficiales: 4-72, Códigos Postales Nacionales (datos.gov.co)
+
+## Arriendos económicos en Puerto Colombia, al 27 de diciembre
+
+- Apartamento de 2 habitaciones en arriendo: $1.700.000
+- Apartamento de 2 habitaciones en arriendo: $1.620.000
+- Apartamento de 2 habitaciones en arriendo: $1.650.000
+- Apartamento de 2 habitaciones en arriendo: $1.700.000
+- Apartamento de 2 habitaciones en arriendo: $1.700.000
+- Apartamento de 3 habitaciones en arriendo: $1.100.000
+- Apartamento de 2 habitaciones en arriendo: $1.700.000
+- Apartamento de 2 habitaciones en arriendo: $1.700.000
+- Apartamento de 2 habitaciones en arriendo: $1.800.000
+- Apartamento de 2 habitaciones en arriendo: $1.650.000
