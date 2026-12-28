@@ -1,0 +1,105 @@
+---
+title: "COP 2,000,000 in Bucaramanga: Equivalent Salary in San Diego"
+description: "To live in San Diego, CA the way COP 2,000,000 a month lets you live in Bucaramanga, you need about US$13,000 a year, before taxes."
+---
+
+# COP 2,000,000 in Bucaramanga: Equivalent Salary in San Diego
+
+*To live in San Diego, CA the way COP 2,000,000 a month lets you live in Bucaramanga, you need about US$13,000 a year, before taxes.*
+
+According to Aptologia, to live in San Diego, CA the way COP 2,000,000 a month lets you live in Bucaramanga, you need about US$13,000 a year, before taxes. (https://www.aptologia.com/en/colombia/salary-equivalent/2000000-pesos-in-bucaramanga/san-diego-ca)
+
+## COP 2,000,000 a month in Bucaramanga: what is it worth in San Diego, CA?
+
+To live in San Diego, CA the way COP 2,000,000 a month lets you live in Bucaramanga, you need about US$13,000 a year, before taxes.
+
+Monthly salary in pesosCurrent cityNew city
+
+US$13,000 a year
+
+to live the same way in the new city, before taxes.
+
+## What that salary means in San Diego, CA
+
+| Compared with | Amount | The salary is |
+| --- | --- | --- |
+| Median rent | US$2,798 | rent takes 259% |
+| Median household income | US$108,077 | 12% of that income |
+
+## The same Bucaramanga salary in other cities
+
+| City | Equals, a year | Median rent |
+| --- | --- | --- |
+| New York, NY | US$13,000 | US$4,900 |
+| Los Angeles, CA | US$13,000 | US$2,487 |
+| Chicago, IL | US$12,000 | US$2,150 |
+| Houston, TX | US$11,500 | US$1,600 |
+| Phoenix, AZ | US$12,000 | US$1,499 |
+| Philadelphia, PA | US$11,500 | US$1,600 |
+| San Antonio, TX | US$11,000 | US$1,380 |
+| Dallas, TX | US$12,000 | US$1,731 |
+| San Jose, CA | US$13,000 | US$3,064 |
+| Austin, TX | US$11,000 | US$1,595 |
+| Jacksonville, FL | US$11,000 | US$1,500 |
+| Fort Worth, TX | US$12,000 | US$1,847 |
+| Columbus, OH | US$11,000 | US$1,299 |
+| Charlotte, NC | US$11,000 | US$1,775 |
+| Indianapolis, IN | US$11,000 | US$1,300 |
+| San Francisco, CA | US$13,500 | US$4,539 |
+| Seattle, WA | US$13,000 | US$1,895 |
+| Denver, CO | US$12,000 | US$1,717 |
+| Oklahoma City, OK | US$10,500 | US$1,132 |
+| Nashville, TN | US$11,000 | US$1,810 |
+| Washington, DC | US$12,500 | US$2,350 |
+| El Paso, TX | US$10,500 | US$1,250 |
+| Boston, MA | US$12,500 | US$3,475 |
+| Las Vegas, NV | US$11,500 | US$1,586 |
+| Portland, OR | US$12,500 | US$1,502 |
+| Detroit, MI | US$11,500 | US$1,250 |
+| Louisville, KY | US$11,000 | US$1,170 |
+| Memphis, TN | US$10,500 | US$1,175 |
+| Baltimore, MD | US$12,000 | US$1,659 |
+
+## Other salaries from Bucaramanga to San Diego
+
+| In Bucaramanga, a month | In San Diego, a year |
+| --- | --- |
+| COP 2,000,000 | US$13,000 |
+| COP 3,000,000 | US$19,500 |
+| COP 4,000,000 | US$26,000 |
+| COP 5,000,000 | US$32,500 |
+| COP 6,000,000 | US$39,000 |
+| COP 8,000,000 | US$52,000 |
+| COP 10,000,000 | US$65,000 |
+| COP 12,000,000 | US$78,000 |
+| COP 15,000,000 | US$97,500 |
+| COP 20,000,000 | US$130,000 |
+| COP 30,000,000 | US$194,500 |
+
+## Related
+
+Compare Bucaramanga and San DiegoThe other way: San Diego to BucaramangaCompare two citiesSalary equivalentLiving in Colombia on dollarsCost of living in ColombiaMore housing dataEn español
+
+## Frequently asked questions
+
+### How is it calculated?
+
+The salary is divided by the price level of Bucaramanga and multiplied by that of San Diego. It is not a currency exchange: it is what it costs to buy the same things. Taxes and social contributions are not included.
+
+### Is it enough to rent in San Diego?
+
+It does not cover the median rent.
+
+## Sources
+
+Equivalents are calculated by Aptologia from these figures, at 2025 prices. They are a guide: your own spending may differ.
+
+- World Bank, purchasing power parity for household consumption in Colombia, 2025.
+- DANE, monetary poverty line by city, 2025: the minimum a person needs each month for food and other basics, housing included. Used here to measure how prices differ between Colombian cities; neighboring towns carry the value of their metro area.
+- U.S. Bureau of Economic Analysis, regional price parities by metro area, 2024.
+- U.S. rents: median of listings seen by Aptologia in December 2026; where listings are few, the rent tenants pay according to the Census.
+- U.S. Census Bureau, American Community Survey 2020–2024: household income.
+- US dollar at COP 3,403, market rate of December 26, 2026.
+## How to cite this
+
+Aptologia (December 2026). COP 2,000,000 a month in Bucaramanga: what is it worth in San Diego, CA? https://www.aptologia.com/en/colombia/salary-equivalent/2000000-pesos-in-bucaramanga/san-diego-ca
