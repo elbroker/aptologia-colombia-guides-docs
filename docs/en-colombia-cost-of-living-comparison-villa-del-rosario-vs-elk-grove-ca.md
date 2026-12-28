@@ -1,0 +1,109 @@
+---
+title: "Villa del Rosario vs. Elk Grove, CA: Cost of Living 2026"
+description: "Living in Villa del Rosario costs 58% less than in Elk Grove, CA. What US$5,000 a month buys in Elk Grove costs about COP 7,100,000 (US$2,100) in Vill"
+---
+
+# Villa del Rosario vs. Elk Grove, CA: Cost of Living 2026
+
+*Living in Villa del Rosario costs 58% less than in Elk Grove, CA. What US$5,000 a month buys in Elk Grove costs about COP 7,100,000 (US$2,100) in Villa del Rosario.*
+
+According to Aptologia, living in Villa del Rosario costs 58% less than in Elk Grove, CA. ([Aptologia](https://www.aptologia.com/en/colombia/cost-of-living-comparison/villa-del-rosario-vs-elk-grove-ca))
+
+## Cost of Living: Villa del Rosario, Colombia vs. Elk Grove, CA
+
+Living in Villa del Rosario costs 58% less than in Elk Grove, CA. What US$5,000 a month buys in Elk Grove costs about COP 7,100,000 (US$2,100) in Villa del Rosario.
+
+Yearly salary in dollarsCurrent cityNew city
+
+COP 7,100,000 a month
+
+to live the same way in the new city, before taxes.
+
+## Side by side
+
+|  | Villa del Rosario | Elk Grove, CA |
+| --- | --- | --- |
+| Prices (U.S. average = 100) | 46 | 109 |
+| Median rent a month |  | US$2,500 |
+| Half of rents are between |  | – |
+| Rent in stratum 3 |  | – |
+| Income |  |  |
+
+## From Elk Grove to Villa del Rosario: the salary you need
+
+| Yearly salary in Elk Grove | A month in Villa del Rosario | In dollars |
+| --- | --- | --- |
+| US$30,000 | COP 3,550,000 | US$1,050 |
+| US$40,000 | COP 4,750,000 | US$1,400 |
+| US$50,000 | COP 5,950,000 | US$1,750 |
+| US$60,000 | COP 7,100,000 | US$2,100 |
+| US$70,000 | COP 8,300,000 | US$2,450 |
+| US$75,000 | COP 8,900,000 | US$2,600 |
+| US$80,000 | COP 9,500,000 | US$2,800 |
+| US$90,000 | COP 10,700,000 | US$3,150 |
+| US$100,000 | COP 11,900,000 | US$3,500 |
+| US$120,000 | COP 14,200,000 | US$4,200 |
+| US$150,000 | COP 17,800,000 | US$5,250 |
+| US$200,000 | COP 23,700,000 | US$6,950 |
+
+## From Villa del Rosario to Elk Grove: the salary you need
+
+| Monthly salary in Villa del Rosario | A year in Elk Grove |
+| --- | --- |
+| COP 2,000,000 | US$17,000 |
+| COP 3,000,000 | US$25,500 |
+| COP 4,000,000 | US$33,500 |
+| COP 5,000,000 | US$42,000 |
+| COP 6,000,000 | US$50,500 |
+| COP 8,000,000 | US$67,500 |
+| COP 10,000,000 | US$84,500 |
+| COP 12,000,000 | US$101,000 |
+| COP 15,000,000 | US$126,500 |
+| COP 20,000,000 | US$168,500 |
+| COP 30,000,000 | US$253,000 |
+
+## Villa del Rosario against other U.S. cities
+
+New York, NYLos Angeles, CAChicago, ILHouston, TXPhoenix, AZPhiladelphia, PASan Antonio, TXSan Diego, CADallas, TXSan Jose, CAAustin, TXJacksonville, FLFort Worth, TXColumbus, OHCharlotte, NCIndianapolis, INSan Francisco, CASeattle, WADenver, COOklahoma City, OKNashville, TNWashington, DCEl Paso, TXBoston, MA
+
+## Villa del Rosario and more cities in CA
+
+Los Angeles, CASan Diego, CASan Jose, CASan Francisco, CAFresno, CASacramento, CALong Beach, CAOakland, CABakersfield, CAAnaheim, CAStockton, CARiverside, CA
+
+## Elk Grove against other Colombian cities
+
+BogotáMedellínCaliBarranquillaCartagenaBucaramangaSanta MartaPereiraManizalesArmeniaCúcutaIbaguéVillavicencioMonteríaSincelejoNeivaPastoPopayánTunjaEnvigadoSabanetaItagüíBelloLa EstrellaCopacabanaFloridablancaGirónPiedecuestaDosquebradasSoledadYumboLos Patios
+
+## Related
+
+Live in Villa del Rosario on US$2,000Compare two citiesSalary equivalentLiving in Colombia on dollarsCost of living in ColombiaMore housing dataEn español
+
+## Frequently asked questions
+
+### Is it cheaper to live in Villa del Rosario than in Elk Grove?
+
+Yes. With the dollar at COP 3,403, the same spending costs 58% less in Villa del Rosario.
+
+### How much is rent in Villa del Rosario and in Elk Grove?
+
+The median rent is COP 1,000,000 (US$290) a month in Villa del Rosario and US$2,500 in Elk Grove: 88% less in Villa del Rosario.
+
+### What salary in Elk Grove matches COP 5,000,000 in Villa del Rosario?
+
+About US$42,000 a year before taxes.
+
+## Sources
+
+Equivalents are calculated by Aptologia from these figures, at 2025 prices. They are a guide: your own spending may differ.
+
+- World Bank, purchasing power parity for household consumption in Colombia, 2025.
+- DANE, monetary poverty line by city, 2025: the minimum a person needs each month for food and other basics, housing included. Used here to measure how prices differ between Colombian cities; neighboring towns carry the value of their metro area.
+- U.S. Bureau of Economic Analysis, regional price parities by metro area, 2024.
+- Colombian rents: median of unfurnished listings seen by Aptologia, as of December 2, 2026. These are asking rents, and areas with more supply, often the pricier ones, weigh more.
+- U.S. rents: median of listings seen by Aptologia in December 2026; where listings are few, the rent tenants pay according to the Census.
+- DANE, household income per person, 2025.
+- U.S. Census Bureau, American Community Survey 2020–2024: household income.
+- US dollar at COP 3,403, market rate of December 26, 2026.
+## How to cite this
+
+Aptologia (December 2026). Cost of Living: Villa del Rosario, Colombia vs. Elk Grove, CA. https://www.aptologia.com/en/colombia/cost-of-living-comparison/villa-del-rosario-vs-elk-grove-ca
