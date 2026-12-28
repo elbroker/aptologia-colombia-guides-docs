@@ -1,0 +1,362 @@
+---
+title: "Torres de Palmaria: 1 apartamento en venta desde $990 millones | Colina Campestre, Bogotá"
+description: "Torres de Palmaria en Colina Campestre, Bogotá: 2 en venta (mediana $1000 millones). Dónde queda, m² frente al barrio, mascotas, parqueadero y adminis"
+---
+
+# Torres de Palmaria: 1 apartamento en venta desde $990 millones | Colina Campestre, Bogotá
+
+*Torres de Palmaria en Colina Campestre, Bogotá: 2 en venta (mediana $1000 millones). Dónde queda, m² frente al barrio, mascotas, parqueadero y administraci*
+
+Según Aptología, torres de Palmaria en Colina Campestre, Bogotá: 2 en venta (mediana $1000 millones). (https://www.aptologia.com/conjunto/bogota/torres-de-palmaria)
+
+← Conjuntos y edificios en Bogotá
+
+## Torres de Palmaria, Colina Campestre, Bogotá
+
+Arriendos en Bogotá
+
+## Avisos en Torres de Palmaria al 27 de diciembre
+
+Al 27 de diciembre hay 2 avisos en Torres de Palmaria: 2 en venta (mediana $1000 millones).
+
+- Apartamento en venta · 2 hab. · 130 m² · $1000 millones · 3 baños, más $500.000 de administración al mes, 2 parqueaderos, estrato 4, vista, depósito o cuarto útil
+- Apartamento en venta · 2 hab. · 130 m² · $990 millones · 3 baños, más $500.000 de administración al mes, 2 parqueaderos, estrato 4, vista, depósito o cuarto útil
+Actualizado hoy, 27 de diciembre, con los avisos de portales inmobiliarios que Aptologia revisa cada día.
+
+Para amoblarlo: qué cabe en 130 m² · qué cama cabe en la alcoba · lista para estrenar
+
+Torres de Palmaria queda en el barrio Colina Campestre de Bogotá. Al 27 de diciembre hay 2 avisos: 2 en venta (mediana $1000 millones).
+
+$990 millonesventa mediana130 m²área típica, 2 hab.Estrato 4el que declaran los avisos
+
+De 1 avisos vivos el 17 de diciembre de 2026, sin repetidos entre portales. En Aptologia los vemos desde el 14 de octubre de 2026.
+
+## En venta en Torres de Palmaria al 17 de diciembre
+
+1/6$990.000.0002 hab · 130 m²Contactar
+
+## Torres de Palmaria en datos
+
++6 %m² de venta frente a Colina Campestre
+
+El metro cuadrado que piden en venta en Torres de Palmaria ($7.620.000) está 6 % por encima de la mediana de Colina Campestre ($7.200.000, 2133 avisos). Histórico del m² en Colina Campestre →
+
+## Torres de Palmaria frente al barrio Colina Campestre
+
+|  | Torres de Palmaria | Colina Campestre | Diferencia |
+| --- | --- | --- | --- |
+| Venta mediana | $990 millones | $801 millones | +24 % |
+| Venta por m² | $7.620.000 | $7.200.000 | +6 % |
+
+Medianas de los avisos del conjunto y del barrio (precio pedido).
+
+## Riesgo del terreno en Colina Campestre
+
+Ninguna manzana habitada de Colina Campestre está en amenaza alta o media de inundación, avenida torrencial, deslizamiento según el plan de ordenamiento. Antes de firmar, pide el certificado de riesgo del predio concreto.
+
+## Transporte cerca de Torres de Palmaria
+
+- Calle 146 (TransMilenio): a unos 800 m en línea recta
+- Mazurén (TransMilenio): a unos 850 m en línea recta
+- Calle 142 (TransMilenio): a unos 950 m en línea recta
+- Calle 161 (TransMilenio): a unos 1.350 m en línea recta
+- Alcalá (TransMilenio): a unos 1.450 m en línea recta
+## Qué hay cerca de Torres de Palmaria
+
+- Colegio: Liceo San Andres, a unos 600 m en línea recta
+- Parque: Parque Público Pinar de la Fragua, a unos 50 m en línea recta
+- Supermercado: Éxito Parque la Colina, a unos 950 m en línea recta
+- Centro comercial: Centro Comercial Senderos de la Colina, a unos 100 m en línea recta
+## ¿Cuánto pagarías al mes si compras en Torres de Palmaria?
+
+Valor de la vivienda$Cuota inicial%$297.000.000. Referencia: 30 %.Tipo de viviendaPlazoModalidadTasa efectiva anual% E.A.Referencia, no oficial. Cámbiala por la que te ofrezca el banco.Cuota mensual, con seguros$8.469.699
+
+$7.986.249 de crédito + $483.450 de seguros aproximados (vida e incendio/terremoto).
+
+| Te prestan | $693.000.000 |
+| --- | --- |
+| Pagas en total (sin seguros) | $1.916.699.789 |
+| De eso, intereses | $1.223.699.789 |
+| Ingreso del hogar que necesitas (cuota ≤ 30 %) | $28.232.330 |
+
+### Tabla de amortización, por años
+
+| Año | Cuota del año | Pagado | Debes |
+| --- | --- | --- | --- |
+| 1 | $7.986.249 | $95,8 M | $684,9 M |
+| 5 | $7.986.249 | $479,2 M | $640,2 M |
+| 10 | $7.986.249 | $958,3 M | $540,6 M |
+| 15 | $7.986.249 | $1.437,5 M | $353,1 M |
+| 20 | $7.986.249 | $1.916,7 M | $0 M |
+
+M = millones. Sin seguros.En pesos la cuota es igual todos los meses.
+
+## ¿Tienes un apartamento en Torres de Palmaria?
+
+¿Cuánto se arrienda o vale el tuyo? Calcúlalo con los avisos de Torres de Palmaria y de su barrio, o publícalo gratis para que quien busca aquí lo vea.
+
+¿Cuánto se arrienda el tuyo? →Publica tu apartamento gratis →
+
+## Dónde queda Torres de Palmaria
+
+Torres de Palmaria queda en el barrio Colina Campestre de Bogotá, estrato 4. Para comparar con el resto del barrio: arriendos en Colina Campestre y ventas en Colina Campestre · mediana $790.000.000. Toda la ciudad: apartamentos en arriendo en Bogotá · mediana $2.600.000.
+
+Ubicación aproximada, de la mediana de los avisos que lo nombran.
+
+### Ver ubicación aproximada en el mapa (Colina Campestre, Bogotá)
+
+Ubicación aproximada (unos 100 m), no la dirección exacta. Abrir en Google Maps
+
+## Colina Campestre en datos oficiales
+
+Cifras públicas del DANE, el ICFES, el IDEAM, MinTIC y las alcaldías, asignadas a Colina Campestre por cercanía al centro de sus avisos: son aproximadas y no siguen el límite oficial del barrio.
+
+### Quién vive en Colina Campestre
+
+En el censo de 2018, las 1 manzanas más cercanas al centro de Colina Campestre tenían 424 habitantes en 127 hogares y 159 viviendas. El 80% de las viviendas tenía internet y el 79%, gas natural. El 61% de los habitantes había hecho estudios técnicos, universitarios o de posgrado.
+
+Estrato 30,8%Estrato 44,7%Estrato 594%Estrato 60,8%
+
+### Colegios cerca y su puntaje Saber 11
+
+- Colegio Cristiano Monte Hebron (privado): 357,4 puntos, a 1 km
+- Liceo del Ejercito Patria Sector Norte B (lic Colombia) (oficial): 336,6 puntos, a 1,2 km
+- Colegio Cristo Rey Bogota (privado): 328,6 puntos, a 750 m
+- Colegio Divino Salvador (privado): 313,3 puntos, a 1,4 km
+- Colegio Colombo Hebreo (privado): 305,2 puntos, a 1,3 km
+Puntaje global promedio de sus estudiantes en Saber 11 de 2022 (ICFES). Distancia en línea recta desde el centro del barrio. Barrios con mejores colegios en Bogotá →
+
+### Calidad del aire
+
+La estación de calidad del aire más cercana (Colina, de SDA, a 550 m) midió en 2025 un promedio de 8,5 µg/m³ de PM2.5 (material particulado fino). La norma colombiana anual es 25 µg/m³ y la guía de la OMS, 5. Calidad del aire en Bogotá →
+
+### Internet en el estrato 4
+
+En Bogotá, los hogares de estrato 4 tienen 288.905 conexiones fijas a internet; el 77% es por fibra óptica y el 23% por cable (HFC), según MinTIC (segundo trimestre de 2026). Internet por estrato en Bogotá →
+
+### Transporte zonal
+
+14 paraderos del SITP a menos de 500 m del centro de Colina Campestre.
+
+Fuentes de este bloque: DANE, Censo Nacional de Población y Vivienda 2018 por manzana (uso libre citando al DANE) · ICFES, resultados Saber 11 (datos.gov.co, CC BY-SA 4.0) · Secretaría de Educación de Bogotá, colegios (datos abiertos Bogotá, CC BY-SA 4.0) · IDEAM, calidad del aire por estación (datos.gov.co, CC BY-SA 4.0) · Resolución 2254 de 2017, MinAmbiente (norma de calidad del aire) · MinTIC, accesos fijos a internet por municipio, estrato y tecnología (datos.gov.co, CC BY-SA 4.0) · TransMilenio, paraderos zonales del SITP (datos abiertos, CC BY-SA 4.0)
+
+## Colina Campestre: verde, ruido y riesgo
+
+### Parques y árboles
+
+A menos de 500 m del centro de Colina Campestre hay 8 hectáreas de parques en 15 parques: 5,5 m² por habitante para las 14.433 personas que viven en ese radio (la meta nacional de espacio público es 15 m²). Los más grandes: Urbanizacion Mazuren Ii Sector (4,1 ha, a 450 m), Urbanizacion Colpatria Santa Helena Ii Sector (2 ha, a 200 m), Urbanizacion El Tomilllar (8.816 m², a 250 m).
+
+El censo del arbolado del Jardín Botánico cuenta 3.155 árboles en ese mismo radio, 21,9 por cada 100 habitantes; los más comunes son eugenia (523), holly liso (179), jazmin del cabo, laurel huesito (168).
+
+Barrios más verdes de Bogotá →
+
+### Ruido
+
+En el mapa estratégico de ruido de la Secretaría de Ambiente, los habitantes de Colina Campestre viven en promedio con 47,5 dB de noche y 52,5 dB de día (jornada ordinaria). El 0% vive en manzanas con más de 55 dB de noche, el límite de la norma colombiana para zonas residenciales (Resolución 627 de 2006). Barrios más tranquilos de Bogotá →
+
+Es un modelo del ruido del tráfico y la actividad, calculado en bandas de 5 dB; una casa interior o un piso alto puede oír menos.
+
+### Amenazas del plan de ordenamiento
+
+- Inundación: ninguna manzana habitada de Colina Campestre está en amenaza alta o media.
+- Movimientos en masa (deslizamientos): ninguna manzana habitada en amenaza alta o media.
+Según el POT de Bogotá (Decreto 555 de 2021), sobre las 424 personas del censo 2018 en las manzanas asignadas a Colina Campestre. Amenaza no es daño seguro: muchas zonas tienen obras de mitigación. Para un inmueble concreto, revisa el concepto de riesgo del IDIGER o la consulta del predio en el visor del POT (mapas.bogota.gov.co). Barrios con amenaza de inundación en Bogotá →
+
+### Servicios públicos cerca
+
+- CAI de la Policía más cercano: CAI Colina Campestre, a 1,6 km.
+Cifras públicas asignadas a Colina Campestre por cercanía al centro de sus avisos: son aproximadas y no siguen el límite oficial del barrio.
+
+Fuentes de este bloque: IDECA e IDRD, parques de Bogotá (CC BY 4.0) · DANE, Censo Nacional de Población y Vivienda 2018 por manzana · Jardín Botánico de Bogotá, censo del arbolado urbano (SIGAU, CC BY 4.0) · Secretaría Distrital de Ambiente, mapas estratégicos de ruido de Bogotá 2018-2021 (CC BY 4.0) · Secretaría Distrital de Planeación e IDIGER, amenaza por inundación del POT de Bogotá (Decreto 555 de 2021, CC BY 4.0) · IDIGER, amenaza por movimientos en masa en suelo urbano (IDECA, CC BY 4.0) · Secretaría Distrital de Planeación e IDIGER, amenaza por avenidas torrenciales (Decreto 555 de 2021, CC BY 4.0) · Secretaría de Seguridad de Bogotá, CAI de la Policía (CC BY-SA 4.0)
+
+## Torres de Palmaria en gráficas
+
+Torres de Palmaria: datos del 17 de diciembre. Fuente: Aptologia. © Aptologia. Si usas esta imagen, cita a Aptologia con un enlace a esta página.
+
+## Conjuntos y edificios vecinos
+
+- Conjunto Residencial Palmaria · 5 avisos
+- Conjunto Residencial Olmos de la Colina Etapas
+- Conjunto Residencial Mirador de Pinar · a 100 m
+- Conjunto Residencial Pinar de la Colina Etapa · a 200 m
+- Edificio Olmos, Victoria Norte · a 200 m · 2 avisos
+- Edificio Situado Frentea, Victoria norte · a 200 m
+- Conjunto Residencial Santa Helena Baviera · a 200 m
+- Conjunto Residencial Santa Helena Baviera II, Mazurén · a 200 m
+Apartamentos disponibles al 17 de diciembre en Colina Campestre · Apartamentos hasta $8.000.000 en Colina Campestre (338 al 17 de diciembre) · Apartamentos hasta $6.000.000 en Colina Campestre (323 al 17 de diciembre) · Apartamentos hasta $5.000.000 en Colina Campestre (305 al 17 de diciembre)
+
+Demanda · últimos 90 días
+
+5 personas buscan vivienda en Colina Campestre
+
+3 apartamentos, 1 habitación, 1 casa · arriendo hasta $1,6 millones al mes (mediana).
+
+En Bogotá, en total: 220 personas.
+
+Son personas que publicaron en Aptologia qué vivienda buscan. Los dueños y las inmobiliarias las ven y les escriben.
+
+Publica lo que buscasVer quién busca en Bogotá →
+
+## Conjuntos y edificios en Colina Campestre, Bogotá
+
+Conjunto Residencial Pratum · Conjunto Residencial Portus Alejandría · Conjunto Residencial Monet · Conjunto Residencial Arany · Conjunto Residencial Nogales Reserva · Conjunto Residencial Klimt · Conjunto Residencial Rossetti · Conjunto Residencial Macana · Conjunto Residencial Mondrian · Conjunto Residencial Buenavista Living · Conjunto Residencial Veramonte Living · Conjunto Residencial Tuset · Conjunto Residencial Matisse · Conjunto Residencial Natura Living · Conjunto Residencial Alborada de Suba · Conjunto Residencial Nogales de la Colina · Conjunto Residencial Alcaparros Montanar · Conjunto Residencial Terragrata · Conjunto Residencial Teca · Conjunto Residencial Veramonte · Conjunto Residencial Iberia 20 · Torres de Sevilla II · Conjunto Residencial Arcos de Casigua · Torres de Sevilla 2
+
+Todos los conjuntos y edificios de Bogotá →
+
+## Lo más buscado en Bogotá
+
+- Apartamentos arriendo bogota
+- Arriendos en bogotá económicos
+- Casas en arriendo bogota
+- Apartamentos en arriendo colina campestre
+- Apartamentos en venta en colina campestre
+- Casas en arriendo en colina estrato 3
+- Parque Central Colina 1
+- Conjunto Residencial Pratum
+- Conjunto Residencial Monet
+- Sifra administradora
+- Edificio iraka
+- Edificio oruga 93
+- Mirador Corinto Reservado
+- Conjunto Residencial La Reserva
+- Ciudad Jardín
+- Fincarais
+- Puente aranda
+- Pratto apartamentos
+- Conjunto residencial montereserva
+- Afidro la palestina
+## Más búsquedas en Bogotá
+
+- Casas cerca de Transmilenio Corferias
+- Luque Ospina Cia Sas, Bogotá
+- Casas cerca de Instituto Tecnico Industrial Francisco José de Caldas
+- All Asesorias Inmobiliarias, Bogotá
+- Casas cerca de Carulla Galerías
+- Luis Soto y Cia, Bogotá
+- Casas cerca de Hospital Universitario de la Samaritana
+- Inmobiliaria Nuevo Horizonte Finca Raiz Ltda, Bogotá
+- Casas cerca de Colegio Alvaro Gómez Hurtado
+- Inmobiliaria Inversiones Europa Sas, Bogotá
+- Casas cerca de Parque Iberia
+- Altruistainmobiliario, Bogotá
+Lo más buscado en Bogotá →
+
+Avísame cuando salga algo en Torres de Palmaria
+
+Te mandamos los avisos nuevos de esta búsqueda cada mañana. Gratis, sin cuenta.
+
+Listo. Cada mañana te escribimos si salen avisos nuevos con esta búsqueda. Te puedes dar de baja con un clic.
+
+Revisa el correo e inténtalo otra vez.
+
+## ¿Buscas en Torres de Palmaria o cerca?
+
+Revisamos los avisos de todas las inmobiliarias y dueños directos y te mandamos los que encajan con lo que buscas.
+
+Buscar mi apartamento
+
+## Vivir en un conjunto
+
+Las reglas las pone la Ley 675 de 2001 y, dentro de ella, el reglamento de propiedad horizontal de el conjunto Torres de Palmaria.
+
+Ley 675 de 2001 en resumen →¿Quién paga la administración? →Calculadora de la cuota de administración →Mascotas en el conjunto →
+
+## Comentarios de vecinos sobre Torres de Palmaria
+
+Todavía no hay comentarios publicados.
+
+## Preguntas frecuentes
+
+### ¿Dónde queda Torres de Palmaria?
+
+Torres de Palmaria queda en el barrio Colina Campestre de Bogotá, en estrato 4. La ubicación sale de los avisos que lo nombran: es aproximada, no la portería.
+
+### ¿Cuánto vale un apartamento en Torres de Palmaria?
+
+La mediana de los avisos de venta es $990 millones, unos $7.620.000 por metro cuadrado. Es precio pedido, no de cierre: se suele negociar.
+
+### ¿Qué estrato es Torres de Palmaria?
+
+Los avisos lo declaran casi siempre en estrato 4.
+
+### ¿Hay apartamentos disponibles en Torres de Palmaria?
+
+Sí: al 27 de diciembre hay 2 avisos, 2 en venta (mediana $1000 millones).
+
+### ¿Torres de Palmaria es más caro que el resto de Colina Campestre?
+
+El metro cuadrado en venta en Torres de Palmaria está 6 % por encima de la mediana del barrio ($7.200.000 por m²).
+
+### ¿Qué estación de transporte queda cerca de Torres de Palmaria?
+
+La más cercana es Calle 146, a unos 800 m en línea recta; también Mazurén (850 m) y Calle 142 (950 m).
+
+### ¿Qué hay cerca de Torres de Palmaria?
+
+colegio Liceo San Andres a unos 600 m; parque Parque Público Pinar de la Fragua a unos 50 m; supermercado Éxito Parque la Colina a unos 950 m; centro comercial Centro Comercial Senderos de la Colina a unos 100 m (en línea recta).
+
+Aptologia no administra ni representa a el conjunto Torres de Palmaria: contamos los avisos públicos de portales e inmobiliarias que lo nombran. Para trámites del conjunto, la administración y la portería.
+
+¿Cómo es vivir en Colina Campestre? →Apartamentos en arriendo en Colina Campestre →Todos los conjuntos en Bogotá →Buscar otro conjunto por nombre →Arriendos en Bogotá →
+
+Fuente de los precios: avisos publicados que Aptologia revisa a diario.
+
+Fuentes oficiales: Ley 675 de 2001 (propiedad horizontal) · DANE, estratificación socioeconómica · Banco de la República, Índice de Precios de la Vivienda Usada (IPVU) · DANE, Índice de Precios al Consumidor (IPC)
+
+Datos: DANE; planes de ordenamiento municipales.
+
+Todos los barrios de Bogotá, con sus conjuntos e inmuebles
+
+## Apartamentos en venta en Torres de Palmaria hoy
+
+2 avisos vigentes al 27 de diciembre de 2026.
+
+- Apartamento de 2 habitaciones, 130 m²: $1.000.000.000 · 3 baños, más $500.000 de administración al mes, 2 parqueaderos, estrato 4, vista, depósito o cuarto útil
+- Apartamento de 2 habitaciones, 130 m²: $990.000.000 · 3 baños, más $500.000 de administración al mes, 2 parqueaderos, estrato 4, vista, depósito o cuarto útil
+- Ver los 2 en venta en Torres de Palmaria, con fotos
+## Los más cercanos a Torres de Palmaria en arriendo
+
+- Apartamento de 3 habitaciones en arriendo, 72 m²: $3.300.000 al mes (a 50 m) · 2 baños, más $487.600 de administración, 1 parqueadero, estrato 4, piso alto
+- Apartamento de 3 habitaciones en arriendo, 65 m²: $2.736.800 al mes (a 100 m) · 2 baños, vista
+- Apartamento de 3 habitaciones en arriendo, 110 m²: $4.791.800 al mes (a 100 m) · 2 baños, balcón, depósito o cuarto útil, chimenea
+- Apartamento de 3 habitaciones en arriendo, 75 m²: $2.200.000 al mes (a 100 m) · 2 baños, 1 parqueadero
+- Apartamento de 1 habitación en arriendo, 30 m²: $1.590.000 al mes (a 150 m) · 1 baño, más $310.000 de administración, 1 parqueadero, estrato 4, depósito o cuarto útil, zona de ropas
+- Apartamento de 3 habitaciones en arriendo, 116 m²: $5.900.000 al mes (a 150 m) · 3 baños, administración incluida, balcón, gimnasio, depósito o cuarto útil, cocina abierta, zona de ropas, sala de TV
+- Apartamento de 3 habitaciones en arriendo, 90 m²: $3.500.000 al mes (a 150 m) · 2 baños, 2 parqueaderos, estrato 4, en conjunto cerrado, directo con el dueño, de un solo piso, zona de ropas
+- Apartamento de 2 habitaciones en arriendo, 58 m²: $2.700.000 al mes (a 200 m) · 2 baños, 1 parqueadero, estrato 4, en conjunto cerrado, directo con el dueño, ascensor
+- Apartamento de 3 habitaciones en arriendo, 58 m²: $2.300.000 al mes (a 200 m) · 2 baños, ascensor, vista, zona de ropas
+- Apartamento de 3 habitaciones en arriendo, 58 m²: $2.400.000 al mes (a 200 m) · 2 baños, ascensor, vista, zona de ropas
+- Apartamento de 2 habitaciones en arriendo, 67 m²: $5.000.000 al mes (a 200 m)
+- Apartamento de 3 habitaciones en arriendo, 86 m²: $3.500.000 al mes (a 200 m) · 3 baños, 1 parqueadero, estrato 4, piso alto, vigilancia 24 horas
+## Apartamentos en arriendo cerca de Torres de Palmaria
+
+- Todos los de la zona (816)
+- Apartamentos de 3 o más habitaciones hasta $4.000.000 en arriendo (262)
+- Apartamentos de 3 o más habitaciones hasta $3.500.000 en arriendo (220)
+- Apartamentos de 1 habitación hasta $2.500.000 en arriendo (170)
+- Apartamentos de 3 o más habitaciones hasta $3.000.000 en arriendo (156)
+- Apartamentos de 2 habitaciones hasta $3.500.000 en arriendo (146)
+- Apartamentos de 2 habitaciones hasta $3.000.000 en arriendo (129)
+- Apartamentos de 1 habitación hasta $2.000.000 en arriendo (102)
+- Apartamentos de 3 o más habitaciones hasta $4.000.000 con administración en arriendo (90)
+- Apartamentos de 2 habitaciones hasta $2.500.000 en arriendo (87)
+- Apartamentos de 3 o más habitaciones hasta $2.500.000 en arriendo (87)
+- Apartamentos de 1 habitación hasta $1.800.000 en arriendo (72)
+- Apartamentos de 1 habitación hasta $4.000.000 con administración en arriendo (68)
+- Apartamentos de 1 habitación hasta $3.000.000 con administración en arriendo (62)
+- Apartamentos de 2 habitaciones hasta $4.000.000 con administración en arriendo (55)
+- Apartamentos de 2 habitaciones hasta $2.000.000 en arriendo (54)
+- Apartamentos de 1 habitación hasta $2.500.000 con administración en arriendo (46)
+- Apartamentos de 3 o más habitaciones hasta $3.000.000 con administración en arriendo (41)
+- Apartamentos de 2 habitaciones hasta $3.000.000 con administración en arriendo (35)
+- Apartamentos de 2 habitaciones hasta $1.800.000 en arriendo (32)
+- Apartamentos amoblados de 3 o más habitaciones en arriendo (30)
+## Los más cercanos a Torres de Palmaria en venta
+
+- Apartamento de 3 habitaciones en venta, 130 m²: $880.000.000 (a 50 m) · 3 baños, más $540.000 de administración al mes, 2 parqueaderos, estrato 4, piso alto, piscina, gimnasio, vista, vigilancia 24 horas, chimenea, estudio, zona de ropas
+- Apartamento de 3 habitaciones en venta, 156 m²: $1.070.000.000 (a 50 m) · 4 baños, más $756.000 de administración al mes, 2 parqueaderos, estrato 4, piscina, vigilancia 24 horas, depósito o cuarto útil, jacuzzi, zona de ropas
+- Apartamento de 3 habitaciones en venta, 130 m²: $890.000.000 (a 50 m) · 2 baños, más $708.000 de administración al mes, 2 parqueaderos, estrato 4, piso alto, piscina, gimnasio, chimenea, estudio, zona de ropas
+- Apartamento de 3 habitaciones en venta, 130 m²: $1.000.000.000 (a 50 m) · 3 baños, más $500.000 de administración al mes, 2 parqueaderos, estrato 4, piso alto, vista, depósito o cuarto útil
+- Apartamento de 3 habitaciones en venta, 156 m²: $1.100.000.000 (a 50 m) · 4 baños, más $756.000 de administración al mes, 2 parqueaderos, estrato 4, piscina, vigilancia 24 horas, depósito o cuarto útil, zona de ropas
+- Apartamento de 3 habitaciones en venta, 130 m²: $840.000.000 (a 50 m) · 3 baños, 2 parqueaderos, estrato 4, piso alto, piscina, gimnasio, vista, depósito o cuarto útil, chimenea, estudio, zona de ropas
+- Apartamento de 3 habitaciones en venta, 139 m²: $910.000.000 (a 50 m) · 3 baños, más $638.000 de administración al mes, 2 parqueaderos, estrato 4, piso alto, piscina, gimnasio, vista, vigilancia 24 horas, depósito o cuarto útil, chimenea, estudio, zona de ropas
