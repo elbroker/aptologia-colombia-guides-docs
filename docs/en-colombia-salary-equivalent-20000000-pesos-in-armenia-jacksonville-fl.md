@@ -1,0 +1,105 @@
+---
+title: "COP 20,000,000 in Armenia: Equivalent Salary in Jacksonville"
+description: "To live in Jacksonville, FL the way COP 20,000,000 a month lets you live in Armenia, you need about US$127,000 a year, before taxes."
+---
+
+# COP 20,000,000 in Armenia: Equivalent Salary in Jacksonville
+
+*To live in Jacksonville, FL the way COP 20,000,000 a month lets you live in Armenia, you need about US$127,000 a year, before taxes.*
+
+According to Aptologia, to live in Jacksonville, FL the way COP 20,000,000 a month lets you live in Armenia, you need about US$127,000 a year, before taxes. (https://www.aptologia.com/en/colombia/salary-equivalent/20000000-pesos-in-armenia/jacksonville-fl)
+
+## COP 20,000,000 a month in Armenia: what is it worth in Jacksonville, FL?
+
+To live in Jacksonville, FL the way COP 20,000,000 a month lets you live in Armenia, you need about US$127,000 a year, before taxes.
+
+Monthly salary in pesosCurrent cityNew city
+
+US$127,000 a year
+
+to live the same way in the new city, before taxes.
+
+## What that salary means in Jacksonville, FL
+
+| Compared with | Amount | The salary is |
+| --- | --- | --- |
+| Median rent | US$1,500 | rent takes 14% |
+| Median household income | US$69,872 | 182% of that income |
+
+## The same Armenia salary in other cities
+
+| City | Equals, a year | Median rent |
+| --- | --- | --- |
+| New York, NY | US$148,500 | US$4,900 |
+| Los Angeles, CA | US$145,500 | US$2,487 |
+| Chicago, IL | US$135,000 | US$2,150 |
+| Houston, TX | US$129,000 | US$1,600 |
+| Phoenix, AZ | US$135,000 | US$1,499 |
+| Philadelphia, PA | US$133,000 | US$1,600 |
+| San Antonio, TX | US$122,500 | US$1,380 |
+| San Diego, CA | US$148,000 | US$2,798 |
+| Dallas, TX | US$134,000 | US$1,731 |
+| San Jose, CA | US$147,500 | US$3,064 |
+| Austin, TX | US$127,000 | US$1,595 |
+| Fort Worth, TX | US$134,000 | US$1,847 |
+| Columbus, OH | US$123,500 | US$1,299 |
+| Charlotte, NC | US$124,000 | US$1,775 |
+| Indianapolis, IN | US$123,500 | US$1,300 |
+| San Francisco, CA | US$152,000 | US$4,539 |
+| Seattle, WA | US$146,000 | US$1,895 |
+| Denver, CO | US$137,500 | US$1,717 |
+| Oklahoma City, OK | US$117,000 | US$1,132 |
+| Nashville, TN | US$127,500 | US$1,810 |
+| Washington, DC | US$140,500 | US$2,350 |
+| El Paso, TX | US$117,000 | US$1,250 |
+| Boston, MA | US$143,500 | US$3,475 |
+| Las Vegas, NV | US$132,500 | US$1,586 |
+| Portland, OR | US$140,500 | US$1,502 |
+| Detroit, MI | US$128,500 | US$1,250 |
+| Louisville, KY | US$123,000 | US$1,170 |
+| Memphis, TN | US$122,000 | US$1,175 |
+| Baltimore, MD | US$135,500 | US$1,659 |
+
+## Other salaries from Armenia to Jacksonville
+
+| In Armenia, a month | In Jacksonville, a year |
+| --- | --- |
+| COP 2,000,000 | US$12,500 |
+| COP 3,000,000 | US$19,000 |
+| COP 4,000,000 | US$25,500 |
+| COP 5,000,000 | US$32,000 |
+| COP 6,000,000 | US$38,000 |
+| COP 8,000,000 | US$51,000 |
+| COP 10,000,000 | US$63,500 |
+| COP 12,000,000 | US$76,500 |
+| COP 15,000,000 | US$95,500 |
+| COP 20,000,000 | US$127,000 |
+| COP 30,000,000 | US$190,500 |
+
+## Related
+
+Compare Armenia and JacksonvilleThe other way: Jacksonville to ArmeniaCompare two citiesSalary equivalentLiving in Colombia on dollarsCost of living in ColombiaMore housing dataEn español
+
+## Frequently asked questions
+
+### How is it calculated?
+
+The salary is divided by the price level of Armenia and multiplied by that of Jacksonville. It is not a currency exchange: it is what it costs to buy the same things. Taxes and social contributions are not included.
+
+### Is it enough to rent in Jacksonville?
+
+Yes. The median rent takes 14% of that salary, within the 30% usually recommended.
+
+## Sources
+
+Equivalents are calculated by Aptologia from these figures, at 2025 prices. They are a guide: your own spending may differ.
+
+- World Bank, purchasing power parity for household consumption in Colombia, 2025.
+- DANE, monetary poverty line by city, 2025: the minimum a person needs each month for food and other basics, housing included. Used here to measure how prices differ between Colombian cities; neighboring towns carry the value of their metro area.
+- U.S. Bureau of Economic Analysis, regional price parities by metro area, 2024.
+- U.S. rents: median of listings seen by Aptologia in December 2026; where listings are few, the rent tenants pay according to the Census.
+- U.S. Census Bureau, American Community Survey 2020–2024: household income.
+- US dollar at COP 3,403, market rate of December 26, 2026.
+## How to cite this
+
+Aptologia (December 2026). COP 20,000,000 a month in Armenia: what is it worth in Jacksonville, FL? https://www.aptologia.com/en/colombia/salary-equivalent/20000000-pesos-in-armenia/jacksonville-fl
