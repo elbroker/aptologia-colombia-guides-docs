@@ -1,0 +1,109 @@
+---
+title: "Piedecuesta vs. Allentown, PA: Cost of Living 2026"
+description: "Living in Piedecuesta costs 39% less than in Allentown, PA. What US$5,000 a month buys in Allentown costs about COP 10,400,000 (US$3,050) in Piedecues"
+---
+
+# Piedecuesta vs. Allentown, PA: Cost of Living 2026
+
+*Living in Piedecuesta costs 39% less than in Allentown, PA. What US$5,000 a month buys in Allentown costs about COP 10,400,000 (US$3,050) in Piedecuesta.*
+
+According to Aptologia, living in Piedecuesta costs 39% less than in Allentown, PA. ([Aptologia](https://www.aptologia.com/en/colombia/cost-of-living-comparison/piedecuesta-vs-allentown-pa))
+
+## Cost of Living: Piedecuesta, Colombia vs. Allentown, PA
+
+Living in Piedecuesta costs 39% less than in Allentown, PA. What US$5,000 a month buys in Allentown costs about COP 10,400,000 (US$3,050) in Piedecuesta.
+
+Yearly salary in dollarsCurrent cityNew city
+
+COP 10,400,000 a month
+
+to live the same way in the new city, before taxes.
+
+## Side by side
+
+|  | Piedecuesta | Allentown, PA |
+| --- | --- | --- |
+| Prices (U.S. average = 100) | 62 | 101 |
+| Median rent a month |  | US$1,600 |
+| Half of rents are between |  | – |
+| Rent in stratum 3 |  | – |
+| Income |  |  |
+
+## From Allentown to Piedecuesta: the salary you need
+
+| Yearly salary in Allentown | A month in Piedecuesta | In dollars |
+| --- | --- | --- |
+| US$30,000 | COP 5,200,000 | US$1,550 |
+| US$40,000 | COP 6,950,000 | US$2,050 |
+| US$50,000 | COP 8,700,000 | US$2,550 |
+| US$60,000 | COP 10,400,000 | US$3,050 |
+| US$70,000 | COP 12,100,000 | US$3,550 |
+| US$75,000 | COP 13,000,000 | US$3,800 |
+| US$80,000 | COP 13,900,000 | US$4,100 |
+| US$90,000 | COP 15,600,000 | US$4,600 |
+| US$100,000 | COP 17,400,000 | US$5,100 |
+| US$120,000 | COP 20,800,000 | US$6,100 |
+| US$150,000 | COP 26,000,000 | US$7,650 |
+| US$200,000 | COP 34,700,000 | US$10,200 |
+
+## From Piedecuesta to Allentown: the salary you need
+
+| Monthly salary in Piedecuesta | A year in Allentown |
+| --- | --- |
+| COP 2,000,000 | US$11,500 |
+| COP 3,000,000 | US$17,500 |
+| COP 4,000,000 | US$23,000 |
+| COP 5,000,000 | US$29,000 |
+| COP 6,000,000 | US$34,500 |
+| COP 8,000,000 | US$46,000 |
+| COP 10,000,000 | US$57,500 |
+| COP 12,000,000 | US$69,000 |
+| COP 15,000,000 | US$86,500 |
+| COP 20,000,000 | US$115,500 |
+| COP 30,000,000 | US$173,000 |
+
+## Piedecuesta against other U.S. cities
+
+New York, NYLos Angeles, CAChicago, ILHouston, TXPhoenix, AZPhiladelphia, PASan Antonio, TXSan Diego, CADallas, TXSan Jose, CAAustin, TXJacksonville, FLFort Worth, TXColumbus, OHCharlotte, NCIndianapolis, INSan Francisco, CASeattle, WADenver, COOklahoma City, OKNashville, TNWashington, DCEl Paso, TXBoston, MA
+
+## Piedecuesta and more cities in PA
+
+Philadelphia, PAPittsburgh, PA
+
+## Allentown against other Colombian cities
+
+BogotáMedellínCaliBarranquillaCartagenaBucaramangaSanta MartaPereiraManizalesArmeniaCúcutaIbaguéVillavicencioMonteríaSincelejoNeivaPastoPopayánTunjaEnvigadoSabanetaItagüíBelloLa EstrellaCopacabanaFloridablancaGirónDosquebradasSoledadYumboLos PatiosVilla del Rosario
+
+## Related
+
+Live in Piedecuesta on US$2,000Compare two citiesSalary equivalentLiving in Colombia on dollarsCost of living in ColombiaMore housing dataEn español
+
+## Frequently asked questions
+
+### Is it cheaper to live in Piedecuesta than in Allentown?
+
+Yes. With the dollar at COP 3,403, the same spending costs 39% less in Piedecuesta.
+
+### How much is rent in Piedecuesta and in Allentown?
+
+The median rent is COP 1,200,000 (US$350) a month in Piedecuesta and US$1,600 in Allentown: 78% less in Piedecuesta.
+
+### What salary in Allentown matches COP 5,000,000 in Piedecuesta?
+
+About US$29,000 a year before taxes.
+
+## Sources
+
+Equivalents are calculated by Aptologia from these figures, at 2025 prices. They are a guide: your own spending may differ.
+
+- World Bank, purchasing power parity for household consumption in Colombia, 2025.
+- DANE, monetary poverty line by city, 2025: the minimum a person needs each month for food and other basics, housing included. Used here to measure how prices differ between Colombian cities; neighboring towns carry the value of their metro area.
+- U.S. Bureau of Economic Analysis, regional price parities by metro area, 2024.
+- Colombian rents: median of unfurnished listings seen by Aptologia, as of December 2, 2026. These are asking rents, and areas with more supply, often the pricier ones, weigh more.
+- U.S. rents: median of listings seen by Aptologia in December 2026; where listings are few, the rent tenants pay according to the Census.
+- DANE, household income per person, 2025.
+- U.S. Census Bureau, American Community Survey 2020–2024: household income.
+- US dollar at COP 3,403, market rate of December 26, 2026.
+## How to cite this
+
+Aptologia (December 2026). Cost of Living: Piedecuesta, Colombia vs. Allentown, PA. https://www.aptologia.com/en/colombia/cost-of-living-comparison/piedecuesta-vs-allentown-pa
