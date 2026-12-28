@@ -1,0 +1,111 @@
+---
+title: "Bello vs. Rio Rancho, NM: Cost of Living 2026"
+description: "Living in Bello costs 43% less than in Rio Rancho, NM. What US$5,000 a month buys in Rio Rancho costs about COP 9,700,000 (US$2,850) in Bello."
+---
+
+# Bello vs. Rio Rancho, NM: Cost of Living 2026
+
+*Living in Bello costs 43% less than in Rio Rancho, NM. What US$5,000 a month buys in Rio Rancho costs about COP 9,700,000 (US$2,850) in Bello.*
+
+According to Aptologia, living in Bello costs 43% less than in Rio Rancho, NM. ([Bello vs. Rio Rancho, NM: Cost of Living 2026](https://www.aptologia.com/en/colombia/cost-of-living-comparison/bello-vs-rio-rancho-nm))
+
+## Cost of Living: Bello, Colombia vs. Rio Rancho, NM
+
+Living in Bello costs 43% less than in Rio Rancho, NM. What US$5,000 a month buys in Rio Rancho costs about COP 9,700,000 (US$2,850) in Bello.
+
+Yearly salary in dollarsCurrent cityNew city
+
+COP 9,700,000 a month
+
+to live the same way in the new city, before taxes.
+
+## Side by side
+
+|  | Bello | Rio Rancho, NM |
+| --- | --- | --- |
+| Prices (U.S. average = 100) | 55 | 97 |
+| Median rent a month |  | US$1,995 |
+| Half of rents are between |  | – |
+| Living alone: studio or 1 bedroom |  | – |
+| Rent in stratum 3 |  | – |
+| Rent in stratum 4 |  | – |
+| Income |  |  |
+
+## From Rio Rancho to Bello: the salary you need
+
+| Yearly salary in Rio Rancho | A month in Bello | In dollars |
+| --- | --- | --- |
+| US$30,000 | COP 4,850,000 | US$1,400 |
+| US$40,000 | COP 6,450,000 | US$1,900 |
+| US$50,000 | COP 8,050,000 | US$2,350 |
+| US$60,000 | COP 9,700,000 | US$2,850 |
+| US$70,000 | COP 11,300,000 | US$3,300 |
+| US$75,000 | COP 12,100,000 | US$3,550 |
+| US$80,000 | COP 12,900,000 | US$3,800 |
+| US$90,000 | COP 14,500,000 | US$4,250 |
+| US$100,000 | COP 16,100,000 | US$4,750 |
+| US$120,000 | COP 19,400,000 | US$5,700 |
+| US$150,000 | COP 24,200,000 | US$7,100 |
+| US$200,000 | COP 32,300,000 | US$9,500 |
+
+## From Bello to Rio Rancho: the salary you need
+
+| Monthly salary in Bello | A year in Rio Rancho |
+| --- | --- |
+| COP 2,000,000 | US$12,500 |
+| COP 3,000,000 | US$18,500 |
+| COP 4,000,000 | US$25,000 |
+| COP 5,000,000 | US$31,000 |
+| COP 6,000,000 | US$37,000 |
+| COP 8,000,000 | US$49,500 |
+| COP 10,000,000 | US$62,000 |
+| COP 12,000,000 | US$74,500 |
+| COP 15,000,000 | US$93,000 |
+| COP 20,000,000 | US$124,000 |
+| COP 30,000,000 | US$186,000 |
+
+## Bello against other U.S. cities
+
+New York, NYLos Angeles, CAChicago, ILHouston, TXPhoenix, AZPhiladelphia, PASan Antonio, TXSan Diego, CADallas, TXSan Jose, CAAustin, TXJacksonville, FLFort Worth, TXColumbus, OHCharlotte, NCIndianapolis, INSan Francisco, CASeattle, WADenver, COOklahoma City, OKNashville, TNWashington, DCEl Paso, TXBoston, MA
+
+## Bello and more cities in NM
+
+Albuquerque, NMLas Cruces, NM
+
+## Rio Rancho against other Colombian cities
+
+BogotáMedellínCaliBarranquillaCartagenaBucaramangaSanta MartaPereiraManizalesArmeniaCúcutaIbaguéVillavicencioMonteríaSincelejoNeivaPastoPopayánTunjaEnvigadoSabanetaItagüíLa EstrellaCopacabanaFloridablancaGirónPiedecuestaDosquebradasSoledadYumboLos PatiosVilla del Rosario
+
+## Related
+
+Live in Bello on US$2,000Compare two citiesSalary equivalentLiving in Colombia on dollarsCost of living in ColombiaMore housing dataEn español
+
+## Frequently asked questions
+
+### Is it cheaper to live in Bello than in Rio Rancho?
+
+Yes. With the dollar at COP 3,403, the same spending costs 43% less in Bello.
+
+### How much is rent in Bello and in Rio Rancho?
+
+The median rent is COP 1,875,000 (US$550) a month in Bello and US$1,995 in Rio Rancho: 72% less in Bello.
+
+### What salary in Rio Rancho matches COP 5,000,000 in Bello?
+
+About US$31,000 a year before taxes.
+
+## Sources
+
+Equivalents are calculated by Aptologia from these figures, at 2025 prices. They are a guide: your own spending may differ.
+
+- World Bank, purchasing power parity for household consumption in Colombia, 2025.
+- DANE, monetary poverty line by city, 2025: the minimum a person needs each month for food and other basics, housing included. Used here to measure how prices differ between Colombian cities; neighboring towns carry the value of their metro area.
+- U.S. Bureau of Economic Analysis, regional price parities by metro area, 2024.
+- Colombian rents: median of unfurnished listings seen by Aptologia, as of December 2, 2026. These are asking rents, and areas with more supply, often the pricier ones, weigh more.
+- U.S. rents: median of listings seen by Aptologia in December 2026; where listings are few, the rent tenants pay according to the Census.
+- DANE, household income per person, 2025.
+- U.S. Census Bureau, American Community Survey 2020–2024: household income.
+- US dollar at COP 3,403, market rate of December 26, 2026.
+## How to cite this
+
+Aptologia (December 2026). Cost of Living: Bello, Colombia vs. Rio Rancho, NM. https://www.aptologia.com/en/colombia/cost-of-living-comparison/bello-vs-rio-rancho-nm
