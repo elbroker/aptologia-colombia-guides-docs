@@ -1,0 +1,81 @@
+---
+title: "Casas en venta en Mirador del Colibrí, Dosquebradas: 3"
+description: "3 casas en venta en Mirador del Colibrí, Dosquebradas al 27 de diciembre de 2026: mediana $480 millones. Con fotos, barrio y precio de cada una."
+---
+
+# Casas en venta en Mirador del Colibrí, Dosquebradas: 3
+
+*3 casas en venta en Mirador del Colibrí, Dosquebradas al 27 de diciembre de 2026: mediana $480 millones. Con fotos, barrio y precio de cada una.*
+
+Según Aptología, 3 casas en venta en Mirador del Colibrí, Dosquebradas al 27 de diciembre de 2026: mediana $480 millones. ([Aptología](https://www.aptologia.com/conjunto/dosquebradas/mirador-del-colibri/venta))
+
+← Casas en venta en Dosquebradas
+
+## Casas en venta en Mirador del Colibrí, Dosquebradas
+
+Al 27 de diciembre de 2026 hay 3 casas en venta en Mirador del Colibrí, Dosquebradas. La mediana es $480 millones y la mitad pide entre $480 millones y $500 millones. En toda Dosquebradas, contando todos los avisos con esas características, la mediana es $385 millones. Datos del 27 de diciembre de 2026.
+
+## Avisos recientes en Mirador del Colibrí, Dosquebradas
+
+2 de las 3, los más nuevos primero.
+
+- $500.000.000Romelia Alta3 hab. · 3 baños · 110 m²1 parqueadero, estrato 4, piscina, gimnasio, jacuzzi, estudio, zona de BBQ, zona de ropasContactar
+- $480.000.000Campestre B3 hab. · 3 baños · 109 m²Más $485.000 de administración al mes, 1 parqueadero, estrato 3, piscina, gimnasio, zona de ropasContactar
+## Más de Mirador del Colibrí
+
+- Mirador del Colibrí: precios y datos del conjunto
+- Otros en venta cerca de Mirador del Colibrí
+## Preguntas frecuentes
+
+### ¿Cuántas casas en venta hay en Mirador del Colibrí, Dosquebradas?
+
+Al 27 de diciembre de 2026 hay 3.
+
+### ¿Cuánto cuesta comprar una casa en Mirador del Colibrí, Dosquebradas?
+
+Entre las casas, la mediana es $480 millones; la mitad pide entre $480 millones y $500 millones, al 27 de diciembre de 2026.
+
+## Cómo se calculó
+
+Aptologia lee a diario los avisos de los portales inmobiliarios de Colombia y cuenta cada inmueble una sola vez. Un aviso entra aquí cuando su texto nombra este conjunto; puede haber errores. Es el precio que se pide, no el de la firma. Para citar: Aptologia, casas en venta en Mirador del Colibrí, Dosquebradas, 27 de diciembre de 2026. https://www.aptologia.com/conjunto/dosquebradas/mirador-del-colibri/venta
+
+## Estudios sobre Dosquebradas
+
+- Arriendo en Dosquebradas (Colombia): precio mediano $ 1.862.500 al mes y $ 27.939 por m² (diciembre de 2026)
+- Arriendo en Dosquebradas (Colombia): La-macarena es el barrio más barato ($ 1.682.500) y La-pradera el más caro ($ 2.115.000) (diciembre de 2026)
+- Arriendo en Dosquebradas (Colombia) cuesta 1,06 salarios mínimos al mes (diciembre de 2026)
+- ¿Qué tan desiguales son los precios de arriendo en Dosquebradas (Colombia)? Gini de 0,10 y el m² del 10 % más caro vale 1,6 veces el del 10 % más barato (diciembre de 2026)
+- Arriendo en Dosquebradas (Colombia) por número de habitaciones: de $ 1.180.000 (estudio o 1 habitación) a $ 3.520.000 (4 o más habitaciones) (diciembre de 2026)
+- Arriendo en Dosquebradas (Colombia): con parqueadero el m² cuesta 5,6 % más (diciembre de 2026)
+- Alquiler en Dosquebradas (Colombia) vs Elche / Elx (España): Elche / Elx (España) es 2,2 veces más caro en dólares (diciembre de 2026)
+- Alquiler en Dosquebradas (Colombia) vs Escobar (Argentina): Escobar (Argentina) es 2,8 veces más caro en dólares (diciembre de 2026)
+Todos los estudios de datos sobre Dosquebradas
+
+## También buscan en Dosquebradas
+
+- Servientrega, Dosquebradas: apartamentos y casas en venta
+- Terra, Dosquebradas: apartamentos en venta
+- Andino, Dosquebradas: apartamentos en arriendo y venta
+- Area Metropolitana, Dosquebradas: apartamentos y casas en venta
+- Azul, Dosquebradas: apartamentos y casas en arriendo y venta
+## Arriendos en Dosquebradas
+
+- Apartamentos en arriendo en Dosquebradas
+- Arriendos en Dosquebradas
+- Apartaestudios en arriendo en Dosquebradas
+- Casas en arriendo en Dosquebradas
+- Arriendo directo con el dueño en Dosquebradas, sin inmobiliaria
+- Casas en arriendo en Dosquebradas directamente con el dueño
+- Arriendos económicos en Dosquebradas
+## Arriendos económicos en Dosquebradas, al 27 de diciembre
+
+- Apartamento de 3 habitaciones en arriendo en La Pradera: $1.800.000
+- Apartamento de 3 habitaciones en arriendo en Santa Mónica Santa Mónica: $1.900.000
+- Apartamento de 3 habitaciones en arriendo en Santa Mónica Santa Mónica: $1.800.000
+- Apartamento de 3 habitaciones en arriendo en Santa Mónica Santa Mónica: $1.950.000
+- Apartamento de 3 habitaciones en arriendo en Santa Mónica Santa Mónica: $1.980.000
+- Apartamento de 3 habitaciones en arriendo en Campestre a: $1.150.000
+- Apartamento de 3 habitaciones en arriendo en La Pradera: $1.450.000
+- Apartamento de 3 habitaciones en arriendo en La Pradera: $1.600.000
+- Apartamento de 3 habitaciones en arriendo en La Pradera: $1.700.000
+- Apartamento de 3 habitaciones en arriendo en El Progreso: $1.500.000
