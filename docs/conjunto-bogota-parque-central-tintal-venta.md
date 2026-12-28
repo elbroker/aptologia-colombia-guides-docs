@@ -1,0 +1,95 @@
+---
+title: "Apartamentos en venta en Parque Central Tintal, Bogotá: 7"
+description: "7 apartamentos en venta en Parque Central Tintal, Bogotá al 27 de diciembre de 2026: mediana $195 millones. Con fotos, barrio y precio de cada uno."
+---
+
+# Apartamentos en venta en Parque Central Tintal, Bogotá: 7
+
+*7 apartamentos en venta en Parque Central Tintal, Bogotá al 27 de diciembre de 2026: mediana $195 millones. Con fotos, barrio y precio de cada uno.*
+
+Según Aptología, 7 apartamentos en venta en Parque Central Tintal, Bogotá al 27 de diciembre de 2026: mediana $195 millones. ([Apartamentos en venta en Parque Central Tintal, Bogotá: 7](https://www.aptologia.com/conjunto/bogota/parque-central-tintal/venta))
+
+← Apartamentos en venta en Bogotá
+
+## Apartamentos en venta en Parque Central Tintal, Bogotá
+
+Al 27 de diciembre de 2026 hay 7 apartamentos en venta en Parque Central Tintal, Bogotá. La mediana es $195 millones y la mitad pide entre $170 millones y $200 millones. En toda Bogotá, contando todos los avisos con esas características, la mediana es $680 millones. Datos del 27 de diciembre de 2026.
+
+Los más recientes: $170.000.000, 2 habitaciones, 2 baños, 39 m², estrato 2, zona de ropas en Tierra Buena; $195.000.000, 3 habitaciones, 1 baño, 52 m², más $179.807 de administración al mes, estrato 2, primer piso, ascensor, vista, vigilancia 24 horas en Calandaima; $170.000.000, 2 habitaciones, 2 baños, 47 m², estrato 2, gimnasio, ascensor, zona de ropas en Tierra Buena.
+
+## Avisos recientes en Parque Central Tintal, Bogotá
+
+6 de los 7, los más nuevos primero.
+
+- $170.000.000Tierra Buena2 hab. · 2 baños · 39 m²Estrato 2, zona de ropasContactar
+- $195.000.000Calandaima3 hab. · 1 baño · 52 m²Más $179.807 de administración al mes, estrato 2, primer piso, ascensor, vista, vigilancia 24 horasContactar
+- $170.000.000Tierra Buena2 hab. · 2 baños · 47 m²Estrato 2, gimnasio, ascensor, zona de ropasContactar
+- $200.000.000Tierra Buena3 hab. · 2 baños · 53 m²Más $153.000 de administración al mes, gimnasio, ascensor, vigilancia 24 horas, zona de ropasContactar
+- $170.000.000Tierra Buena2 hab. · 2 baños · 52 m²Estrato 2, gimnasio, ascensor, zona de ropasContactar
+- $195.000.000Tierra Buena3 hab. · 50 m²Gimnasio, ascensor, vigilancia 24 horas, zona de BBQ, zona de ropasContactar
+## Más de Parque Central Tintal
+
+- Parque Central Tintal: precios y datos del conjunto
+- Otros en venta cerca de Parque Central Tintal
+## Preguntas frecuentes
+
+### ¿Cuántos apartamentos en venta hay en Parque Central Tintal, Bogotá?
+
+Al 27 de diciembre de 2026 hay 7.
+
+### ¿Cuánto cuesta comprar un apartamento en Parque Central Tintal, Bogotá?
+
+Entre los apartamentos, la mediana es $195 millones; la mitad pide entre $170 millones y $200 millones, al 27 de diciembre de 2026.
+
+## Cómo se calculó
+
+Aptologia lee a diario los avisos de los portales inmobiliarios de Colombia y cuenta cada inmueble una sola vez. Un aviso entra aquí cuando su texto nombra este conjunto; puede haber errores. Es el precio que se pide, no el de la firma. Para citar: Aptologia, apartamentos en venta en Parque Central Tintal, Bogotá, 27 de diciembre de 2026. https://www.aptologia.com/conjunto/bogota/parque-central-tintal/venta
+
+## Estudios sobre Bogotá
+
+- Arriendo en Bogotá (Colombia): precio mediano $ 3.125.000 al mes y $ 44.701 por m² (diciembre de 2026)
+- Arriendo en Bogotá (Colombia): Ciudad-bolivar es el barrio más barato ($ 1.705.000) y Chico-alto el más caro ($ 7.427.500) (diciembre de 2026)
+- Rentabilidad bruta del arriendo en Bogotá (Colombia): 8,2 % al año (diciembre de 2026)
+- Arriendo en Bogotá (Colombia) semana a semana: la mediana bajó 22,8 % desde el 29 de octubre (diciembre de 2026)
+- Arriendo en Bogotá (Colombia) cuesta 1,78 salarios mínimos al mes (diciembre de 2026)
+- ¿Qué tan desiguales son los precios de arriendo en Bogotá (Colombia)? Gini de 0,16 y el m² del 10 % más caro vale 2,0 veces el del 10 % más barato (diciembre de 2026)
+- Arriendo en Bogotá (Colombia) por número de habitaciones: de $ 1.910.000 (estudio o 1 habitación) a $ 5.765.000 (4 o más habitaciones) (diciembre de 2026)
+- Venta en Bogotá (Colombia): con ascensor el m² cuesta 2,1 % más (diciembre de 2026)
+Todos los estudios de datos sobre Bogotá
+
+## También buscan en Bogotá
+
+- Okapi, Bogotá: apartamentos en venta
+- Open C60, Bogotá: apartamentos en venta
+- Origami, Bogotá: apartamentos en venta
+- Ospina Perez, Bogotá: casas en venta
+- Palo, Bogotá: apartamentos y casas en arriendo y venta
+## Arriendos en Bogotá
+
+- Apartamentos en arriendo en Bogotá
+- Arriendos en Bogotá
+- Apartaestudios en arriendo en Bogotá
+- Casas en arriendo en Bogotá
+- Arriendo directo con el dueño en Bogotá, sin inmobiliaria
+- Casas en arriendo en Bogotá directamente con el dueño
+- Apartaestudios en Bogotá directo con el dueño
+## Por zona de Bogotá
+
+- Apartamentos en arriendo en Usme, Bogotá
+- Apartamentos en arriendo en Bosa, Bogotá
+- Apartaestudios en arriendo en Bosa, Bogotá
+- Apartamentos en arriendo en Rafael Uribe Uribe, Bogotá
+- Apartaestudios en arriendo en Rafael Uribe Uribe, Bogotá
+- Apartamentos en arriendo en Usaquen, Bogotá
+## Arriendos económicos en Bogotá, al 27 de diciembre
+
+- Apartaestudio en arriendo en Chapinero: $1.650.000
+- Apartaestudio en arriendo en Las Nieves: $1.500.000
+- Apartaestudio en arriendo en Barrios Unidos: $1.900.000
+- Apartaestudio en arriendo en Gran America: $1.200.000
+- Apartaestudio en arriendo en La Candelaria: $1.450.000
+- Apartaestudio en arriendo en Chapinero: $1.800.000
+- Apartaestudio en arriendo en Hayuelos Sur: $1.250.000
+- Apartaestudio en arriendo en Autopista Muzu: $1.560.000
+- Apartamento de 2 habitaciones en arriendo en El Recodo: $950.000
+- Apartamento de 3 habitaciones en arriendo en Chapinero Alto: $850.000
