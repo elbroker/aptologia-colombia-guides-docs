@@ -1,0 +1,162 @@
+---
+title: "Condominio Praderas de Portugal: 1 apartamento en venta desde $3,5 mil millones | Ginebra"
+description: "Condominio Praderas de Portugal en Ginebra: 1 en venta (mediana $3,5 mil millones). Dónde queda, m² frente al barrio, mascotas, parqueadero y administ"
+---
+
+# Condominio Praderas de Portugal: 1 apartamento en venta desde $3,5 mil millones | Ginebra
+
+*Condominio Praderas de Portugal en Ginebra: 1 en venta (mediana $3,5 mil millones). Dónde queda, m² frente al barrio, mascotas, parqueadero y administració*
+
+Según Aptología, condominio Praderas de Portugal en Ginebra: 1 en venta (mediana $3,5 mil millones). ([Condominio Praderas de Portugal: 1 apartamento en venta desde $3,5 mil millones | Ginebra](https://www.aptologia.com/conjunto/ginebra/praderas-de-portugal))
+
+← Conjuntos y edificios en Ginebra
+
+## Condominio Praderas de Portugal, Ginebra
+
+Condominio Praderas de Portugal queda en Ginebra. El 17 de diciembre había 1 inmueble publicado que lo nombran: 1 en venta, a una mediana de $3,5 mil millones.
+
+$3,5 mil millonesventa mediana800 m²área típica, 6 hab.Estrato 3el que declaran los avisos
+
+De 1 avisos vivos el 17 de diciembre de 2026, sin repetidos entre portales. En Aptologia los vemos desde el 15 de octubre de 2026.
+
+## En venta en Condominio Praderas de Portugal al 17 de diciembre
+
+1/6$3.500.000.0006 hab · 800 m²Contactar
+
+## ¿Cuánto pagarías al mes si compras en Condominio Praderas de Portugal?
+
+Valor de la vivienda$Cuota inicial%$1.050.000.000. Referencia: 30 %.Tipo de viviendaPlazoModalidadTasa efectiva anual% E.A.Referencia, no oficial. Cámbiala por la que te ofrezca el banco.Cuota mensual, con seguros$29.943.381
+
+$28.234.214 de crédito + $1.709.167 de seguros aproximados (vida e incendio/terremoto).
+
+| Te prestan | $2.450.000.000 |
+| --- | --- |
+| Pagas en total (sin seguros) | $6.776.211.375 |
+| De eso, intereses | $4.326.211.375 |
+| Ingreso del hogar que necesitas (cuota ≤ 30 %) | $99.811.269 |
+
+### Tabla de amortización, por años
+
+| Año | Cuota del año | Pagado | Debes |
+| --- | --- | --- | --- |
+| 1 | $28.234.214 | $338,8 M | $2.421,5 M |
+| 5 | $28.234.214 | $1.694,1 M | $2.263,2 M |
+| 10 | $28.234.214 | $3.388,1 M | $1.911,3 M |
+| 15 | $28.234.214 | $5.082,2 M | $1.248,5 M |
+| 20 | $28.234.214 | $6.776,2 M | $0 M |
+
+M = millones. Sin seguros.En pesos la cuota es igual todos los meses.
+
+## ¿Tienes un apartamento en Condominio Praderas de Portugal?
+
+¿Cuánto se arrienda o vale el tuyo? Calcúlalo con los avisos de Condominio Praderas de Portugal y de su barrio, o publícalo gratis para que quien busca aquí lo vea.
+
+¿Cuánto se arrienda el tuyo? →Publica tu apartamento gratis →
+
+## Dónde queda Condominio Praderas de Portugal
+
+Condominio Praderas de Portugal queda en Ginebra, estrato 3. Toda la ciudad: apartamentos en arriendo en Ginebra.
+
+Ubicación aproximada, de la mediana de los avisos que lo nombran.
+
+### Ver ubicación aproximada en el mapa (Ginebra)
+
+Ubicación aproximada (unos 100 m), no la dirección exacta. Abrir en Google Maps
+
+## Condominio Praderas de Portugal en gráficas
+
+Condominio Praderas de Portugal: datos del 17 de diciembre. Fuente: Aptologia. © Aptologia. Si usas esta imagen, cita a Aptologia con un enlace a esta página.
+
+## Conjuntos y edificios vecinos
+
+- Condominio Hacienda Portugal · a 400 m
+- Conjunto Residencial Camino Real Yl · a 2,6 km · 2 avisos al 17 de diciembre
+- Urbanización La Perla · a 2,6 km · 1 avisos al 17 de diciembre
+Demanda · últimos 90 días
+
+Sé el primero en decir qué buscas en Ginebra
+
+Son personas que publicaron en Aptologia qué vivienda buscan. Los dueños y las inmobiliarias las ven y les escriben.
+
+Publica lo que buscas
+
+## Lo más buscado en Ginebra
+
+- Edificio panorama calle 26
+- Uribienes sabaneta
+- Viña del mar la estrella
+- Caribe plaza 1
+- Naranjo 1
+- Conjunto caminos del portal
+- Conjunto residencial foretti ciudad hayuelos
+- Conjunto pinar de novalena
+- Condominio vallarta
+- Arriendo teusaquillo
+- Ikona 167 precios
+- Conjunto bonavista 2
+- Unidad avellaneda
+- Conjunto residencial squadra
+- Conjunto residencial ciudadela real envigado
+- Bienco Inmobiliaria
+- Portal de la flora
+- Grupo inmobiliario punto alto
+- Escala imobiliaria
+- Arrendamientos la 99
+Avísame cuando salga algo en Condominio Praderas de Portugal
+
+Te mandamos los avisos nuevos de esta búsqueda cada mañana. Gratis, sin cuenta.
+
+Listo. Cada mañana te escribimos si salen avisos nuevos con esta búsqueda. Te puedes dar de baja con un clic.
+
+Revisa el correo e inténtalo otra vez.
+
+## ¿Buscas en Condominio Praderas de Portugal o cerca?
+
+Revisamos los avisos de todas las inmobiliarias y dueños directos y te mandamos los que encajan con lo que buscas.
+
+Buscar mi apartamento
+
+## Vivir en un conjunto
+
+Las reglas las pone la Ley 675 de 2001 y, dentro de ella, el reglamento de propiedad horizontal de el condominio Praderas de Portugal.
+
+Ley 675 de 2001 en resumen →¿Quién paga la administración? →Calculadora de la cuota de administración →Mascotas en el conjunto →
+
+## Comentarios de vecinos sobre Condominio Praderas de Portugal
+
+Todavía no hay comentarios publicados.
+
+## Preguntas frecuentes
+
+### ¿Dónde queda Condominio Praderas de Portugal?
+
+Condominio Praderas de Portugal queda en Ginebra, en estrato 3. La ubicación sale de los avisos que lo nombran: es aproximada, no la portería.
+
+### ¿Cuánto vale un apartamento en Condominio Praderas de Portugal?
+
+La mediana de los avisos de venta es $3,5 mil millones, unos $4.380.000 por metro cuadrado. Es precio pedido, no de cierre: se suele negociar.
+
+### ¿Qué estrato es Condominio Praderas de Portugal?
+
+Los avisos lo declaran casi siempre en estrato 3.
+
+### ¿Hay apartamentos disponibles al 17 de diciembre en Condominio Praderas de Portugal?
+
+Sí: 1 publicados al 17 de diciembre (1 en venta), de 1 anunciantes distintos. Los tienes abajo.
+
+Aptologia no administra ni representa a el condominio Praderas de Portugal: contamos los avisos públicos de portales e inmobiliarias que lo nombran. Para trámites del conjunto, la administración y la portería.
+
+Todos los conjuntos en Ginebra →Buscar otro conjunto por nombre →Arriendos en Ginebra →
+
+Fuente de los precios: avisos publicados que Aptologia revisa a diario.
+
+Fuentes oficiales: Ley 675 de 2001 (propiedad horizontal) · DANE, estratificación socioeconómica · Banco de la República, Índice de Precios de la Vivienda Usada (IPVU) · DANE, Índice de Precios al Consumidor (IPC)
+
+Todos los barrios de Ginebra, con sus conjuntos e inmuebles
+
+## Arriendos económicos en Ginebra, al 27 de diciembre
+
+- Casa de 3 habitaciones en arriendo: $1.400.000
+- Casa de 3 habitaciones en arriendo en Altos de Ginebra: $1.200.000
+- Casa de 3 habitaciones en arriendo: $1.750.000
+- Casa de 3 habitaciones en arriendo: $1.750.000
