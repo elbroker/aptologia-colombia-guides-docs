@@ -1,0 +1,107 @@
+---
+title: "COP 8,000,000 in Neiva: Equivalent Salary in Itagüí"
+description: "To live in Itagüí the way COP 8,000,000 a month lets you live in Neiva, you need about COP 8,150,000 (US$2,400) a month, before taxes."
+---
+
+# COP 8,000,000 in Neiva: Equivalent Salary in Itagüí
+
+*To live in Itagüí the way COP 8,000,000 a month lets you live in Neiva, you need about COP 8,150,000 (US$2,400) a month, before taxes.*
+
+According to Aptologia, to live in Itagüí the way COP 8,000,000 a month lets you live in Neiva, you need about COP 8,150,000 (US$2,400) a month, before taxes. ([COP 8,000,000 in Neiva: Equivalent Salary in Itagüí](https://www.aptologia.com/en/colombia/salary-equivalent/8000000-pesos-in-neiva/itagui))
+
+## COP 8,000,000 a month in Neiva: what is it worth in Itagüí?
+
+To live in Itagüí the way COP 8,000,000 a month lets you live in Neiva, you need about COP 8,150,000 (US$2,400) a month, before taxes.
+
+Monthly salary in pesosCurrent cityNew city
+
+COP 8,150,000 a month
+
+to live the same way in the new city, before taxes.
+
+## What that salary means in Itagüí
+
+| Compared with | Amount | The salary is |
+| --- | --- | --- |
+| Median rent | COP 2,600,000 (US$760) | rent takes 32% |
+| 2026 minimum wage | COP 1,750,905 | 4.7 times |
+| Average income per person | COP 1,998,104 | 4.1 times |
+| Basic cost per person | COP 600,972 | 13.6 times |
+
+## The same Neiva salary in other cities
+
+| City | Equals, a month | Median rent |
+| --- | --- | --- |
+| Bogotá | COP 8,950,000 | COP 2,800,000 |
+| Medellín | COP 8,150,000 | COP 4,200,000 |
+| Cali | COP 6,950,000 | COP 1,900,000 |
+| Barranquilla | COP 6,750,000 | COP 2,800,000 |
+| Cartagena | COP 7,100,000 | COP 3,500,000 |
+| Bucaramanga | COP 9,100,000 | COP 2,500,000 |
+| Santa Marta | COP 6,650,000 | COP 2,500,000 |
+| Pereira | COP 8,000,000 | COP 3,200,000 |
+| Manizales | COP 7,450,000 | COP 1,800,000 |
+| Armenia | COP 8,000,000 | COP 2,000,000 |
+| Cúcuta | COP 6,750,000 | COP 1,450,000 |
+| Ibagué | COP 7,550,000 | COP 1,200,000 |
+| Villavicencio | COP 7,200,000 | COP 1,900,000 |
+| Montería | COP 6,650,000 | COP 2,200,000 |
+| Sincelejo | COP 6,450,000 | COP 2,200,000 |
+| Pasto | COP 7,800,000 | COP 1,800,000 |
+| Popayán | COP 8,350,000 | COP 2,000,000 |
+| Tunja | COP 8,400,000 | COP 1,300,000 |
+| Envigado | COP 8,150,000 | COP 4,500,000 |
+| Sabaneta | COP 8,150,000 | COP 3,000,000 |
+| Bello | COP 8,150,000 | COP 1,875,000 |
+| La Estrella | COP 8,150,000 | COP 2,500,000 |
+| Copacabana | COP 8,150,000 | COP 1,700,000 |
+| Floridablanca | COP 9,100,000 | COP 2,451,000 |
+| Girón | COP 9,100,000 | COP 1,100,000 |
+| Piedecuesta | COP 9,100,000 | COP 1,200,000 |
+| Dosquebradas | COP 8,000,000 | COP 1,700,000 |
+| Soledad | COP 6,750,000 | COP 850,000 |
+| Yumbo | COP 6,950,000 | COP 1,250,000 |
+| Los Patios | COP 6,750,000 | COP 1,800,000 |
+| Villa del Rosario | COP 6,750,000 | COP 1,000,000 |
+
+## Other salaries from Neiva to Itagüí
+
+| In Neiva, a month | In Itagüí, a month |
+| --- | --- |
+| COP 2,000,000 | COP 2,050,000 |
+| COP 3,000,000 | COP 3,050,000 |
+| COP 4,000,000 | COP 4,050,000 |
+| COP 5,000,000 | COP 5,100,000 |
+| COP 6,000,000 | COP 6,100,000 |
+| COP 8,000,000 | COP 8,150,000 |
+| COP 10,000,000 | COP 10,200,000 |
+| COP 12,000,000 | COP 12,200,000 |
+| COP 15,000,000 | COP 15,300,000 |
+| COP 20,000,000 | COP 20,400,000 |
+| COP 30,000,000 | COP 30,600,000 |
+
+## Related
+
+Compare Neiva and ItagüíThe other way: Itagüí to NeivaCompare two citiesSalary equivalentLiving in Colombia on dollarsCost of living in ColombiaMore housing dataEn español
+
+## Frequently asked questions
+
+### How is it calculated?
+
+The salary is divided by the price level of Neiva and multiplied by that of Itagüí. It is not a currency exchange: it is what it costs to buy the same things. Taxes and social contributions are not included.
+
+### Is it enough to rent in Itagüí?
+
+It is tight: the median rent takes 32% of that salary, above the 30% usually recommended.
+
+## Sources
+
+Equivalents are calculated by Aptologia from these figures, at 2025 prices. They are a guide: your own spending may differ.
+
+- DANE, monetary poverty line by city, 2025: the minimum a person needs each month for food and other basics, housing included. Used here to measure how prices differ between Colombian cities; neighboring towns carry the value of their metro area.
+- Colombian rents: median of unfurnished listings seen by Aptologia, as of December 2, 2026. These are asking rents, and areas with more supply, often the pricier ones, weigh more.
+- DANE, household income per person, 2025.
+- US dollar at COP 3,403, market rate of December 26, 2026.
+## How to cite this
+
+Aptologia (December 2026). COP 8,000,000 a month in Neiva: what is it worth in Itagüí? https://www.aptologia.com/en/colombia/salary-equivalent/8000000-pesos-in-neiva/itagui
