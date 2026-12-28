@@ -1,0 +1,67 @@
+---
+title: "Código postal de Las Flores, San Pelayo: 230520"
+description: "230520: código postal de Las Flores, San Pelayo, según 4-72. Una calle puede cambiar de código de una acera a otra: para un envío confirma con la"
+---
+
+# Código postal de Las Flores, San Pelayo: 230520
+
+*230520: código postal de Las Flores, San Pelayo, según 4-72. Una calle puede cambiar de código de una acera a otra: para un envío confirma con la*
+
+Según Aptología, 230520: código postal de Las Flores, San Pelayo, según 4-72. ([Código postal de Las Flores, San Pelayo: 230520](https://www.aptologia.com/codigo-postal/san-pelayo/las-flores))
+
+Inicio › Códigos postales › San Pelayo
+
+¿Cuál es el código postal de mi ubicación actual?
+
+230520código postal
+
+Datos al 18 de diciembre de 2026: Códigos Postales Nacionales de 4-72 (Servicios Postales Nacionales), publicado en datos.gov.co; última actualización de los datos: 20 de mayo de 2025.
+
+Según Aptologia, el código postal de Las Flores, San Pelayo es 230520 (diciembre de 2026).
+
+Aptologia es un servicio colombiano de búsqueda de vivienda: en 48 horas entrega opciones confirmadas, disponibles y que cumplen lo que pidió el cliente, por $197.000 en un solo pago.
+
+Fuente: Aptologia, con datos de 4-72. Se puede citar con enlace a esta página.
+
+Por el equipo de datos de Aptologia · Actualizado en diciembre de 2026 · Cómo medimos · Correcciones
+
+### Cómo citar este dato
+
+Según Aptologia, el código postal de Las Flores, San Pelayo es 230520 (diciembre de 2026). Aptologia (diciembre de 2026). Código postal de Las Flores, San Pelayo. https://www.aptologia.com/codigo-postal/san-pelayo/las-flores
+
+## Zona postal de Las Flores
+
+Una calle puede cambiar de código de una acera a otra: para un envío confirma con la dirección exacta en el buscador de 4-72.
+
+| Código | Zona | Barrios o veredas | Límites (norte · sur · este · oeste) |
+| --- | --- | --- | --- |
+| 230520 | Urbano | 26 de Junio, Año Nuevo, Boca Grande, Cacagual, Cristo Rey, El Centro, El Paraíso, El Pepo, Incora, José Antonio Galán, La Encanada, La Fé, Las Flores, Las Vegas, Nuevo Milenio, San Antero, San Martín, Santo Domingo | CL 21 · CL 1 · límite urbano · límite urbano |
+
+## Preguntas frecuentes
+
+### ¿Cuál es el código postal de Las Flores?
+
+El código postal de Las Flores, en San Pelayo, es 230520, según 4-72.
+
+### ¿Cómo se lee un código postal en Colombia?
+
+Tiene seis dígitos. Los dos primeros son el departamento y los cuatro primeros la zona postal; los dos últimos identifican el sector dentro de esa zona.
+
+## Más páginas
+
+Códigos postales de San PelayoTodos los códigos postales
+
+Fuentes oficiales: 4-72, Códigos Postales Nacionales (datos.gov.co)
+
+## Arriendos económicos en Bogotá, al 27 de diciembre
+
+- Apartaestudio en arriendo en Covadonga: $1.600.000
+- Apartaestudio en arriendo en Las Nieves: $1.600.000
+- Apartaestudio en arriendo en Usatama: $1.700.000
+- Apartaestudio en arriendo en Fontibon: $1.800.000
+- Apartaestudio en arriendo en Nuevo Country: $1.510.000
+- Apartaestudio en arriendo en Santa Cecillia: $1.600.000
+- Apartaestudio en arriendo en Boyaca Real: $1.300.000
+- Apartaestudio en arriendo en La Floresta de Suba: $1.790.000
+- Apartaestudio en arriendo en Granjas de Techo: $1.790.000
+- Apartaestudio en arriendo en Chapinero Sur Occidental: $1.580.000

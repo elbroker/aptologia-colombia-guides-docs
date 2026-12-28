@@ -1,0 +1,97 @@
+---
+title: "Código postal de 12 de Octubre, Sampues: 705070 (mapa y vecinos)"
+description: "El código postal de 12 de Octubre, en Sampues, es 705070, según 4-72. Mapa, barrios vecinos con su código y arriendos en 12 de"
+---
+
+# Código postal de 12 de Octubre, Sampues: 705070 (mapa y vecinos)
+
+*El código postal de 12 de Octubre, en Sampues, es 705070, según 4-72. Mapa, barrios vecinos con su código y arriendos en 12 de*
+
+Según Aptología, el código postal de 12 de Octubre, en Sampues, es 705070, según 4-72. ([Aptología](https://www.aptologia.com/codigo-postal/sampues/12-de-octubre))
+
+Inicio › Códigos postales › Sampues
+
+## Código postal de 12 de Octubre, Sampues
+
+¿Cuál es el código postal de mi ubicación actual?
+
+705070código postal
+
+Datos al 18 de diciembre de 2026: Códigos Postales Nacionales de 4-72 (Servicios Postales Nacionales), publicado en datos.gov.co; última actualización de los datos: 20 de mayo de 2025.
+
+Según Aptologia, el código postal de 12 de Octubre, Sampues es 705070 (mapa y vecinos) (diciembre de 2026).
+
+Aptologia es un servicio colombiano de búsqueda de vivienda: en 48 horas entrega opciones confirmadas, disponibles y que cumplen lo que pidió el cliente, por $197.000 en un solo pago.
+
+Fuente: Aptologia, con datos de 4-72. Se puede citar con enlace a esta página.
+
+Por el equipo de datos de Aptologia · Actualizado en diciembre de 2026 · Cómo medimos · Correcciones
+
+### Cómo citar este dato
+
+Según Aptologia, el código postal de 12 de Octubre, Sampues es 705070 (mapa y vecinos) (diciembre de 2026). Aptologia (diciembre de 2026). Código postal de 12 de Octubre, Sampues. https://www.aptologia.com/codigo-postal/sampues/12-de-octubre
+
+## Zona postal de 12 de Octubre
+
+El código postal de 12 de Octubre, en Sampues, es 705070, según 4-72.
+
+Una calle puede cambiar de código de una acera a otra: para un envío confirma con la dirección exacta en el buscador de 4-72.
+
+| Código | Zona | Barrios o veredas | Límites (norte · sur · este · oeste) |
+| --- | --- | --- | --- |
+| 705070 | Urbano | 12 de Octubre, 7 de Agosto, 9 de Marzo, Balcones Del Río, Barranquillita, El Campano, El Carmen, Fátima, Gustavo Dajer, La Balsa, La Palma, Las Colinas, Las Flores, Las Mercedes, Millán Vargas, Pera Alonso, Sampumas, San José, San Juan de Dios, Santa Mart | límite urbano · límite urbano · límite urbano · límite urbano |
+
+## Barrios vecinos de 12 de Octubre
+
+Comparten zona postal:
+
+| Barrio | Código |
+| --- | --- |
+| 7 de Agosto | 705070 |
+| 9 de Marzo | 705070 |
+| Balcones del Río | 705070 |
+| Barranquillita | 705070 |
+| El Campano | 705070 |
+| El Carmen | 705070 |
+| Fátima | 705070 |
+| Gustavo Dajer | 705070 |
+| La Balsa | 705070 |
+| La Palma | 705070 |
+| Las Colinas | 705070 |
+| Las Flores | 705070 |
+| Las Mercedes | 705070 |
+| Millán Vargas | 705070 |
+| Pera Alonso | 705070 |
+| Sampumas | 705070 |
+| San José | 705070 |
+| San Juan de Dios | 705070 |
+| Santa Mart | 705070 |
+
+## Preguntas frecuentes
+
+### ¿Cuál es el código postal de 12 de Octubre?
+
+El código postal de 12 de Octubre, en Sampues, es 705070, según 4-72.
+
+### ¿Cómo se lee un código postal en Colombia?
+
+Tiene seis dígitos. Los dos primeros son el departamento y los cuatro primeros la zona postal; los dos últimos identifican el sector dentro de esa zona.
+
+## Más páginas
+
+Códigos postales de SampuesVer 12 de Octubre, Sampues en el mapaTodos los códigos postales
+
+Fuentes oficiales: 4-72, Códigos Postales Nacionales (datos.gov.co)
+
+## Arriendos económicos en Bogotá, al 27 de diciembre
+
+- Apartaestudio en arriendo en Barrios Unidos: $1.900.000
+- Apartaestudio en arriendo en Chapinero: $1.400.000
+- Apartaestudio en arriendo en Chapinero: $1.700.000
+- Apartaestudio en arriendo en La Castellana: $1.360.000
+- Apartaestudio en arriendo en Ricaurte: $1.400.000
+- Apartaestudio en arriendo en La Patria: $1.400.000
+- Apartaestudio en arriendo en Alfonso Lopez: $1.600.000
+- Apartaestudio en arriendo en El Recuerdo: $1.700.000
+- Apartaestudio en arriendo en Barrios Unidos: $1.500.000
+- Apartaestudio en arriendo en Campin: $1.350.000
