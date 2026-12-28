@@ -1,0 +1,94 @@
+---
+title: "Apartamentos en arriendo en Plaza 96, Bogotá: 3"
+description: "3 apartamentos en arriendo en Plaza 96, Bogotá al 27 de diciembre de 2026: mediana $4.810.000 al mes. Con fotos, barrio y precio de cada uno."
+---
+
+# Apartamentos en arriendo en Plaza 96, Bogotá: 3
+
+*3 apartamentos en arriendo en Plaza 96, Bogotá al 27 de diciembre de 2026: mediana $4.810.000 al mes. Con fotos, barrio y precio de cada uno.*
+
+Según Aptología, 3 apartamentos en arriendo en Plaza 96, Bogotá al 27 de diciembre de 2026: mediana $4.810.000 al mes. ([Aptología](https://www.aptologia.com/conjunto/bogota/plaza-96/arriendo))
+
+← Apartamentos en arriendo en Bogotá
+
+## Apartamentos en arriendo en Plaza 96, Bogotá
+
+Arriendos en Bogotá
+
+Al 27 de diciembre de 2026 hay 3 apartamentos en arriendo en Plaza 96, Bogotá. La mediana es $4.810.000 al mes y la mitad pide entre $3.500.000 y $5.050.000. En toda Bogotá, contando todos los avisos con esas características, la mediana es $3.100.000. Datos del 27 de diciembre de 2026.
+
+Los más recientes: $5.048.000 al mes, 2 habitaciones, 2 baños, 88 m² en Chico; $4.806.223 al mes, 2 habitaciones, 2 baños, 86 m², más $921.000 de administración, 1 parqueadero, estrato 6, acepta mascotas, balcón, gimnasio, vista, vigilancia 24 horas, depósito o cuarto útil, cocina abierta, zona de BBQ, vestier en Chicò Norte; $3.500.000 al mes, 1 habitación, 1 baño, 53 m², 1 parqueadero, estrato 6, acepta mascotas, balcón, gimnasio, vista, vigilancia 24 horas, depósito o cuarto útil, cocina abierta, zona de BBQ, zona de ropas en Chicò Norte.
+
+## Avisos recientes en Plaza 96, Bogotá
+
+3 de los 3, los más nuevos primero.
+
+- $5.048.000 al mesChico2 hab. · 2 baños · 88 m²Contactar
+- $4.806.223 al mesChicò Norte2 hab. · 2 baños · 86 m²Más $921.000 de administración, 1 parqueadero, estrato 6, acepta mascotas, balcón, gimnasio, vista, vigilancia 24 horas, depósito o cuarto útil, cocina abierta, zona de BBQ, vestierContactar
+- $3.500.000 al mesChicò Norte1 hab. · 1 baño · 53 m²1 parqueadero, estrato 6, acepta mascotas, balcón, gimnasio, vista, vigilancia 24 horas, depósito o cuarto útil, cocina abierta, zona de BBQ, zona de ropasContactar
+## Más de Plaza 96
+
+- Plaza 96: precios y datos del conjunto
+- Otros en arriendo cerca de Plaza 96
+## Preguntas frecuentes
+
+### ¿Cuántos apartamentos en arriendo hay en Plaza 96, Bogotá?
+
+Al 27 de diciembre de 2026 hay 3.
+
+### ¿Cuánto cuesta arrendar un apartamento en Plaza 96, Bogotá?
+
+Entre los apartamentos, la mediana es $4.810.000 al mes; la mitad pide entre $3.500.000 y $5.050.000, al 27 de diciembre de 2026.
+
+## Cómo se calculó
+
+Aptologia lee a diario los avisos de los portales inmobiliarios de Colombia y cuenta cada inmueble una sola vez. Un aviso entra aquí cuando su texto nombra este conjunto; puede haber errores. Es el precio que se pide, no el de la firma. Para citar: Aptologia, apartamentos en arriendo en Plaza 96, Bogotá, 27 de diciembre de 2026. https://www.aptologia.com/conjunto/bogota/plaza-96/arriendo
+
+## Estudios sobre Bogotá
+
+- Arriendo en Bogotá (Colombia): precio mediano $ 3.125.000 al mes y $ 44.701 por m² (diciembre de 2026)
+- Arriendo en Bogotá (Colombia): Ciudad-bolivar es el barrio más barato ($ 1.705.000) y Chico-alto el más caro ($ 7.427.500) (diciembre de 2026)
+- Rentabilidad bruta del arriendo en Bogotá (Colombia): 8,2 % al año (diciembre de 2026)
+- Arriendo en Bogotá (Colombia) semana a semana: la mediana bajó 22,8 % desde el 29 de octubre (diciembre de 2026)
+- Arriendo en Bogotá (Colombia) cuesta 1,78 salarios mínimos al mes (diciembre de 2026)
+- ¿Qué tan desiguales son los precios de arriendo en Bogotá (Colombia)? Gini de 0,16 y el m² del 10 % más caro vale 2,0 veces el del 10 % más barato (diciembre de 2026)
+- Arriendo en Bogotá (Colombia) por número de habitaciones: de $ 1.910.000 (estudio o 1 habitación) a $ 5.765.000 (4 o más habitaciones) (diciembre de 2026)
+- Venta en Bogotá (Colombia): con ascensor el m² cuesta 2,1 % más (diciembre de 2026)
+Todos los estudios de datos sobre Bogotá
+
+## También buscan en Bogotá
+
+- Apartamentos en arriendo con parqueadero en Hipotecho, Bogotá
+- Apartamentos en arriendo directo con el dueño en Hipotecho, Bogotá
+- Apartamentos en arriendo en Hogar Geriatrico, Bogotá
+- Apartamentos en arriendo en Hunza, Bogotá
+- Apartamentos en arriendo en Iberia, Bogotá
+## Arriendos en Bogotá
+
+- Apartamentos en arriendo en Bogotá
+- Arriendos en Bogotá
+- Apartaestudios en arriendo en Bogotá
+- Casas en arriendo en Bogotá
+- Arriendo directo con el dueño en Bogotá, sin inmobiliaria
+- Casas en arriendo en Bogotá directamente con el dueño
+- Apartaestudios en Bogotá directo con el dueño
+## Por zona de Bogotá
+
+- Casas en arriendo en Bogotá norte
+- Apartaestudios en arriendo en Bogotá norte
+- Apartamentos en arriendo en Bogotá occidente
+- Casas en arriendo en Bogotá occidente
+- Apartaestudios en arriendo en Bogotá occidente
+- Apartamentos en arriendo en Bogotá centro
+## Arriendos económicos en Bogotá, al 27 de diciembre
+
+- Apartaestudio en arriendo en Avenida el Dorado: $1.630.000
+- Apartaestudio en arriendo en Puente Aranda: $1.400.000
+- Apartaestudio en arriendo en Chico Norte: $1.760.000
+- Apartaestudio en arriendo en El Lago: $1.590.000
+- Apartaestudio en arriendo en Chapinero: $1.150.000
+- Apartaestudio en arriendo en Hayuelos: $1.500.000
+- Apartaestudio en arriendo en Fontibon: $1.600.000
+- Apartaestudio en arriendo en Chapinero: $1.850.000
+- Apartaestudio en arriendo en Engativá: $1.100.000
+- Apartaestudio en arriendo en Fontibon: $1.800.000
