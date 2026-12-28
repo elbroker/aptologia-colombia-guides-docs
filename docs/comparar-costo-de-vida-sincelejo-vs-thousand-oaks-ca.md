@@ -1,0 +1,108 @@
+---
+title: "Sincelejo o Thousand Oaks, CA: comparar costo de vida 2026"
+description: "Vivir en Sincelejo cuesta 61 % menos que en Thousand Oaks, CA. Lo que pagas con US$5.000 al mes en Thousand Oaks cuesta unos $6.550.000 (US$1.950) en "
+---
+
+# Sincelejo o Thousand Oaks, CA: comparar costo de vida 2026
+
+*Vivir en Sincelejo cuesta 61 % menos que en Thousand Oaks, CA. Lo que pagas con US$5.000 al mes en Thousand Oaks cuesta unos $6.550.000 (US$1.950) en Sincelejo.*
+
+Según Aptología, vivir en Sincelejo cuesta 61 % menos que en Thousand Oaks, CA. ([Aptología](https://www.aptologia.com/comparar-costo-de-vida/sincelejo-vs-thousand-oaks-ca))
+
+## Costo de vida en Sincelejo y en Thousand Oaks, CA: comparación
+
+Vivir en Sincelejo cuesta 61 % menos que en Thousand Oaks, CA. Lo que pagas con US$5.000 al mes en Thousand Oaks cuesta unos $6.550.000 (US$1.950) en Sincelejo.
+
+Sueldo al año en dólaresCiudad de hoyCiudad nueva
+
+$6.550.000 al mes
+
+para vivir igual en la ciudad nueva, antes de impuestos.
+
+## Lado a lado
+
+|  | Sincelejo | Thousand Oaks, CA |
+| --- | --- | --- |
+| Precios (promedio de EE. UU. = 100) | 44 | 113 |
+| Arriendo mediano al mes |  | US$2.999 |
+| La mitad de los arriendos está entre |  | – |
+| Ingreso |  |  |
+
+## De Thousand Oaks a Sincelejo: qué sueldo necesitas
+
+| Sueldo al año en Thousand Oaks | Al mes en Sincelejo | En dólares |
+| --- | --- | --- |
+| US$30.000 | $3.300.000 | US$970 |
+| US$40.000 | $4.400.000 | US$1.300 |
+| US$50.000 | $5.500.000 | US$1.600 |
+| US$60.000 | $6.550.000 | US$1.950 |
+| US$70.000 | $7.650.000 | US$2.250 |
+| US$75.000 | $8.200.000 | US$2.400 |
+| US$80.000 | $8.750.000 | US$2.550 |
+| US$90.000 | $9.850.000 | US$2.900 |
+| US$100.000 | $11.000.000 | US$3.200 |
+| US$120.000 | $13.100.000 | US$3.850 |
+| US$150.000 | $16.400.000 | US$4.850 |
+| US$200.000 | $21.900.000 | US$6.450 |
+
+## De Sincelejo a Thousand Oaks: qué sueldo necesitas
+
+| Sueldo al mes en Sincelejo | Al año en Thousand Oaks |
+| --- | --- |
+| $2.000.000 | US$18.500 |
+| $3.000.000 | US$27.500 |
+| $4.000.000 | US$36.500 |
+| $5.000.000 | US$45.500 |
+| $6.000.000 | US$55.000 |
+| $8.000.000 | US$73.000 |
+| $10.000.000 | US$91.500 |
+| $12.000.000 | US$109.500 |
+| $15.000.000 | US$137.000 |
+| $20.000.000 | US$182.500 |
+| $30.000.000 | US$274.000 |
+
+## Sincelejo frente a otras ciudades de EE. UU.
+
+Nueva York, NYLos Ángeles, CAChicago, ILHouston, TXPhoenix, AZFiladelfia, PASan Antonio, TXSan Diego, CADallas, TXSan Jose, CAAustin, TXJacksonville, FLFort Worth, TXColumbus, OHCharlotte, NCIndianapolis, INSan Francisco, CASeattle, WADenver, COOklahoma City, OKNashville, TNWashington, DCEl Paso, TXBoston, MA
+
+## Sincelejo y más ciudades de CA
+
+Los Ángeles, CASan Diego, CASan Jose, CASan Francisco, CAFresno, CASacramento, CALong Beach, CAOakland, CABakersfield, CAAnaheim, CAStockton, CARiverside, CA
+
+## Thousand Oaks frente a otras ciudades de Colombia
+
+BogotáMedellínCaliBarranquillaCartagenaBucaramangaSanta MartaPereiraManizalesArmeniaCúcutaIbaguéVillavicencioMonteríaNeivaPastoPopayánTunjaEnvigadoSabanetaItagüíBelloLa EstrellaCopacabanaFloridablancaGirónPiedecuestaDosquebradasSoledadYumboLos PatiosVilla del Rosario
+
+## Relacionado
+
+Vivir en Sincelejo con US$2.000Comparar dos ciudadesSueldo equivalenteVivir en Colombia con dólaresCosto de vida en ColombiaMás datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Es más barato vivir en Sincelejo que en Thousand Oaks?
+
+Sí. Con el dólar a $3.403, los mismos gastos cuestan 61 % menos en Sincelejo.
+
+### ¿Cuánto cuesta el arriendo en Sincelejo y en Thousand Oaks?
+
+El arriendo mediano es $2.200.000 (US$650) al mes en Sincelejo y US$2.999 en Thousand Oaks: 78 % menos en Sincelejo.
+
+### ¿Con cuánto se vive en Thousand Oaks como con $5.000.000 en Sincelejo?
+
+Con unos US$45.500 al año antes de impuestos.
+
+## De dónde sale
+
+Las equivalencias son un cálculo de Aptologia con estas cifras, a precios de 2025. Son una guía: tus gastos pueden ser distintos.
+
+- Banco Mundial, poder de compra del consumo de los hogares en Colombia, 2025.
+- DANE, línea de pobreza monetaria por ciudad, 2025: lo mínimo que necesita una persona al mes para comida y otros gastos básicos, incluida la vivienda. Se usa para medir cuánto cambian los precios entre ciudades de Colombia; los municipios vecinos llevan el valor de su área metropolitana.
+- Oficina de Análisis Económico de EE. UU., nivel de precios por área metropolitana, 2024.
+- Arriendos de Colombia: mediana de los avisos sin amoblar vistos por Aptologia, al 2 de diciembre de 2026. Son precios pedidos y pesan más los barrios con más oferta, que suelen ser los más caros.
+- Rentas de EE. UU.: mediana de los avisos vistos por Aptologia en diciembre de 2026; donde hay pocos, la renta que pagan los inquilinos según el Censo.
+- DANE, ingreso por persona del hogar, 2025.
+- Oficina del Censo de EE. UU., encuesta ACS 2020–2024: ingreso del hogar.
+- Dólar a $3.403, tasa de mercado del 26 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Costo de vida en Sincelejo y en Thousand Oaks, CA: comparación. https://www.aptologia.com/comparar-costo-de-vida/sincelejo-vs-thousand-oaks-ca
