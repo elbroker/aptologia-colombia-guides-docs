@@ -1,0 +1,308 @@
+---
+title: "Edificio Portal del Parque: 2 apartamentos en arriendo desde $4.000.000 | El Portal, Envigado"
+description: "Edificio Portal del Parque en El Portal, Envigado: sin avisos publicados al 27 de diciembre. Dónde queda, m² frente al barrio, mascotas, parqueadero y"
+---
+
+# Edificio Portal del Parque: 2 apartamentos en arriendo desde $4.000.000 | El Portal, Envigado
+
+*Edificio Portal del Parque en El Portal, Envigado: sin avisos publicados al 27 de diciembre. Dónde queda, m² frente al barrio, mascotas, parqueadero y admi*
+
+Según Aptología, edificio Portal del Parque en El Portal, Envigado: sin avisos publicados al 27 de diciembre. (https://www.aptologia.com/conjunto/envigado/portal-del-parque)
+
+← Conjuntos y edificios en Envigado
+
+## Edificio Portal del Parque, El Portal, Envigado
+
+## Avisos en Edificio Portal del Parque al 27 de diciembre
+
+Al 27 de diciembre hay 1 aviso: 1 en arriendo (mediana $4.500.000 al mes).
+
+- Apartamento en arriendo: $4.500.000 al mes, 3 habitaciones, 110 m².
+Para amoblarlo: qué cabe en 110 m² · qué cama cabe en la alcoba · lista para estrenar
+
+Edificio Portal del Parque queda en el barrio El Portal de Envigado. Al 27 de diciembre hay 1 aviso: 1 en arriendo (mediana $4.500.000 al mes).
+
+$4.000.000arriendo mediano al mes110 m²área típica, 3 hab.Estrato 4el que declaran los avisos
+
+✓ Nombre confirmado por 3 anunciantes distintos
+
+De 2 avisos vivos el 18 de diciembre de 2026, sin repetidos entre portales. En Aptologia los vemos desde el 6 de noviembre de 2026.
+
+## Ficha técnica de Edificio Portal del Parque
+
+| Estrato | 4 |
+| --- | --- |
+| Parqueadero | en el 100 % de los avisos |
+| Zonas comunes | gimnasio |
+| Área típica | 110 m², 3 hab. |
+
+De los avisos que lo nombran y de registros públicos. Lo confirma la administración.
+
+## Apartamentos en arriendo en Edificio Portal del Parque al 18 de diciembre
+
+$4.500.0003 hab · 110 m²Contactar$4.000.0003 hab · 110 m²Contactar
+
+## Cómo han cambiado los precios en Edificio Portal del Parque
+
+Ninguno de los 3 avisos de Edificio Portal del Parque a los que les seguimos el precio lo ha bajado.
+
+Mediana del precio pedido cada mes (entre paréntesis, cuántos inmuebles distintos), con los cambios de precio que registramos en cada aviso. Precio pedido, no de cierre.
+
+## Edificio Portal del Parque en datos
+
+100 %de los avisos con parqueadero
+
+Según sus avisos tiene gimnasio (lo dicen al menos el 20 % de los 3 avisos que lo nombran).
+
+## Edificio Portal del Parque frente al barrio El Portal
+
+|  | Edificio Portal del Parque | El Portal | Diferencia |
+| --- | --- | --- | --- |
+| Arriendo mediano | $4.000.000 | $4.000.000 | igual |
+| Arriendo por m² | $36.000 | $41.000 | -12 % |
+
+Medianas de los avisos del conjunto y del barrio (precio pedido).
+
+## Qué hay cerca de Edificio Portal del Parque
+
+- Colegio: Institución Educativa Manuel Uribe ángel, a unos 50 m en línea recta
+- Hospital o clínica: Clínica Santa Gertrudis, a unos 900 m en línea recta
+- Parque: Parque Urbano El Dorado, a unos 600 m en línea recta
+- Supermercado: Éxito Envigado Centro, a unos 350 m en línea recta
+- Universidad: Universidad Cooperativa de Colombia, a unos 350 m en línea recta
+- Centro comercial: Viva Envigado, a unos 750 m en línea recta
+## ¿Tienes un apartamento en Edificio Portal del Parque?
+
+Aquí se piden unos $4.000.000 al mes de mediana. ¿Cuánto se arrienda o vale el tuyo? Calcúlalo con los avisos de Edificio Portal del Parque y de su barrio, o publícalo gratis para que quien busca aquí lo vea.
+
+¿Cuánto se arrienda el tuyo? →Publica tu apartamento gratis →
+
+## Historial de avisos en Edificio Portal del Parque: últimos 3 años
+
+Los 1 avisos de arriendo y venta que nombraron Edificio Portal del Parque en los últimos 3 años.
+
+| Periodo | Operación | Inmueble | Piso | Precio | Días publicado | Estado |
+| --- | --- | --- | --- | --- | --- | --- |
+| 26 de noviembre de 2026 → 30 de noviembre de 2026 | Arriendo | apartamento, 3 hab, 110 m² | — | $4.500.000 ($41.000/m²) | 5 | Disponible |
+
+## Dónde queda Edificio Portal del Parque
+
+Edificio Portal del Parque queda en el barrio El Portal de Envigado, estrato 4. Para comparar con el resto del barrio: arriendos en El Portal y ventas en El Portal · mediana $850.000.000. Toda la ciudad: apartamentos en arriendo en Envigado · mediana $4.200.000.
+
+Ubicación aproximada, de la mediana de los avisos que lo nombran.
+
+### Ver ubicación aproximada en el mapa (El Portal, Envigado)
+
+Ubicación aproximada (unos 100 m), no la dirección exacta. Abrir en Google Maps
+
+## El Portal en datos oficiales
+
+Cifras públicas del DANE, el ICFES, el IDEAM, MinTIC y las alcaldías, asignadas a El Portal por cercanía al centro de sus avisos: son aproximadas y no siguen el límite oficial del barrio.
+
+### Quién vive en El Portal
+
+En el censo de 2018, las 3 manzanas más cercanas al centro de El Portal tenían 353 habitantes en 148 hogares y 168 viviendas. El 81% de las viviendas tenía internet y el 80%, gas natural. El 62% de los habitantes había hecho estudios técnicos, universitarios o de posgrado.
+
+Estrato 20,7%Estrato 42,7%Estrato 592%Estrato 64,8%
+
+### Colegios cerca y su puntaje Saber 11
+
+- Colegio Teresiano (privado): 309,3 puntos, a 1000 m
+- Unidad Educativa San Marcos (privado): 306,2 puntos, a 300 m
+- Liceo Francisco Restrepo Molina (privado): 284,5 puntos, a 650 m
+- Institucion Educativa Alejandro Velez Barrientos (oficial): 279,6 puntos, a 600 m
+- Institucion Educativa San Vicente de Paul (oficial): 276,5 puntos, a 1,5 km
+Puntaje global promedio de sus estudiantes en Saber 11 de 2022 (ICFES). Distancia en línea recta desde el centro del barrio.
+
+### Calidad del aire
+
+La estación de calidad del aire más cercana (Hospital Manuel Uribe, de AMVA, a 1,1 km) midió en 2025 un promedio de 13,5 µg/m³ de PM2.5 (material particulado fino). La norma colombiana anual es 25 µg/m³ y la guía de la OMS, 5. Calidad del aire en Envigado →
+
+### Internet en el estrato 4
+
+En Envigado, los hogares de estrato 4 tienen 17.331 conexiones fijas a internet; el 40% es por fibra óptica y el 60% por cable (HFC), según MinTIC (segundo trimestre de 2026). Internet por estrato en Envigado →
+
+Fuentes de este bloque: DANE, Censo Nacional de Población y Vivienda 2018 por manzana (uso libre citando al DANE) · ICFES, resultados Saber 11 (datos.gov.co, CC BY-SA 4.0) · © colaboradores de OpenStreetMap (ODbL 1.0) · IDEAM, calidad del aire por estación (datos.gov.co, CC BY-SA 4.0) · Resolución 2254 de 2017, MinAmbiente (norma de calidad del aire) · MinTIC, accesos fijos a internet por municipio, estrato y tecnología (datos.gov.co, CC BY-SA 4.0)
+
+## El Portal: verde, ruido y riesgo
+
+### Parques y árboles
+
+A menos de 500 m del centro de El Portal hay 2,2 hectáreas de parques en 4 parques: 2,6 m² por habitante para las 8.626 personas que viven en ese radio (la meta nacional de espacio público es 15 m²). Los más grandes: Parque de los Urapanes (3.407 m², a 250 m), Parque Barrio San Marcos (1.816 m², a 200 m).
+
+Barrios más verdes de Envigado →
+
+Cifras públicas asignadas a El Portal por cercanía al centro de sus avisos: son aproximadas y no siguen el límite oficial del barrio.
+
+Fuentes de este bloque: © colaboradores de OpenStreetMap, parques y jardines (ODbL 1.0, extracto de Geofabrik) · DANE, Censo Nacional de Población y Vivienda 2018 por manzana
+
+## Edificio Portal del Parque en gráficas
+
+Edificio Portal del Parque: datos del 18 de diciembre. Fuente: Aptologia. © Aptologia. Si usas esta imagen, cita a Aptologia con un enlace a esta página.
+
+## Conjuntos y edificios vecinos
+
+- Edificio Manantiales, Alcala
+- Torres de Alcal, Alcala
+- Urbanización Porton de Alcala, Alcala · a 100 m
+- Edificio La Riviera, Alcala · a 200 m
+- Conjunto Residencial Milan Condominio 4, Alcala · a 200 m
+- Conjunto Residencial Milán Condominio 1, Alcala · a 200 m
+- Conjunto Residencial Milán Condominio 3, Alcala · a 200 m
+- Unidad Residencial Palmar de las Vegas · a 300 m · 2 avisos · arriendo $5.000.000
+Apartamentos disponibles al 18 de diciembre en El Portal · Apartamentos hasta $8.000.000 en El Portal (184 al 18 de diciembre) · Apartamentos hasta $6.000.000 en El Portal (164 al 18 de diciembre) · Apartamentos de 3 habitaciones o más en El Portal (156 al 18 de diciembre)
+
+Demanda · últimos 90 días
+
+Sé de los primeros en decir qué buscas en El Portal
+
+Son personas que publicaron en Aptologia qué vivienda buscan. Los dueños y las inmobiliarias las ven y les escriben.
+
+Publica lo que buscas
+
+## Conjuntos y edificios en El Portal, Envigado
+
+Urbanización Urapanes · Conjunto Residencial Edificios Portal Del Valle · Edificio Sauces de la Concha · Edificio Boreal · Conjunto Residencial El Portal del Cerro, · Unidad Residencial Palmar de las Vegas · Conjunto Residencial Luna Verde · Unidad Residencial Foretti · Edificio Aires del Portal · Urbanización Portal del Norte · Edificio Vegas del Exito
+
+Todos los conjuntos y edificios de Envigado →
+
+## Lo más buscado en Envigado
+
+- G actual propiedad raiz
+- Complex las vegas envigado
+- Urbanización camino de cumbres
+- García propiedades
+- Inmobiliaria J Uribe
+- Urbanización Orinoco de la Cuenca
+- Urbanización Sendero Fresco
+- Urbanización Ceiba de la Calleja
+- Urbanización Camino Verde de los Naranjos
+- Artiko apartamentos
+- Arrendamientos colombia
+- Urbanización las palmeras
+- Rincon del bosque envigado
+- Unidad biocity grand
+- En cantidad
+- Prointegral
+- Maxibienes arrendamientos
+- Loma de los mesa envigado
+- Cuadra por cuadra
+- Vittrio apartamentos
+## Más búsquedas en Envigado
+
+- Arriendo primer piso en Escobero
+- Conviene arrendar o comprar en Loma del Esmeraldal
+- Apartaestudios en arriendo de 1,2 millones en Envigado
+- Inmobiliarias en Loma Benedictinos
+- Inmobiliarias en Bosques de Zuñiga
+- Inmobiliarias en Otraparte
+- Venta en Envigado Loma de los Mesa
+- Venta en El Trianon Envigado
+- Venta en Avenida las Vegas
+- Precios de arriendo en Centro
+- Precios de arriendo en Alto de Misael
+- Arriendo en Cumbres: 2 habitaciones amoblado
+Lo más buscado en Envigado →
+
+Avísame cuando salga algo en Edificio Portal del Parque
+
+Te mandamos los avisos nuevos de esta búsqueda cada mañana. Gratis, sin cuenta.
+
+Listo. Cada mañana te escribimos si salen avisos nuevos con esta búsqueda. Te puedes dar de baja con un clic.
+
+Revisa el correo e inténtalo otra vez.
+
+## ¿Buscas en Edificio Portal del Parque o cerca?
+
+Revisamos los avisos de todas las inmobiliarias y dueños directos y te mandamos los que encajan con lo que buscas.
+
+Buscar mi apartamento
+
+## Vivir en un conjunto
+
+Las reglas las pone la Ley 675 de 2001 y, dentro de ella, el reglamento de propiedad horizontal de el edificio Portal del Parque.
+
+Ley 675 de 2001 en resumen →¿Quién paga la administración? →Calculadora de la cuota de administración →Mascotas en el conjunto →
+
+## Comentarios de vecinos sobre Edificio Portal del Parque
+
+Todavía no hay comentarios publicados.
+
+## Preguntas frecuentes
+
+### ¿Dónde queda Edificio Portal del Parque?
+
+Edificio Portal del Parque queda en el barrio El Portal de Envigado, en estrato 4. La ubicación sale de los avisos que lo nombran: es aproximada, no la portería.
+
+### ¿Cuánto cuesta el arriendo en Edificio Portal del Parque?
+
+El canon mediano de los 2 avisos de arriendo es $4.000.000 al mes, para 110 m² típicos. Revisa si la administración va incluida: cada aviso lo dice distinto.
+
+### ¿Qué estrato es Edificio Portal del Parque?
+
+Los avisos lo declaran casi siempre en estrato 4.
+
+### ¿Edificio Portal del Parque tiene parqueadero?
+
+2 de 2 avisos que lo dicen traen al menos un parqueadero (100 %).
+
+### ¿Hay apartamentos disponibles en Edificio Portal del Parque?
+
+Al 27 de diciembre hay 1 aviso: 1 en arriendo (mediana $4.500.000 al mes).
+
+### ¿Qué zonas comunes tiene Edificio Portal del Parque?
+
+Según los avisos que lo nombran: gimnasio. Confírmalo con la administración: los avisos lo describen, no lo certifican.
+
+### ¿Qué hay cerca de Edificio Portal del Parque?
+
+colegio Institución Educativa Manuel Uribe ángel a unos 50 m; hospital o clínica Clínica Santa Gertrudis a unos 900 m; parque Parque Urbano El Dorado a unos 600 m; supermercado Éxito Envigado Centro a unos 350 m (en línea recta).
+
+Aptologia no administra ni representa a el edificio Portal del Parque: contamos los avisos públicos de portales e inmobiliarias que lo nombran. Para trámites del conjunto, la administración y la portería.
+
+¿Cómo es vivir en El Portal? →Apartamentos en arriendo en El Portal →Todos los conjuntos en Envigado →Buscar otro conjunto por nombre →Arriendos en Envigado →
+
+Fuente de los precios: avisos publicados que Aptologia revisa a diario.
+
+Fuentes oficiales: Ley 675 de 2001 (propiedad horizontal) · DANE, estratificación socioeconómica · DANE, Índice de Precios al Consumidor (IPC)
+
+Datos: DANE; planes de ordenamiento municipales.
+
+Todos los barrios de Envigado, con sus conjuntos e inmuebles
+
+## Apartamentos en arriendo en Portal del Parque hoy
+
+1 aviso vigente al 27 de diciembre de 2026.
+
+- Apartamento de 3 habitaciones, 110 m²: $4.500.000 al mes · balcón
+## Mismo nombre, otras ciudades
+
+- Conjuntos llamados Portal
+## También buscan en Envigado
+
+- Orense, Envigado: apartamentos en arriendo
+- Otra Parte, Envigado: apartamentos y casas en arriendo y venta
+- Pontevedra, Envigado: apartamentos y casas en arriendo y venta
+- Portal de la Sierra, Envigado: apartamentos en arriendo y venta
+- Primavera, Envigado: apartamentos y casas en arriendo y venta
+## Arriendos en Envigado
+
+- Apartamentos en arriendo en Envigado
+- Arriendos en Envigado
+- Apartaestudios en arriendo en Envigado
+- Casas en arriendo en Envigado
+- Arriendo directo con el dueño en Envigado, sin inmobiliaria
+- Casas en arriendo en Envigado directamente con el dueño
+- Apartaestudios en Envigado directo con el dueño
+## Arriendos económicos en Envigado, al 27 de diciembre
+
+- Apartamento de 3 habitaciones en arriendo: $2.100.000
+- Apartamento de 2 habitaciones en arriendo: $2.100.000
+- Apartamento de 3 habitaciones en arriendo: $2.600.000
+- Apartamento de 2 habitaciones en arriendo: $2.600.000
+- Apartamento de 1 habitación en arriendo: $2.100.000
+- Apartamento de 3 habitaciones en arriendo: $2.400.000
+- Apartamento de 3 habitaciones en arriendo: $2.400.000
+- Apartamento de 3 habitaciones en arriendo: $2.450.000
+- Apartamento de 2 habitaciones en arriendo: $2.350.000
+- Apartamento de 3 habitaciones en arriendo: $2.300.000

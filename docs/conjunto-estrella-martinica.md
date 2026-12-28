@@ -1,0 +1,211 @@
+---
+title: "Urbanización Martinica, La Aldea Estrella: arriendos, precios y preguntas"
+description: "Urbanización Martinica en La Aldea, Estrella: dónde queda, precios de los últimos avisos y conjuntos vecinos con apartamentos disponibles al 3 de novi"
+---
+
+# Urbanización Martinica, La Aldea Estrella: arriendos, precios y preguntas
+
+*Urbanización Martinica en La Aldea, Estrella: dónde queda, precios de los últimos avisos y conjuntos vecinos con apartamentos disponibles al 3 de noviembre*
+
+Según Aptología, urbanización Martinica en La Aldea, Estrella: dónde queda, precios de los últimos avisos y conjuntos vecinos con apartamentos disponibles al 3 de noviembre ([Aptología](https://www.aptologia.com/conjunto/estrella/martinica))
+
+← Conjuntos y edificios en Estrella
+
+## Urbanización Martinica, La Aldea, Estrella
+
+## Avisos en Urbanización Martinica al 27 de diciembre
+
+Al 27 de diciembre no vemos avisos publicados que nombren Urbanización Martinica. Aptologia revisa los portales cada día.
+
+Para amoblarlo: qué cabe en 55 m² · qué cama cabe en la alcoba · lista para estrenar
+
+Urbanización Martinica queda en el barrio La Aldea de Estrella. El 3 de noviembre no vemos avisos publicados que lo nombren; los últimos se vieron el 3 de noviembre de 2026, con un arriendo mediano de $1.850.000 y una venta mediana de $560 millones.
+
+$1.850.000arriendo mediano al mes$560 millonesventa mediana59 m²área típica, 2 hab.Estrato 3el que declaran los avisos
+
+De los avisos vistos hasta el 3 de noviembre de 2026, sin repetidos entre portales. En Aptologia los vemos desde el 3 de noviembre de 2026.
+
+## ¿Cuánto pagarías al mes si compras en Urbanización Martinica?
+
+Valor de la vivienda$Cuota inicial%$168.000.000. Referencia: 30 %.Tipo de viviendaPlazoModalidadTasa efectiva anual% E.A.Referencia, no oficial. Cámbiala por la que te ofrezca el banco.Cuota mensual, con seguros$4.790.941
+
+$4.517.474 de crédito + $273.467 de seguros aproximados (vida e incendio/terremoto).
+
+| Te prestan | $392.000.000 |
+| --- | --- |
+| Pagas en total (sin seguros) | $1.084.193.820 |
+| De eso, intereses | $692.193.820 |
+| Ingreso del hogar que necesitas (cuota ≤ 30 %) | $15.969.803 |
+
+### Tabla de amortización, por años
+
+| Año | Cuota del año | Pagado | Debes |
+| --- | --- | --- | --- |
+| 1 | $4.517.474 | $54,2 M | $387,4 M |
+| 5 | $4.517.474 | $271 M | $362,1 M |
+| 10 | $4.517.474 | $542,1 M | $305,8 M |
+| 15 | $4.517.474 | $813,1 M | $199,8 M |
+| 20 | $4.517.474 | $1.084,2 M | $0 M |
+
+M = millones. Sin seguros.En pesos la cuota es igual todos los meses.
+
+## ¿Tienes un apartamento en Urbanización Martinica?
+
+Aquí se piden unos $1.850.000 al mes de mediana. ¿Cuánto se arrienda o vale el tuyo? Calcúlalo con los avisos de Urbanización Martinica y de su barrio, o publícalo gratis para que quien busca aquí lo vea.
+
+¿Cuánto se arrienda el tuyo? →Publica tu apartamento gratis →
+
+## Dónde queda Urbanización Martinica
+
+Urbanización Martinica queda en el barrio La Aldea de Estrella, estrato 3. Para comparar con el resto del barrio: arriendos en La Aldea y ventas en La Aldea. Toda la ciudad: apartamentos en arriendo en Estrella.
+
+Ubicación aproximada, de la mediana de los avisos que lo nombran.
+
+### Ver ubicación aproximada en el mapa (La Aldea, Estrella)
+
+Ubicación aproximada (unos 100 m), no la dirección exacta. Abrir en Google Maps
+
+## Conjuntos y edificios vecinos
+
+- Unidad Residencial Fantasía · a 200 m
+- Unidad Residencial Quinta Estrella · a 300 m
+- Unidad Residencial Heliconias, Ancon San Martin · a 300 m
+- Unidad Residencial Arboleda de la Estrella · a 300 m
+- Urbanización Sendero del Bosque · a 400 m
+- Urbanización Romazino, Las Brisas · a 700 m
+- Unidad Residencial Pitriza, Las Brisas · a 800 m
+- Unidad Residencial Nizza, Toledo · a 1,1 km · 2 avisos · arriendo $2.900.000
+Demanda · últimos 90 días
+
+Sé de los primeros en decir qué buscas en La Aldea
+
+Son personas que publicaron en Aptologia qué vivienda buscan. Los dueños y las inmobiliarias las ven y les escriben.
+
+Publica lo que buscas
+
+## Conjuntos y edificios en La Aldea, Estrella
+
+Unidad Residencial Sierra Morena
+
+Todos los conjuntos y edificios de Estrella →
+
+## Lo más buscado en Estrella
+
+- Conjunto residencial santelmo bogotá
+- Conjunto paso llano 2
+- Balcones de granada 3
+- Los arboles niquia
+- Arriendos en corredor ferreo del sur
+- Conjunto residencial altos del semillero
+- Estación fontibón
+- Direccion ventus tunja
+- Conjunto residencial mirador de san carlos
+- Conjunto florida de la sierra
+- Engativa
+- Arriendos en fontibon
+- Conjunto amaro
+- Conjunto residencial la palma 1
+- Portal de los abetos
+- Entre verde conjunto residencial
+- Edificio cigarras
+- Epicasa propiedad raiz
+- Conjunto guacamaya
+- Conjunto origami
+Avísame cuando salga algo en Urbanización Martinica
+
+Te mandamos los avisos nuevos de esta búsqueda cada mañana. Gratis, sin cuenta.
+
+Listo. Cada mañana te escribimos si salen avisos nuevos con esta búsqueda. Te puedes dar de baja con un clic.
+
+Revisa el correo e inténtalo otra vez.
+
+## ¿Buscas en Urbanización Martinica o cerca?
+
+Revisamos los avisos de todas las inmobiliarias y dueños directos y te mandamos los que encajan con lo que buscas.
+
+Buscar mi apartamento
+
+## Vivir en un conjunto
+
+Las reglas las pone la Ley 675 de 2001 y, dentro de ella, el reglamento de propiedad horizontal de la urbanización Martinica.
+
+Ley 675 de 2001 en resumen →¿Quién paga la administración? →Calculadora de la cuota de administración →Mascotas en el conjunto →
+
+## Comentarios de vecinos sobre Urbanización Martinica
+
+Todavía no hay comentarios publicados.
+
+## Preguntas frecuentes
+
+### ¿Dónde queda Urbanización Martinica?
+
+Urbanización Martinica queda en el barrio La Aldea de Estrella, en estrato 3. La ubicación sale de los avisos que lo nombran: es aproximada, no la portería.
+
+### ¿Cuánto cuesta el arriendo en Urbanización Martinica?
+
+El canon mediano de los últimos avisos de arriendo es $1.850.000 al mes, para 59 m² típicos. Revisa si la administración va incluida: cada aviso lo dice distinto.
+
+### ¿Cuánto vale un apartamento en Urbanización Martinica?
+
+La mediana de los avisos de venta es $560 millones, unos $8.360.000 por metro cuadrado. Es precio pedido, no de cierre: se suele negociar.
+
+### ¿Qué estrato es Urbanización Martinica?
+
+Los avisos lo declaran casi siempre en estrato 3.
+
+### ¿Hay apartamentos disponibles en Urbanización Martinica?
+
+Al 27 de diciembre no vemos avisos publicados que lo nombren. Los conjuntos vecinos, más abajo en la página, pueden tener opciones.
+
+Aptologia no administra ni representa a la urbanización Martinica: contamos los avisos públicos de portales e inmobiliarias que lo nombran. Para trámites del conjunto, la administración y la portería.
+
+¿Cómo es vivir en La Aldea? →Apartamentos en arriendo en La Aldea →Todos los conjuntos en Estrella →Buscar otro conjunto por nombre →Arriendos en Estrella →
+
+Fuente de los precios: avisos publicados que Aptologia revisa a diario.
+
+Fuentes oficiales: Ley 675 de 2001 (propiedad horizontal) · DANE, estratificación socioeconómica · DANE, Índice de Precios al Consumidor (IPC)
+
+Datos: DANE; planes de ordenamiento municipales.
+
+## Los más cercanos a Urbanización Martinica en venta
+
+- Apartamento de 2 habitaciones en venta, 60 m²: $330.000.000 (a 150 m) · 2 baños
+- Apartamento en venta, 87 m²: $520.000.000 (a 250 m) · 2 baños, más $600.000 de administración al mes, 1 parqueadero, estrato 4, piso alto, piscina, gimnasio, vista, cocina abierta, zona de BBQ
+- Apartamento de 3 habitaciones en venta, 85 m²: $350.000.000 (a 450 m) · 2 baños, 1 parqueadero, estrato 3, depósito o cuarto útil
+- Apartamento de 2 habitaciones en venta, 62 m²: $476.000.000 (a 450 m) · 2 baños, para estrenar
+- Apartamento de 2 habitaciones en venta, 62 m²: $478.500.000 (a 450 m) · 2 baños, para estrenar, vista
+- Apartamento de 2 habitaciones en venta, 67 m²: $515.000.000 (a 450 m) · 2 baños, para estrenar
+- Apartamento de 2 habitaciones en venta, 61 m²: $469.500.000 (a 450 m) · 2 baños, para estrenar
+- Apartamento de 2 habitaciones en venta, 66 m²: $400.000.000 (a 450 m) · 2 baños, más $230.000 de administración al mes, 1 parqueadero, estrato 3, piso alto, directo con el dueño
+- Apartamento de 3 habitaciones en venta, 68 m²: $600.000.000 (a 450 m) · 2 baños, más $360.000 de administración al mes, 1 parqueadero, estrato 4, primer piso, piscina, gimnasio, ascensor
+- Apartamento de 3 habitaciones en venta, 115 m²: $350.000.000 (a 450 m) · 2 baños, estrato 4
+- Apartamento de 2 habitaciones en venta, 68 m²: $450.000.000 (a 450 m) · 1 baño, 1 parqueadero, estrato 4, piso alto
+- Apartamento de 3 habitaciones en venta, 75 m²: $540.000.000 (a 450 m) · 2 baños, 1 parqueadero, estrato 4
+## Apartamentos en venta cerca de Urbanización Martinica
+
+- Todos los de la zona (35)
+- Apartamentos de 2 habitaciones hasta $400 millones en venta (9)
+- Apartamentos de 2 habitaciones en venta (19)
+- Apartamentos de 3 o más habitaciones en venta (15)
+- Apartamentos de 2 habitaciones a 15 minutos a pie o menos en venta (12)
+- Apartamentos de 3 o más habitaciones con parqueadero en venta (12)
+- Apartamentos hasta $400 millones en venta (12)
+- Apartamentos de 3 o más habitaciones de estrato 4 en venta (11)
+- Apartamentos de 2 habitaciones a 10 minutos a pie o menos en venta (10)
+- Apartamentos hasta $350 millones en venta (9)
+- Apartamentos de 2 habitaciones con parqueadero en venta (8)
+- Apartamentos de 2 habitaciones de estrato 3 en venta (8)
+- Apartamentos con parqueadero en venta (21)
+## También buscan en Estrella
+
+- Apartamentos en arriendo en Suramérica, Estrella
+## Arriendos en Estrella
+
+- Apartamentos en venta en Estrella
+- Casas en venta en Estrella
+## Arriendos económicos en Estrella, al 27 de diciembre
+
+- Apartamento de 3 habitaciones en arriendo en La Ferreria: $2.400.000
+- Apartamento de 2 habitaciones en arriendo en La Ferreria: $2.300.000
+- Apartamento de 2 habitaciones en arriendo en San Agustín Suramerica: $2.500.000
+- Apartamento de 2 habitaciones en arriendo en La Ferreria: $2.300.000
