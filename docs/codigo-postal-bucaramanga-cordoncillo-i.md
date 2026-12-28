@@ -1,0 +1,97 @@
+---
+title: "Código postal de Cordoncillo I, Bucaramanga: 680005 y mapa"
+description: "El código postal de Cordoncillo I, en Bucaramanga, es 680005, según 4-72. Mapa, barrios vecinos con su código y arriendos en Cordoncillo"
+---
+
+# Código postal de Cordoncillo I, Bucaramanga: 680005 y mapa
+
+*El código postal de Cordoncillo I, en Bucaramanga, es 680005, según 4-72. Mapa, barrios vecinos con su código y arriendos en Cordoncillo*
+
+Según Aptología, el código postal de Cordoncillo I, en Bucaramanga, es 680005, según 4-72. ([Aptología](https://www.aptologia.com/codigo-postal/bucaramanga/cordoncillo-i))
+
+Inicio › Códigos postales › Bucaramanga
+
+## Código postal de Cordoncillo I, Bucaramanga
+
+¿Cuál es el código postal de mi ubicación actual?
+
+680005código postal
+
+Datos al 18 de diciembre de 2026: Códigos Postales Nacionales de 4-72 (Servicios Postales Nacionales), publicado en datos.gov.co; última actualización de los datos: 20 de mayo de 2025.
+
+Según Aptologia, el código postal de Cordoncillo I, Bucaramanga es 680005 y mapa (diciembre de 2026).
+
+Aptologia es un servicio colombiano de búsqueda de vivienda: en 48 horas entrega opciones confirmadas, disponibles y que cumplen lo que pidió el cliente, por $197.000 en un solo pago.
+
+Fuente: Aptologia, con datos de 4-72. Se puede citar con enlace a esta página.
+
+Por el equipo de datos de Aptologia · Actualizado en diciembre de 2026 · Cómo medimos · Correcciones
+
+### Cómo citar este dato
+
+Según Aptologia, el código postal de Cordoncillo I, Bucaramanga es 680005 y mapa (diciembre de 2026). Aptologia (diciembre de 2026). Código postal de Cordoncillo I, Bucaramanga. https://www.aptologia.com/codigo-postal/bucaramanga/cordoncillo-i
+
+Apartamentos en arriendo en BucaramangaApartamentos en venta en Bucaramanga
+
+## Zona postal de Cordoncillo I
+
+El código postal de Cordoncillo I, en Bucaramanga, es 680005, según 4-72.
+
+Una calle puede cambiar de código de una acera a otra: para un envío confirma con la dirección exacta en el buscador de 4-72.
+
+| Código | Zona | Barrios o veredas | Límites (norte · sur · este · oeste) |
+| --- | --- | --- | --- |
+| 680005 | Urbano | Aeropuerto, Balconcitos, Bucaramanga, Ciudadela Real de Minas, Colombia, Conalvivienda, Cordoncillo, Cordoncillo I, Estoraques, Fundadores Arco Iris, Granada Sur, La Ceiba, La Victoria, Las Margaritas, Los Canelos, Los Héroes, Manzanares, Monte Redondo | CL 50 · CL 99 · DG 15 Y KR 27 · M. GIRÓN |
+
+## Barrios vecinos de Cordoncillo I
+
+Comparten zona postal:
+
+| Barrio | Código |
+| --- | --- |
+| Aeropuerto | 680005 |
+| Balconcitos | 680005 |
+| Bucaramanga | 680005 |
+| Ciudadela Real de Minas | 680005 |
+| Colombia | 680005 |
+| Conalvivienda | 680005 |
+| Cordoncillo | 680005 |
+| Estoraques | 680005 |
+| Fundadores Arco Iris | 680005 |
+| Granada Sur | 680005 |
+| La Ceiba | 680005 |
+| La Victoria | 680005 |
+| Las Margaritas | 680005 |
+| Los Canelos | 680005 |
+| Los Héroes | 680005 |
+| Manzanares | 680005 |
+| Monte Redondo | 680005 |
+
+## Preguntas frecuentes
+
+### ¿Cuál es el código postal de Cordoncillo I?
+
+El código postal de Cordoncillo I, en Bucaramanga, es 680005, según 4-72.
+
+### ¿Cómo se lee un código postal en Colombia?
+
+Tiene seis dígitos. Los dos primeros son el departamento y los cuatro primeros la zona postal; los dos últimos identifican el sector dentro de esa zona.
+
+## Más páginas
+
+Códigos postales de BucaramangaVer Cordoncillo I, Bucaramanga en el mapaTodos los códigos postales
+
+Fuentes oficiales: 4-72, Códigos Postales Nacionales (datos.gov.co)
+
+## Arriendos económicos en Bucaramanga, al 27 de diciembre
+
+- Apartamento de 3 habitaciones en arriendo en Provenza: $880.000
+- Apartamento de 2 habitaciones en arriendo en Comuneros: $920.000
+- Apartamento de 2 habitaciones en arriendo en El Prado: $950.000
+- Apartamento de 3 habitaciones en arriendo en Norte: $940.000
+- Apartamento de 3 habitaciones en arriendo en Andalucia: $900.000
+- Apartamento de 2 habitaciones en arriendo en Antonia Santos Centro: $900.000
+- Apartamento de 2 habitaciones en arriendo en Comuneros: $900.000
+- Apartamento de 1 habitación en arriendo en Uis: $700.000
+- Apartamento en arriendo en Girardot: $930.000
+- Apartamento de 1 habitación en arriendo en Luz de Salvacion: $500.000
