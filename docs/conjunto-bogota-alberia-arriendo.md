@@ -1,0 +1,90 @@
+---
+title: "Casas en arriendo en Conjunto Alberia, Bogotá: 3"
+description: "3 casas en arriendo en Conjunto Alberia, Bogotá al 27 de diciembre de 2026: mediana $19.000.000 al mes. Con fotos, barrio y precio de cada una."
+---
+
+# Casas en arriendo en Conjunto Alberia, Bogotá: 3
+
+*3 casas en arriendo en Conjunto Alberia, Bogotá al 27 de diciembre de 2026: mediana $19.000.000 al mes. Con fotos, barrio y precio de cada una.*
+
+Según Aptología, 3 casas en arriendo en Conjunto Alberia, Bogotá al 27 de diciembre de 2026: mediana $19.000.000 al mes. ([Aptología](https://www.aptologia.com/conjunto/bogota/alberia/arriendo))
+
+← Casas en arriendo en Bogotá
+
+## Casas en arriendo en Conjunto Alberia, Bogotá
+
+Arriendos en Bogotá
+
+Al 27 de diciembre de 2026 hay 3 casas en arriendo en Conjunto Alberia, Bogotá. La mediana es $19.000.000 al mes y la mitad pide entre $19.000.000 y $19.000.000. En toda Bogotá, contando todos los avisos con esas características, la mediana es $9.500.000. Datos del 27 de diciembre de 2026.
+
+## Avisos recientes en Conjunto Alberia, Bogotá
+
+1 de las 3, los más nuevos primero.
+
+- $19.000.000 al mesBogotá3 hab. · 5 baños · 800 m²5 parqueaderos, amoblado, chimenea, jacuzzi, de dos pisos, estudio, esquinero, zona de BBQ, sala de TVContactar
+## Más de Conjunto Alberia
+
+- Conjunto Alberia: precios y datos del conjunto
+- Otros en arriendo cerca de Conjunto Alberia
+## Preguntas frecuentes
+
+### ¿Cuántas casas en arriendo hay en Conjunto Alberia, Bogotá?
+
+Al 27 de diciembre de 2026 hay 3.
+
+### ¿Cuánto cuesta arrendar una casa en Conjunto Alberia, Bogotá?
+
+Entre las casas, la mediana es $19.000.000 al mes; la mitad pide entre $19.000.000 y $19.000.000, al 27 de diciembre de 2026.
+
+## Cómo se calculó
+
+Aptologia lee a diario los avisos de los portales inmobiliarios de Colombia y cuenta cada inmueble una sola vez. Un aviso entra aquí cuando su texto nombra este conjunto; puede haber errores. Es el precio que se pide, no el de la firma. Para citar: Aptologia, casas en arriendo en Conjunto Alberia, Bogotá, 27 de diciembre de 2026. https://www.aptologia.com/conjunto/bogota/alberia/arriendo
+
+## Estudios sobre Bogotá
+
+- Arriendo en Bogotá (Colombia): precio mediano $ 3.125.000 al mes y $ 44.701 por m² (diciembre de 2026)
+- Arriendo en Bogotá (Colombia): Ciudad-bolivar es el barrio más barato ($ 1.705.000) y Chico-alto el más caro ($ 7.427.500) (diciembre de 2026)
+- Rentabilidad bruta del arriendo en Bogotá (Colombia): 8,2 % al año (diciembre de 2026)
+- Arriendo en Bogotá (Colombia) semana a semana: la mediana bajó 22,8 % desde el 29 de octubre (diciembre de 2026)
+- Arriendo en Bogotá (Colombia) cuesta 1,78 salarios mínimos al mes (diciembre de 2026)
+- ¿Qué tan desiguales son los precios de arriendo en Bogotá (Colombia)? Gini de 0,16 y el m² del 10 % más caro vale 2,0 veces el del 10 % más barato (diciembre de 2026)
+- Arriendo en Bogotá (Colombia) por número de habitaciones: de $ 1.910.000 (estudio o 1 habitación) a $ 5.765.000 (4 o más habitaciones) (diciembre de 2026)
+- Venta en Bogotá (Colombia): con ascensor el m² cuesta 2,1 % más (diciembre de 2026)
+Todos los estudios de datos sobre Bogotá
+
+## También buscan en Bogotá
+
+- La Gloria, Bogotá: apartamentos y casas en arriendo y venta
+- La Independencia, Bogotá: apartamentos y casas en arriendo y venta
+- La Laguna, Bogotá: apartamentos y casas en arriendo y venta
+- La Salle, Bogotá: apartamentos y casas en arriendo y venta
+- La Trinidad, Bogotá: apartamentos y casas en arriendo y venta
+## Arriendos en Bogotá
+
+- Apartamentos en arriendo en Bogotá
+- Arriendos en Bogotá
+- Apartaestudios en arriendo en Bogotá
+- Casas en arriendo en Bogotá
+- Arriendo directo con el dueño en Bogotá, sin inmobiliaria
+- Casas en arriendo en Bogotá directamente con el dueño
+- Apartaestudios en Bogotá directo con el dueño
+## Por zona de Bogotá
+
+- Apartamentos en arriendo en Suba, Bogotá
+- Casas en arriendo en Suba, Bogotá
+- Apartaestudios en arriendo en Suba, Bogotá
+- Apartamentos en arriendo en Teusaquillo, Bogotá
+- Casas en arriendo en Teusaquillo, Bogotá
+- Apartaestudios en arriendo en Teusaquillo, Bogotá
+## Arriendos económicos en Bogotá, al 27 de diciembre
+
+- Apartaestudio en arriendo en La Porciuncula: $1.300.000
+- Apartaestudio en arriendo en El Salitre: $1.550.000
+- Apartaestudio en arriendo en La Magdalena: $1.800.000
+- Apartaestudio en arriendo en Las Nieves: $1.270.000
+- Apartaestudio en arriendo en Centro las Aguas: $1.700.000
+- Apartaestudio en arriendo en Centro las Nieves: $1.600.000
+- Apartaestudio en arriendo en Cedritos Norte: $1.930.000
+- Apartaestudio en arriendo en Las Acacias: $1.900.000
+- Apartaestudio en arriendo en La Candelaria: $1.900.000
+- Apartaestudio en arriendo en Chapinero Central: $1.400.000
